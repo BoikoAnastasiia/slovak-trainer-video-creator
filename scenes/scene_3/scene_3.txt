@@ -1,0 +1,37 @@
+number: 3
+title: В иностранной полиции: продлеваем вид на жительство
+thumb: Podpis musí byť overený. | Máte kolok?
+intro: В полиции по делам иностранцев. Женщина продлевает вид на жительство: каких документов не хватает, где купить марку и когда будет готова карточка.
+desc: Словацкий на слух: живой диалог в иностранной полиции (cudzinecká polícia). Продление временного вида на жительство, номерок, выписка из реестра, справка из соцстраха, договор аренды, заверенная подпись, гербовая марка (e-kolok), фото и отпечаток пальца, когда будет готова карточка. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Полицейский
+role_Z: Посетительница
+voice_P: sk-SK-LukasNeural
+voice_Z: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň, ďalší. Máte poradové číslo? | Добрый день, следующий. У вас есть номерок?
+Z: Dobrý deň, áno, som objednaná na deviatu. Prišla som si predĺžiť prechodný pobyt. | Добрый день, да, я записана на девять. Я пришла продлить временный вид на жительство.
+P: Dobre. Pas a doterajšiu kartu pobytu, prosím. | Хорошо. Паспорт и нынешнюю карточку вида на жительство, пожалуйста.
+Z: Nech sa páči. | Пожалуйста.
+P: Na aký účel máte pobyt? Zamestnanie, podnikanie? | С какой целью у вас вид на жительство? Работа, бизнес?
+Z: Podnikanie, mám živnosť. | Бизнес, у меня живность.
+P: Tak potrebujem ešte výpis zo živnostenského registra a potvrdenie zo Sociálnej poisťovne, že nemáte nedoplatky. | Тогда мне нужна ещё выписка из реестра и справка из соцстраха, что у вас нет долгов.
+Z: Výpis mám tu. Potvrdenie zo Sociálnej poisťovne som si nezobrala. | Выписка у меня с собой. Справку из соцстраха я не взяла.
+P: Nevadí, môžete ho doniesť dodatočne. Máte na to desať dní. | Ничего, можете донести позже. У вас на это десять дней.
+P: A doklad o ubytovaní? Nájomná zmluva alebo potvrdenie od vlastníka bytu. | А документ о жилье? Договор аренды или подтверждение от владельца квартиры.
+Z: Mám nájomnú zmluvu. | У меня договор аренды.
+P: Podpis vlastníka musí byť overený. Tento overený nie je. | Подпись владельца должна быть заверена. Эта не заверена.
+Z: Prepáčte, nerozumiem. Čo musí byť overené? | Извините, не понимаю. Что должно быть заверено?
+P: Podpis majiteľa. Môže si ho dať overiť u notára alebo na matrike, nie je to drahé. | Подпись хозяина. Он может заверить её у нотариуса или в местной администрации (matrika), это недорого.
+Z: Dobre, poviem mu. | Хорошо, скажу ему.
+P: Ešte správny poplatok. Máte kolok? | Ещё госпошлина. У вас есть гербовая марка?
+Z: Nie, kde ho kúpim? | Нет, где её купить?
+P: E-kolok kúpite na pošte alebo v automate tu na chodbe. | Электронную марку купите на почте или в автомате здесь в коридоре.
+P: Teraz sa postavte k tej stene, odfotím vás. A tu priložte prst. | Теперь встаньте вот сюда, к стенке, я вас сфотографирую. И палец вот сюда, пожалуйста.
+Z: Kedy bude karta hotová? | Когда будет готова карточка?
+P: Keď doplníte všetky doklady, rozhodneme do tridsiatich dní. Príde vám SMS a kartu si vyzdvihnete osobne tu u nás. | Когда донесёте все документы, решим в течение тридцати дней. Придёт эсэмэска, и карточку заберёте лично здесь у нас.
+Z: Môžem medzitým cestovať? | А пока можно ездить за границу?
+P: Áno, kým vám platí stará karta. Tu máte potvrdenie o podaní žiadosti, nestraťte ho. | Да, пока действует старая карточка. Вот подтверждение о подаче заявления, не потеряйте его.
+Z: Ďakujem, dovidenia. | Спасибо, до свидания.

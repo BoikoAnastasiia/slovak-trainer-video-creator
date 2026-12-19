@@ -1,0 +1,83 @@
+number: 173
+title: Падежи: местный — о ком? о чём? где?
+thumb: Uviazla som vo výťahu! | O nových nájomníkoch nič nevieme.
+review_topic: уроке про винительный падеж
+intro: Продолжаем серию про падежи. Сегодня местный: он отвечает на вопросы «о ком?», «о чём?» и «где?». Он похож на наш предложный, но есть три ловушки. Первая: у людей мужского рода окончание как в дательном, а не как по-русски. Вторая: если после переезда, после работы или после праздников, словаки говорят коротким словом, которое у нас значит «по». И третья: во множественном числе свои окончания, совсем не русские.
+desc: Словацкие падежи: местный (o kom? o čom? kde?). У людей мужского рода -ovi: o realitnom maklérovi, o majiteľovi, o advokátovi. Po + местный = после: po sťahovaní. Множественное число -och / -ách / -iach: o nájomníkoch, na horách, o kolegyniach. Где: na letisku, v nákupnom centre, vo výťahu, na námestí, v trolejbuse, pri bankomate.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про винительный падеж (только словацкий)
+Predstavíš mi svojho frajera?
+Poproste recepčnú o druhý kľúč.
+Zavolajte vedúceho, prosím.
+Na cudzineckú políciu si vezmite tlmočníka.
+Zapni žehličku, musím vyžehliť košeľu.
+Zabudla som si zubnú kefku.
+Kúpili sme lacnú letenku do Londýna.
+Nemôžem nájsť záručný list od práčky.
+Zavolaj mi taxík, prosím.
+
+[new_words]
+# Часть 2: о ком? о чём? где? (в частях 3 и 4)
+o realitnom maklérovi | о риелторе
+o majiteľovi | о владельце
+o účtovníčke | о бухгалтерше
+o nájomníkoch | о квартирантах
+po sťahovaní | после переезда
+na letisku | в аэропорту
+v nákupnom centre | в торговом центре
+vo výťahu | в лифте
+
+[new]
+# Часть 2: местный падеж в живых фразах
+Čo si myslíš o tom realitnom maklérovi? | Что ты думаешь об этом риелторе?
+Hovorili sme o majiteľovi bytu, je veľmi milý. | Мы говорили о хозяине квартиры, он очень милый.
+V práci sa veľa hovorí o novej účtovníčke. | На работе много говорят о новой бухгалтерше.
+O nových nájomníkoch nič nevieme. | О новых квартирантах мы ничего не знаем.
+Po sťahovaní sme boli úplne hotoví. | После переезда мы были совсем без сил.
+Stretneme sa na letisku pri kaviarni. | Встретимся в аэропорту у кафе.
+Uviazla som vo výťahu! | Я застряла в лифте!
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+frajera | парня
+recepčnú | администратора (на ресепшене)
+vedúceho | заведующего, начальника
+tlmočníka | переводчика
+letenku | авиабилет
+záručný list | гарантийный талон
+opatrovateľku | няню
+upratovačku | уборщицу
+zmrzlinu | мороженое
+noviny | газету
+ujovi | дяде
+vďaka budíku | благодаря будильнику
+asi | наверное
+
+[words]
+# Часть 4: ещё местный
+na námestí | на площади
+na horách | в горах
+v trolejbuse | в троллейбусе
+o advokátovi | об адвокате
+o kolegyniach | о коллегах (женщинах)
+pri bankomate | у банкомата
+
+[phrases]
+# Часть 4: разговор
+Celý deň som strávila v nákupnom centre. | Я весь день провела в торговом центре.
+Celý deň som bola na úrade a nič som nevybavila. | Весь день провела в учреждении и ничего не решила.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# po obede | после обеда (уже было у ddPoliglot)
+# na stanici | на вокзале (уже было)
+# pri mori | у моря
+# Po dovolenke pri mori sa mi nechce do práce. | После отпуска на море мне не хочется на работу.
+# v kancelárii | в офисе

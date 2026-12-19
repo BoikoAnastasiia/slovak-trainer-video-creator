@@ -1,0 +1,137 @@
+number: 144
+title: Осень: погода и прогулки
+thumb: Jeseň | Huby, lístie, dážď
+review_topic: уроке про одежду
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# Реплики диктора можно поменять строками intro: и say_КЛЮЧ: (см. начало make_lesson.py).
+
+[review]
+# Часть 1: вспоминаем урок про одежду (только словацкий)
+Potrebujem nový opasok.
+Na svadbu si oblečie oblek a kravatu.
+Ráno si obujem tenisky a idem do fitka.
+Odpadol mi gombík.
+Zips sa pokazil.
+Mobil mám vo vrecku.
+Môžem si to vyskúšať?
+Je mi to malé.
+Tie šaty ti pristanú.
+Kúpila som si čierny kabát.
+
+[new_words]
+# Часть 2: новые слова (в частях 3 и 4)
+jeseň | осень
+počasie | погода
+dážď | дождь
+dáždnik | зонт
+vietor | ветер
+hmla | туман
+lístie | листва
+huba | гриб
+gaštan | каштан
+tekvica | тыква
+šiška | шишка
+veverička | белка, белочка
+sviečka | свеча
+mláka | лужа
+krb | камин
+deka | плед
+pohodička | уют, спокойное время
+
+[new]
+# Часть 2: новые фразы
+Aké je dnes počasie? | Какая сегодня погода?
+Prší. | Идёт дождь.
+Fúka silný vietor. | Дует сильный ветер.
+Je chladno a zamračené. | Прохладно и пасмурно.
+Zober si dáždnik. | Возьми зонт.
+Cez víkend pôjdeme na huby. | На выходных пойдём за грибами.
+Rada sa prechádzam po parku. | Я люблю гулять по парку.
+Stromy sú žlté, červené a oranžové. | Деревья жёлтые, красные и оранжевые.
+Obdivujem farebné lístie. | Я любуюсь разноцветной листвой.
+Večer si zapálim sviečku a prečítam si knihu. | Вечером зажгу свечу и почитаю книгу.
+
+[short]
+# Часть 3: слова прошлых уроков: работа и одежда (+ новые слова урока автоматически)
+pohovor | собеседование
+životopis | резюме
+plat | зарплата
+dovolenka | отпуск
+bunda | куртка
+kabát | пальто
+sveter | свитер
+šál | шарф
+čiapka | шапка
+rukavice | перчатки
+čižmy | сапоги
+rifle | джинсы
+tričko | футболка
+košeľa | рубашка
+šaty | платье
+sukňa | юбка
+kraťasy | шорты
+plavky | купальник, плавки
+opasok | ремень
+kravata | галстук
+sako | пиджак
+tenisky | кроссовки
+gombík | пуговица
+zips | молния
+
+[words]
+# Часть 4: погода, формы и словосочетания (вперемешку с фразами)
+na jeseň | осенью
+v lese | в лесу
+do lesa | в лес
+po parku | по парку
+list | лист
+žlté listy | жёлтые листья
+farebné lístie | разноцветная листва
+zbierať huby | собирать грибы
+zbierať gaštany | собирать каштаны
+slnečno | солнечно
+zamračené | пасмурно
+chladno | прохладно
+mokro | мокро
+daždivý deň | дождливый день
+jesenné počasie | осенняя погода
+silný vietor | сильный ветер
+horúci čaj | горячий чай
+tekvicová polievka | тыквенный суп
+pečené gaštany | жареные каштаны
+jedna huba | один гриб
+tri huby | три гриба
+päť húb | пять грибов
+horúca čokoláda | горячий шоколад
+upršané počasie | дождливая погода
+pri krbe | у камина
+čítať si knihu | читать книгу
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Včera celý deň pršalo. | Вчера весь день шёл дождь.
+Dnes je slnečno, ale chladno. | Сегодня солнечно, но прохладно.
+V lese je veľa húb. | В лесу много грибов.
+Našla som tri huby. | Я нашла три гриба.
+Idem sa prejsť do parku. | Я пойду прогуляться в парк.
+Na jeseň rada pijem horúci čaj. | Осенью я люблю пить горячий чай.
+Na trhu predávajú pečené gaštany. | На рынке продают жареные каштаны.
+Uvarím tekvicovú polievku. | Я сварю тыквенный суп.
+Deti zbierajú gaštany a šišky v lese. | Дети собирают каштаны и шишки в лесу.
+V parku sme videli veveričku. | В парке мы видели белочку.
+Sedím pri krbe pod dekou. | Я сижу у камина под пледом.
+Stúpila som do mláky. | Я наступила в лужу.
+Dám si horúcu čokoládu. | Я возьму горячий шоколад.
+Je hmla, nič nevidím. | Туман, ничего не видно.
+Vonku je mokro, obuj si čižmy. | На улице мокро, обуй сапоги.
+
+[old]
+# Часть 4: старые фразы из уроков про одежду
+Je mi zima. | Мне холодно.
+Obleč si bundu, vonku je zima. | Надень куртку, на улице холодно.
+Môžem si to vyskúšať? | Можно примерить?
+Mobil mám vo vrecku. | Телефон у меня в кармане.
+Hľadám dámsku páperovú bundu. | Я ищу женский пуховик.
+Ponožky sú z vlny. | Носки из шерсти.

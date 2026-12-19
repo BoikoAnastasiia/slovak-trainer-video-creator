@@ -1,0 +1,109 @@
+number: 154
+title: Поликлиника: регистратура и врачи
+thumb: Ste objednaná? | Najbližší termín je až v januári.
+review_topic: уроке про Рождество и Новый год
+intro: Сегодня идём в поликлинику, но не к врачу, а в регистратуру. Учимся понимать, что там спрашивают: записаны ли вы, на какое имя, какая у вас страховая, есть ли направление. И запоминаем врачей, которые по-словацки называются совсем не так, как по-русски. Важно: наш первый этаж в Словакии этажом не считается, поэтому их второй этаж — это наш третий.
+desc: Поликлиника по-словацки: регистратура, запись к врачу, направление, страховая, зал ожидания. Врачи: ušný lekár (лор), očný lekár, zubár, obvodný lekár, pohotovosť. Ste objednaná? Na aké meno? Najbližší voľný termín je až 15. januára. Nemáte niečo skôr?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про Рождество и Новый год (только словацкий)
+Veselé Vianoce a šťastný nový rok!
+V Európe sú Vianoce dôležitejší sviatok ako Nový rok.
+Ozdobíme stromček spolu?
+Na stromček dáme gule a svetielka.
+Darčeky nosí Ježiško, nie Dedo Mráz.
+Na Štedrý večer jeme kapustnicu a kapra so zemiakovým šalátom.
+Ideme na vianočné trhy na punč?
+Čo si dostala pod stromček?
+Silvestra oslávime s kamarátmi.
+
+[new_words]
+# Часть 2: поликлиника и врачи, которые звучат не так, как по-русски (в частях 3 и 4)
+nemocnica | больница
+ambulancia | кабинет врача (не «скорая»)
+sestrička | медсестра
+obvodný lekár | терапевт (участковый врач)
+ušný lekár | лор
+očný lekár | окулист
+zubár | стоматолог
+pohotovosť | неотложка
+
+[new]
+# Часть 2: в регистратуре
+Chcela by som sa objednať k ušnému lekárovi. | Я бы хотела записаться к лору.
+Najbližší voľný termín je až {15. januára=pätnásteho januára}. | Ближайшая свободная дата только {15 января=пятнадцатого января}.
+Ste objednaná? Na aké meno? | Вы записаны? На какое имя?
+Kde ste poistená? | Где вы застрахованы?
+Máte výmenný lístok od obvodného lekára? | У вас есть направление от терапевта?
+Bez výmenného lístka to bude stáť {70=sedemdesiat} eur. | Без направления это будет стоить {70=семьдесят} евро.
+Ak je to akútne, choďte na pohotovosť. | Если это срочно, идите в неотложку.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+lekár | врач
+lekáreň | аптека
+chrípka | грипп
+teplota | температура
+lieky | лекарства
+nádcha | насморк
+termín | запись (на приём)
+potvrdenie | справка, подтверждение
+žiadosť | заявление
+poschodie | этаж
+Vianoce | Рождество
+stromček | ёлочка
+darček | подарок
+balík | посылка
+schránka | почтовый ящик
+pokladňa | касса
+zľava | скидка
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: что слышно в регистратуре
+výmenný lístok | направление
+čakáreň | зал ожидания
+samoplatca | платно (за свой счёт)
+rodné číslo | личный номер (как ИНН)
+Ste tu prvýkrát? | Вы здесь впервые?
+na druhom poschodí | на третьем этаже (у них второй)
+
+[phrases]
+# Часть 4: что ответить
+Nemám výmenný lístok. Môžem zaplatiť sama? | У меня нет направления. Могу заплатить сама?
+Nemáte niečo skôr? | А пораньше ничего нет?
+
+[old]
+# Часть 4: старые фразы, которые пригодятся в поликлинике (остальное старое скрипт доберёт сам до 35 %)
+Som objednaná na desiatu. | У меня запись на десять.
+Mám termín na deviatu. | У меня запись на девять.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+Počkajte, kým vás vyvolajú. | Подождите, пока вас вызовут.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Posaďte sa do čakárne, sestrička vás zavolá. | Садитесь в зал ожидания, медсестра вас вызовет.
+# Ambulancia je na druhom poschodí. | Кабинет на третьем этаже (у них второй).
+# Môžem sa objednať telefonicky? | Можно записаться по телефону?
+# Akú máte poisťovňu? | Какая у вас страховая?
+# Na koľkú? | На какое время?
+# voľný termín | свободная дата
+# Nemám obvodného lekára. | У меня нет своего терапевта.
+# Musíte ísť najprv k obvodnému lekárovi. | Сначала нужно сходить к терапевту.
+# Výmenný lístok môžete doniesť neskôr. | Направление можете донести позже.
+# Podpíšte súhlas so spracovaním osobných údajov. | Подпишите согласие на обработку данных.
+# Pán doktor mešká. | Доктор задерживается.
+# Ľahnite si. | Лягте.
+# Vyzlečte sa do pol pása. | Разденьтесь до пояса.
+# Vyplňte, prosím, tento dotazník. | Заполните, пожалуйста, эту анкету.
+# Kedy vás to začalo bolieť? | Когда у вас это начало болеть?
+# Musíte sa objednať cez internet. | Нужно записаться через интернет.
+# Pán doktor dnes neordinuje. | Доктор сегодня не принимает.
+# ordinačné hodiny | часы приёма
+# detský lekár | педиатр
+# zubná pohotovosť | дежурный стоматолог

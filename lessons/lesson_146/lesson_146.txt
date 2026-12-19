@@ -1,0 +1,115 @@
+number: 146
+title: Числа: цены, скидки и проценты
+thumb: Koľko to stojí? | 20 % zo 4 000
+review_topic: уроке про «кто́ры» и «а́ки»
+intro: Сегодня учим числа: десятки, сотни и тысячи. Говорим о ценах, скидках и процентах и немного считаем в уме. Запомните: после двух, трёх и четырёх говорим «э́ура» и «пе́рцента», а начиная с пяти — «э́ур» и «пе́рцент».
+desc: Числа по-словацки: десятки, сотни и тысячи. Цены, скидки, проценты и простой счёт: koľko to stojí, zľava 30 percent, 20 % zo 4 000, stovka, polovica.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про ktorý и aký (только словацкий)
+Aký je to film?
+Ktorý film chceš pozrieť?
+Ktorá taška je tvoja? Tá čierna.
+Akú kávu piješ? Čiernu, bez cukru.
+Na ktorom poschodí bývaš?
+Teším sa na víkend.
+Skoro som zabudla.
+Asi sa trochu oneskorím.
+Radšej si dám čaj.
+Myslím si, že máš pravdu.
+
+[new_words]
+# Часть 2: десятки, сотни, тысячи (в частях 3 и 4)
+štyridsať | сорок
+päťdesiat | пятьдесят
+deväťdesiat | девяносто
+sto | сто
+dvesto | двести
+päťsto | пятьсот
+tisíc | тысяча
+dvetisíc | две тысячи
+
+[new]
+# Часть 2: цены и скидки
+Koľko stojí tento kabát? {180=Stoosemdesiat} eur. | Сколько стоит это пальто? 180 евро.
+To je drahé. Máte niečo lacnejšie? | Это дорого. У вас есть что-нибудь подешевле?
+Je to v zľave? Áno, {30=tridsať} percent. | Это со скидкой? Да, 30 процентов.
+Koľko je {20 %=dvadsať percent} zo {4 000=štyroch tisíc}? {800=Osemsto}. | Сколько будет 20 процентов от {4 000=четырёх тысяч}? 800.
+Stojí to {3,50=tri päťdesiat}. | Это стоит {3,50=три пятьдесят}.
+Nemám drobné, mám iba stovku. | У меня нет мелочи, есть только сотня.
+Koľko vám dlžím? | Сколько я вам должна?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+pokladňa | касса
+zľava | скидка
+akcia | акция
+účet | счёт
+sprepitné | чаевые
+plat | зарплата
+výplata | зарплата (разговорное)
+zmluva | договор
+dovolenka | отпуск
+kabínka | примерочная
+veľkosť | размер
+bunda | куртка
+šaty | платье
+dáždnik | зонт
+tekvica | тыква
+deka | плед
+sviečka | свеча
+vlastne | вообще-то, собственно
+skoro | почти (не «скоро»)
+aspoň | хотя бы
+
+[words]
+# Часть 4: евро и проценты с числами, слова про цены
+dve eurá | два евро
+päť eur | пять евро
+tri percentá | три процента
+desať percent | десять процентов
+stovka | сотня (купюра в 100 евро)
+polovica | половина
+
+[phrases]
+# Часть 4: считаем
+Päť krát šesť je tridsať. | Пять умножить на шесть — тридцать.
+Polovica zo stovky je päťdesiat. | Половина от сотни — пятьдесят.
+
+[old]
+# Часть 4: старые фразы про покупки и деньги (остальное старое скрипт доберёт сам до 35 %)
+Koľko to stojí spolu? | Сколько всего?
+Zaplatím kartou. | Заплачу картой.
+Kartou alebo v hotovosti? | Картой или наличными? (продавец)
+Syr je dnes v akcii. | Сыр сегодня по акции.
+Drobné si nechajte. | Сдачи не надо.
+Aký je plat? | Какая зарплата?
+
+# ---------------- Убрано при сокращении, можно взять в будущие уроки (скрипт это не читает) ----------------
+# šesťdesiat | шестьдесят
+# tristo | триста
+# štyristo | четыреста
+# osemsto | восемьсот
+# tritisíc | три тысячи
+# päťtisíc | пять тысяч
+# desaťtisíc | десять тысяч
+# milión | миллион
+# Stálo to {200=dvesto} eur, teraz to stojí {140=stoštyridsať}. | Это стоило 200 евро, а теперь стоит 140.
+# Druhý kus za polovicu. | Второй товар за полцены.
+# Ten telefón stojí {1 299=tisíc dvesto deväťdesiat deväť} eur. | Этот телефон стоит {1 299=тысячу двести девяносто девять} евро.
+# Nájom je {950=deväťsto päťdesiat} eur mesačne. | Аренда — 950 евро в месяц.
+# Ceny stále rastú. | Цены всё время растут.
+# jedno euro | одно евро
+# jedno percento | один процент
+# dvadsiatka | двадцатка (купюра в 20 евро)
+# cena | цена
+# lacnejšie | дешевле
+# drahšie | дороже
+# zadarmo | бесплатно
+# výpredaj | распродажа
+# Sto deleno štyri je dvadsaťpäť. | Сто разделить на четыре — двадцать пять.
+# Cez výpredaj je všetko o {40=štyridsať} percent lacnejšie. | На распродаже всё на 40 процентов дешевле.

@@ -1,0 +1,67 @@
+number: 192
+title: Очередь и интернет-заказы: талончик, код и выдача
+thumb: Kto je posledný? | Prišla som si vyzdvihnúť objednávku.
+review_topic: уроке про приветствия и вежливые просьбы
+theme_review: yes
+links: 137, 148, 149, 176
+old_share: 0
+intro: Это урок-повторение про очереди и интернет-заказы. Как спросить, где взять талончик и кто последний, как сказать, что пришла забрать заказ, и что вам ответят на выдаче. Часть фраз мы уже учили в уроках про магазин, почту и подарки, часть новые. Ссылки на уроки есть в описании.
+desc: Урок-повторение: очередь и выдача интернет-заказов по-словацки. Заказ (objednávka), номер заказа (číslo objednávky), забрать заказ (vyzdvihnúť objednávku), выдача заказов (výdaj objednávok), талончик (poradový lístok), стоять в очереди (stáť v rade). Как спросить: Kde ste zobrali ten lístok? Kto je posledný? Ste v rade? Как сказать: Prišla som si vyzdvihnúť objednávku. Mám objednávku cez internet. Что скажут вам: Číslo objednávky, prosím. Ďalší, prosím! Живой диалог по теме: «На почте» https://youtu.be/NQqU5SVM9J0
+
+# Строка: словацкий | русский
+# Повторение по теме + новое про очередь и выдачу заказов (Настя: в Notino не поняла, где взять талончик).
+
+[review]
+Ahoj, ako sa máš? — Ujde to. A ty?
+Majte sa pekne!
+S dovolením.
+Môžem sa niečo opýtať?
+Mohli by ste to zopakovať?
+Dá sa tu platiť kartou?
+Zavolám vám neskôr.
+Ozvem sa ti zajtra.
+Ďakujem za pomoc. — Niet za čo.
+
+[new_words]
+objednávka | заказ
+číslo objednávky | номер заказа
+vyzdvihnúť objednávku | забрать заказ
+výdaj objednávok | выдача заказов
+výdajné miesto | пункт выдачи
+poradový lístok | талончик (в очереди)
+stáť v rade | стоять в очереди
+vrátiť tovar | вернуть товар
+
+[new]
+Prišla som si vyzdvihnúť objednávku. | Я пришла забрать заказ.
+Mám objednávku cez internet. | У меня заказ через интернет.
+Prepáčte, kde ste zobrali ten lístok? | Извините, где вы взяли талончик?
+Treba si zobrať lístok? | Нужно брать талончик?
+Kto je posledný? | Кто последний?
+Ste v rade? | Вы в очереди?
+Objednávka je na moje telefónne číslo. | Заказ на мой номер телефона.
+Kód mi prišiel v maile. | Код пришёл мне на почту.
+Počkajte, kým vás vyvolajú. | Подождите, пока вас вызовут.
+
+[short]
+Číslo objednávky, prosím. | Номер заказа, пожалуйста.
+Na aké telefónne číslo? | На какой номер телефона?
+Posledné štyri čísla. | Последние четыре цифры.
+Zoberte si lístok pri automate. | Возьмите талончик у автомата.
+Ďalší, prosím! | Следующий!
+Kto je na rade? | Чья очередь?
+Som na rade. | Сейчас моя очередь.
+Hneď to bude. | Сейчас будет.
+
+[words]
+Objednávka ešte nedorazila. | Заказ ещё не пришёл.
+Prepáčte, ja som bola pred vami. | Извините, я стояла перед вами.
+Chcem to vrátiť. | Я хочу это вернуть.
+Bez bločku to nemôžeme vrátiť. | Без чека мы не можем это вернуть.
+Kartou alebo v hotovosti? | Картой или наличными?
+
+[phrases]
+Dobrý deň, prišla som si vyzdvihnúť objednávku. Tu je číslo objednávky. | Добрый день, я пришла забрать заказ. Вот номер заказа.
+Objednávka je pripravená, ale musíte si zobrať lístok. | Заказ готов, но вам нужно взять талончик.
+
+# Убрано по просьбе Насти: Podpíšte sa tu, prosím. / Bloček? / Kód mám v telefóne. / «на имя» (выдают по номеру телефона или коду)

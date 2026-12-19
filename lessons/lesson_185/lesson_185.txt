@@ -1,0 +1,80 @@
+number: 185
+title: Повторяем деньги: ипотека, банк и сдача
+thumb: hypotéka, kaucia, výdavok | Zabudli ste si výdavok!
+review_topic: уроке про детский день рождения
+theme_review: yes
+links: 137, 138, 140, 146, 147, 159, 177, 181
+old_share: 0
+intro: Это урок-повторение: всё про деньги. Собрали вместе слова и фразы из прошлых уроков: ипотека и кредит, счёт в банке, залог за квартиру, карта и наличные. И добавили немного нового: сдача, заём и перевод денег. Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: всё про деньги по-словацки. Ипотека (hypotéka), кредит (úver), ежемесячный платёж (splátka), в рассрочку (na splátky), счёт в банке (účet), автоплатёж (trvalý príkaz), залог (kaucia), недоплата за коммуналку (nedoplatok), картой или наличными, нет мелочи, сдача (výdavok), заём (pôžička), перевести деньги (previesť peniaze). Bankomat mi zobral kartu. Zabudli ste si výdavok!
+
+# Строка: словацкий | русский
+# Повторение по теме: почти всё уже учили. Новые: výdavok, pôžička, previesť peniaze + 2 фразы.
+
+[review]
+Naša malá má v sobotu oslavu v herni.
+Môžem ho vyzdvihnúť o piatej?
+Rodičia sa skladajú na spoločný darček, po desať eur.
+Čo by jej urobilo radosť?
+Má dieťa na niečo alergiu?
+Oslávenec sfúkne sviečky a všetci spievajú.
+Kedy máš meniny?
+Ďakujeme za pozvanie, prídeme radi.
+Darčeky rozbalí až doma, tu by sa stratili.
+
+[new_words]
+hypotéka | ипотека
+úver | кредит
+splátka | платёж, взнос
+vedenie účtu | обслуживание счёта
+trvalý príkaz | автоплатёж
+kaucia | залог
+nedoplatok | недоплата
+zľava | скидка
+výdavok | сдача
+pôžička | заём
+previesť peniaze | перевести деньги
+
+[new]
+Mesačná splátka je {850=osemsto päťdesiat} eur. | Ежемесячный платёж — 850 евро.
+Kúpili sme auto na splátky. | Мы купили машину в кредит.
+Chcela by som si založiť dva účty, osobný a podnikateľský. | Я бы хотела открыть два счёта: личный и для бизнеса.
+Kartou alebo v hotovosti? | Картой или наличными?
+Nemám drobné, mám iba stovku. | У меня нет мелочи, есть только сотня.
+Tretinu výplaty dávame za nájom. | Треть зарплаты отдаём за аренду.
+Hovorili sme o vyúčtovaní, prišiel nám nedoplatok. | Мы говорили о перерасчёте, нам пришла недоплата.
+Zabudli ste si výdavok! | Вы забыли сдачу!
+Bankomat mi zobral kartu. | Банкомат съел мою карту.
+
+[short]
+úrok | процент (по кредиту)
+akontácia | первый взнос
+vlastné zdroje | собственные средства
+pobočka | отделение банка
+platobná karta | банковская карта
+odvody | взносы (в соцстрах и страховую)
+živnosť | живность (ИП)
+plat | зарплата
+stovka | сотня (купюра)
+desaťeurovka | десятка (купюра)
+polovica | половина
+lacný | дешёвый
+
+[words]
+na splátky | в рассрочку, в кредит
+vybrať peniaze | снять деньги
+číslo účtu | номер счёта
+platiť za energie | платить за коммуналку
+mesačný poplatok | ежемесячная плата
+Drobné si nechajte. | Сдачи не надо.
+
+[phrases]
+Splácam hypotéku už desať rokov. | Я плачу ипотеку уже десять лет.
+Majiteľ nám vráti kauciu, až keď sa odsťahujeme. | Хозяин вернёт нам залог, только когда мы съедем.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Stratila som kartu, treba ju zablokovať. | Я потеряла карту, её нужно заблокировать.
+# výpis z účtu | выписка со счёта
+# zostatok na účte | остаток на счёте
+# vložiť peniaze | положить деньги (на счёт)
+# úspory | сбережения

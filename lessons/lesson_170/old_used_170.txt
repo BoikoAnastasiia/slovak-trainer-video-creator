@@ -1,0 +1,47 @@
+Mám tu oznámenie, prišiel mi balík. | У меня извещение, мне пришла посылка.
+v lekárni | в аптеке
+rodné číslo | личный номер (как ИНН)
+priezvisko | фамилия (не «прозвище»)
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+tešiť sa | радоваться, ждать с нетерпением
+stavba | стройка, объект
+Je to na dobierku, {24,90=dvadsaťštyri deväťdesiat}. | Это наложенным платежом, {24,90=двадцать четыре девяносто}.
+Mám hrubý sveter. | У меня толстый свитер.
+Dvaja kamaráti idú na zápas. | Двое друзей идут на матч.
+dva lístky | два билета
+Poslala som vám životopis. | Я отправила вам резюме.
+kaderníctvo | парикмахерская
+upršané počasie | дождливая погода
+unavená | уставшая
+Chutilo vám? | Вам понравилось? (официант)
+Koľko to stojí spolu? | Сколько всего?
+počúvať | слушать
+tielko | майка
+To je drahé. Máte niečo lacnejšie? | Это дорого. У вас есть что-нибудь подешевле?
+šesť lístkov | шесть билетов
+Polovica zo stovky je päťdesiat. | Половина от сотни — пятьдесят.
+Dve vrecká slnečnicových semienok. | Две пачки семечек.
+pracovná ponuka | вакансия
+Volám sa Mária. Teší ma. Aj mňa. | Меня зовут Мария. Приятно познакомиться. Мне тоже.
+hodvábna blúzka | шёлковая блузка
+kvapalina do ostrekovačov | омывайка
+kabát | пальто
+Vek nie je dôležitý. | Возраст не важен.
+nastúpiť | выйти на работу
+Chcela by som sa objednať k ušnému lekárovi. | Я бы хотела записаться к лору.
+dobierka | наложенный платёж
+Chýba vám potvrdenie o ubytovaní. | У вас не хватает подтверждения о проживании.
+nemám chuť do jedla | нет аппетита
+úrok | процент (по кредиту)
+Do kelu! | Чёрт!
+Videla som inzerát na dom. | Я видела объявление о доме.
+plytký tanier | мелкая тарелка
+Tie šaty ti pristanú. | Тебе идёт это платье.
+cudzinecká polícia | полиция по делам иностранцев
+Nič zvláštne. | Ничего особенного.
+Chutilo vám? Áno, bolo to výborné. | Вам понравилось? Да, было очень вкусно.
+Kúpila som dve batérie a štyri lístky. | Я купила две батарейки и четыре билета.
+ovocie | фрукты
+Práve sa obliekam, hneď som tam. | Я как раз одеваюсь, сейчас буду.
+deka | плед
+živnosť | ИП (работа на себя)

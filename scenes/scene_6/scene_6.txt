@@ -1,0 +1,35 @@
+number: 6
+title: На почте: посылка из Китая и заказное письмо
+thumb: Prišiel som si vyzdvihnúť balík. | Paličkovým písmom, prosím.
+intro: На почте. Забираем посылку из-за границы, отправляем заказное письмо и покупаем марки.
+desc: Словацкий на слух: живой диалог на почте (pošta). Забрать посылку по извещению (oznámenie), посылка из-за границы — пошлина и налог (clo a daň), заказное письмо (doporučený list) с уведомлением о вручении (doručenka), бланк печатными буквами (paličkovým písmom), квитанция об отправке (podací lístok), отслеживание по номеру, марки для открыток. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Сотрудница почты
+role_K: Клиент
+voice_P: sk-SK-ViktoriaNeural
+voice_K: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň, ďalší, prosím. | Добрый день, следующий, пожалуйста.
+K: Dobrý deň. Prišiel som si vyzdvihnúť balík. Tu je oznámenie. | Добрый день. Я пришёл забрать посылку. Вот извещение.
+P: Ďakujem. Potrebujem ešte váš doklad totožnosti. | Спасибо. Мне ещё нужен ваш паспорт.
+K: Nech sa páči. | Пожалуйста.
+P: Moment, idem pozrieť do skladu… Tak, balík je zo zahraničia, z Číny. Musíte doplatiť clo a daň. | Минутку, посмотрю на складе… Так, посылка из-за границы, из Китая. Нужно доплатить пошлину и налог.
+K: Koľko to bude? | Сколько это будет?
+P: Spolu dvanásť eur štyridsať. Kartou alebo v hotovosti? | Всего двенадцать евро сорок. Картой или наличными?
+K: Kartou. A ešte by som chcel poslať tento list doporučene. | Картой. И ещё я хотел бы отправить это письмо заказным.
+P: Na Slovensko alebo do zahraničia? | По Словакии или за границу?
+K: Do Česka, do Brna. | В Чехию, в Брно.
+P: Chcete aj doručenku? Potom budete mať potvrdenie, že ho adresát prevzal. | Хотите ещё уведомление о вручении? Тогда у вас будет подтверждение, что адресат его получил.
+K: Áno, s doručenkou, prosím. | Да, с уведомлением, пожалуйста.
+P: Vyplňte mi tento lístok. Hore adresu odosielateľa, dole adresu adresáta. Paličkovým písmom, prosím. | Заполните вот этот бланк. Вверху адрес отправителя, внизу адрес получателя. Печатными буквами, пожалуйста.
+K: Paličkovým písmom? | Печатными буквами?
+P: Áno, veľkými tlačenými písmenami, aby sa to dalo prečítať. | Да, большими печатными буквами, чтобы можно было прочитать.
+K: Aha. Takto je to dobre? | А. Так нормально?
+P: Áno, v poriadku. List aj s doručenkou bude dokopy päť eur desať. | Да, всё в порядке. Письмо с уведомлением — вместе пять евро десять.
+K: A kedy to tam príde? | А когда оно туда дойдёт?
+P: Do Česka zvyčajne za dva až tri pracovné dni. Tu máte podací lístok, ten si odložte. Podľa čísla môžete list sledovať na internete. | В Чехию обычно за два-три рабочих дня. Вот квитанция об отправке, сохраните её. По номеру письмо можно отслеживать в интернете.
+K: Ďakujem. A ešte päť známok na pohľadnice, na Slovensko. | Спасибо. И ещё пять марок для открыток, по Словакии.
+P: Nech sa páči. Pekný deň. | Пожалуйста. Хорошего дня.
+K: Aj vám, dovidenia. | И вам, до свидания.

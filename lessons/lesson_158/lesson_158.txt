@@ -1,0 +1,90 @@
+number: 158
+title: Ремонт в квартире: сантехник, электрик, хозяин квартиры
+thumb: Kvapká kohútik. | Nemám teplú vodu.
+review_topic: уроке про шиномонтаж и автосервис
+intro: Сегодня в квартире что-то сломалось. Учимся объяснять, что случилось: течёт кран, не работает отопление, выбило пробки, нет горячей воды. И понимать, что ответит мастер: когда придёт и что нужно поменять. А ещё спрашиваем, кто за это заплатит.
+desc: Словацкий для ремонта в квартире: сантехник, электрик, хозяин квартиры, кран, бойлер, отопление, розетка, пробки, стиральная машина, плесень. Kvapká kohútik a tečie pod umývadlom. Nejde kúrenie. Vyhodilo poistky. Prídem v piatok medzi ôsmou a dvanástou. Kto to zaplatí?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про шиномонтаж и автосервис (только словацкий)
+Chcela by som prezuť auto na zimné.
+Sú pneumatiky na diskoch?
+Treba vymeniť olej a filtre.
+Brzdové platničky sú už zodraté.
+Svieti mi kontrolka motora.
+Robí to čudný zvuk, keď brzdím.
+Kedy si môžem prísť po auto?
+Musím sa objednať, alebo môžem prísť hneď?
+Chcete si nechať letné pneumatiky u nás?
+
+[new_words]
+# Часть 2: кто чинит и что ломается (в частях 3 и 4)
+vodoinštalatér | сантехник
+elektrikár | электрик
+prenajímateľ | хозяин квартиры (арендодатель)
+kohútik | кран
+bojler | бойлер (водонагреватель)
+kúrenie | отопление
+zásuvka | розетка
+poistky | пробки (предохранители)
+
+[new]
+# Часть 2: что случилось и что скажет мастер
+Kvapká kohútik a tečie pod umývadlom. | Капает кран, и течёт под раковиной.
+Vo vani je upchatý odtok. | В ванне засорился слив.
+Nejde kúrenie, radiátory sú studené. | Не работает отопление, батареи холодные.
+Vyhodilo poistky a nemám prúd. | Выбило пробки, и нет света.
+Nemám teplú vodu, asi sa pokazil bojler. | Нет горячей воды, наверное, сломался бойлер.
+Prídem v piatok medzi ôsmou a dvanástou. | Приду в пятницу между восемью и двенадцатью.
+Treba vymeniť celý kohútik. | Нужно поменять весь кран.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+pneuservis | шиномонтаж
+autoservis | автосервис, СТО
+disky | диски
+sviečky | свечи зажигания
+brzdové platničky | тормозные колодки
+STK | техосмотр
+stierače | дворники
+prezúvanie | переобувка
+náradie | инструменты
+kladivo | молоток
+vŕtačka | дрель
+rebrík | лестница, стремянка
+kuchyňa | кухня
+poschodie | этаж
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: ещё в квартире
+radiátor | батарея
+žiarovka | лампочка
+pokazila sa práčka | сломалась стиральная машина
+pleseň v kúpeľni | плесень в ванной
+správca | управляющий (домом)
+Kto to zaplatí, ja alebo prenajímateľ? | Кто за это заплатит, я или хозяин квартиры?
+
+[phrases]
+# Часть 4: договариваемся с мастером
+Môžete sa na to prísť pozrieť? | Можете прийти посмотреть?
+Budem doma až po piatej, vyhovuje vám to? | Я буду дома только после пяти, вам удобно?
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Vytopili nás susedia zhora. | Нас затопили соседи сверху.
+# kľúče od bytu | ключи от квартиры
+# zámok | замок
+# Nejde zvonček. | Не работает звонок.
+# Netesní okno, ťahá to. | Окно не держит, дует.
+# maliar | маляр
+# vymaľovať byt | покрасить стены в квартире
+# Koľko si za to zoberiete? | Сколько возьмёте за работу?

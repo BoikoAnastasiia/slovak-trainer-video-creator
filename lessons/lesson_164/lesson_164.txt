@@ -1,0 +1,90 @@
+number: 164
+title: Склад и завод: смены и перерывы
+thumb: Mám nočnú zmenu. | Kedy je prestávka?
+review_topic: уроке про бар, пиво и футбол
+intro: Сегодня мы на складе и на заводе. Учимся говорить про смены: утреннюю, дневную и ночную, спрашивать про перерыв и меняться сменой с коллегой. И понимать начальника: что сложить на поддон, до скольки сегодня работаем. Фразы в этом уроке в мужском роде.
+desc: Словацкий для работы на складе и заводе: смена (утренняя, дневная, ночная), перерыв, погрузчик, поддон, производственная линия, раздевалка, рабочая обувь, подработка, агентство. Budúci týždeň mám poobednú zmenu. Kedy je prestávka na obed? Môžem si vymeniť zmenu s kolegom?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про бар (только словацкий)
+Dve veľké čapované, prosím.
+Na zdravie!
+Kto dnes hrá?
+Komu fandíš?
+Aký je stav? — Dva jedna pre nás.
+Rozhodca je slepý, to bola penalta!
+Toto kolo platím ja.
+Ideme po práci na pivo? — Jasné, ale len na jedno.
+Slováci žijú hokejom viac ako futbalom.
+
+[new_words]
+# Часть 2: смены и склад (в частях 3 и 4)
+zmena | смена
+ranná zmena | утренняя смена
+poobedná zmena | дневная смена
+nočná zmena | ночная смена
+prestávka | перерыв
+vysokozdvižný vozík | погрузчик
+paleta | поддон
+výrobná linka | производственная линия
+
+[new]
+# Часть 2: на работе
+Budúci týždeň mám poobednú zmenu. | На следующей неделе у меня дневная смена.
+Kedy je prestávka na obed? | Когда обеденный перерыв?
+Môžem si vymeniť zmenu s kolegom? | Можно поменяться сменой с коллегой?
+Máš preukaz na vysokozdvižný vozík? | У тебя есть права на погрузчик?
+Treba to naložiť na paletu a zabaliť fóliou. | Нужно сложить это на поддон и замотать плёнкой.
+Linka stojí, niečo sa pokazilo. | Линия остановилась, что-то сломалось.
+Dnes robíme do desiatej, je veľa objednávok. | Сегодня работаем до десяти, много заказов.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+krčma | пивная, кабак
+nealko pivo | безалкогольное пиво
+rozhodca | судья
+remíza | ничья
+fanúšik | болельщик
+polčas | перерыв между таймами
+majster | бригадир, прораб
+náradie | инструменты
+prilba | каска
+výplata | зарплата
+práca | работа
+plat | зарплата
+zmluva | договор
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: ещё на работе
+šatňa | раздевалка
+pracovná obuv | рабочая обувь
+píchačka | отметка прихода и ухода (табель)
+brigáda | подработка (не «бригада»)
+agentúra | агентство (по трудоустройству)
+Kto ma zastúpi? | Кто меня подменит?
+
+[phrases]
+# Часть 4: разговор
+Robím na tri zmeny: týždeň rannú, týždeň poobednú, týždeň nočnú. | Работаю в три смены: неделю утро, неделю день, неделю ночь.
+Zabudol som si kartu, môžem sa zapísať ručne? | Я забыл карточку, можно отметиться вручную?
+
+[old]
+# Часть 4: старые фразы про работу (остальное старое скрипт доберёт сам до 35 %)
+V sobotu robíme nadčasy. | В субботу работаем сверхурочно.
+Kedy dostaneme výplatu? | Когда будет зарплата?
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# výplatná páska | расчётный лист
+# v čistom / v hrubom | чистыми / грязными
+# záloha | аванс
+# Prečo mi strhli z výplaty? | Почему мне сняли с зарплаты?
+# ubytovňa | общежитие для рабочих
+# skúšobná doba | испытательный срок
+# Dvanásťhodinové zmeny | смены по двенадцать часов

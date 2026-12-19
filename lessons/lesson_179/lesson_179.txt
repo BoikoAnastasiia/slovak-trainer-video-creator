@@ -1,0 +1,48 @@
+number: 179
+title: На рынке: фрукты, овощи и полкило помидоров
+thumb: Dajte mi pol kila paradajok. | Sú tie marhule zrelé?
+review_topic: уроке про рождественский ужин
+intro: Сегодня идём на рынок: фрукты, овощи и зелень. Учимся просить полкило или пучок, спрашивать, спелое ли, можно ли попробовать, и продают ли на вес или поштучно.
+desc: Словацкий на рынке (tržnica): виноград, абрикосы, помидоры, огурцы, укроп и петрушка. Как попросить полкило и пучок, спросить, спелое ли и можно ли попробовать, на вес или поштучно, домашнее или из магазина, пакет не нужен. Dajte mi pol kila paradajok. Sú tie marhule zrelé? Predávate to na váhu alebo na kusy?
+
+[review]
+Pred večerou si dáme oblátky s medom a cesnakom.
+Daj si šupinu z kapra do peňaženky, aby boli celý rok peniaze.
+Prestrieme jeden tanier navyše pre nečakaného hosťa.
+Pozor, v kaprovi sú kosti.
+Ešte si pridaj, je toho dosť.
+Ďakujem, už nevládzem.
+Kapustnicu robíme so sušenými hubami a klobásou.
+Na Štedrý deň sa do večere nejie, aby sme videli zlaté prasiatko.
+Po večeri rozbaľujeme darčeky pod stromčekom.
+
+[new_words]
+tržnica | рынок
+hrozno | виноград
+marhule | абрикосы
+paradajky | помидоры
+uhorky | огурцы
+kôpor | укроп
+zrelý | спелый
+vrecko | пакетик
+
+[new]
+Dajte mi pol kila paradajok. | Дайте мне полкило помидоров.
+Sú tie marhule zrelé? | Эти абрикосы спелые?
+Môžem ochutnať hrozno? | Можно попробовать виноград?
+Predávate to na váhu alebo na kusy? | Вы продаёте на вес или поштучно?
+Uhorky sú dnes v akcii, dve kilá za tri eurá. | Огурцы сегодня по акции, два кило за три евро.
+Dajte mi zväzok kôpru. | Дайте пучок укропа.
+Je to domáce, nie z obchodu? | Это домашнее, не из магазина?
+
+[words]
+pol kila | полкило
+na kusy | поштучно
+zväzok petržlenu | пучок петрушки
+z vlastnej záhrady | со своего огорода
+vrecko na zeleninu | пакетик для овощей
+Netreba vrecko. | Пакет не нужен.
+
+[phrases]
+Jahody vyzerajú pekne, ale vôbec nevoňajú. | Клубника выглядит красиво, но совсем не пахнет.
+Na tržnici je to drahšie, ale chutí to lepšie. | На рынке дороже, зато вкуснее.

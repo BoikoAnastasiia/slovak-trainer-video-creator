@@ -1,0 +1,47 @@
+zamestnávateľ | работодатель
+Koľko múky tam treba? Asi {200=dvesto} gramov. | Сколько туда нужно муки́? Где-то {200=двести} грамм.
+Prosím si štyri rožky. | Четыре булочки, пожалуйста.
+tekvicová polievka | тыквенный суп
+veľkosť | размер
+Poslala som vám životopis. | Я отправила вам резюме.
+balík | посылка
+Obleč si bundu, vonku je zima. | Надень куртку, на улице холодно.
+žltý | жёлтый
+fialový klobúk | фиолетовая шляпа
+Tá farba ti pristane. | Тебе идёт этот цвет.
+opasok | ремень
+občiansky | паспорт (удостоверение личности)
+rukavice | перчатки
+vlani | в прошлом году
+To je naozaj lacné. | Это правда дёшево.
+Zrazu som si všimla, že prší. | Вдруг я заметила, что идёт дождь.
+Bloček? | Чек нужен? (продавец)
+Dvakrát červené Marlboro, prosím. | Две пачки красного Мальборо, пожалуйста.
+prezúvanie | переобувка
+oblek | костюм (мужской)
+sprepitné | чаевые
+pohár | стакан, бокал
+polievka | суп
+Máte niečo ľahšie? Toto je na mňa príliš mastné. | У вас есть что-нибудь полегче? Это для меня слишком жирное.
+Odpadol mi gombík. | У меня оторвалась пуговица.
+Ideme na vianočné trhy na punč? | Пойдём на рождественскую ярмарку на пунш?
+Hlásim sa na pozíciu programátorky. | Я откликаюсь на вакансию программиста.
+Do Bratislavy som sa presťahovala v roku {2022=dvetisíc dvadsaťdva}. | Я переехала в Братиславу в {2022=две тысячи двадцать втором} году.
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Inak, predstav si, čo sa stalo! | Кстати, представь себе, что случилось!
+Cez víkend pôjdeme na huby. | На выходных пойдём за грибами.
+teplé ponožky | тёплые носки
+Spolu alebo zvlášť? | Вместе или раздельно? (официант)
+päť húb | пять грибов
+Obujem si čižmy. | Я обую сапоги.
+Mám sa dobre, len som trochu unavená. | Всё хорошо, только немного устала.
+Za rok som ušetrila {3 000=tritisíc} eur. | За год я накопила {3 000=три тысячи} евро.
+Dve vrecká slnečnicových semienok. | Две пачки семечек.
+samoobslužná pokladňa | касса самообслуживания
+Ponožky sú z vlny. | Носки из шерсти.
+výmenný lístok | направление
+v lese | в лесу
+Chýba vám potvrdenie o ubytovaní. | У вас не хватает подтверждения о проживании.
+vyváženie kolies | балансировка колёс
+Pozor! | Осторожно!
+Povedzte mi niečo o sebe. Volám sa Anna, som programátorka a mám päť rokov skúseností. | Расскажите о себе. Меня зовут Анна, я программистка, у меня пять лет опыта.

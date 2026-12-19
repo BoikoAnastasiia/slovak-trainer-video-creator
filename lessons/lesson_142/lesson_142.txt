@@ -1,0 +1,127 @@
+number: 142
+title: Одежда: лето и тепло
+reps_old: 2
+thumb: Je mi teplo! | Šaty, tričko, plavky
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+
+[review]
+# Часть 1: повторяем урок 141 (только словацкий)
+Je mi zima.
+Obleč si bundu, vonku je zima.
+Kúpila som si čierny kabát.
+Môžem si to vyskúšať?
+Kde je kabínka?
+Máte to vo veľkosti M?
+Je mi to malé.
+Ten sveter je vlnený.
+Kožená bunda je drahá, ale pekná.
+Tieto rifle sú príliš dlhé.
+
+[new_words]
+# Часть 2: новые слова (в частях 3 и 4)
+tričko | футболка
+tielko | майка
+košeľa | рубашка
+blúzka | блузка
+šaty | платье (всегда мн. число)
+sukňa | юбка
+kraťasy | шорты
+sandále | сандалии
+šľapky | шлёпанцы
+plavky | купальник, плавки
+klobúk | шляпа
+šiltovka | кепка
+slnečné okuliare | солнечные очки
+pláž | пляж
+leto | лето
+
+[new]
+# Часть 2: новые фразы
+Je mi teplo. | Мне жарко.
+Tie šaty sú krásne! | Это платье красивое!
+Kúpila som si žlté šaty a biele sandále. | Я купила жёлтое платье и белые сандалии.
+Ľanová košeľa je v lete najlepšia. | Льняная рубашка летом лучше всего.
+Je to stopercentná bavlna? | Это стопроцентный хлопок?
+Tá farba ti pristane. | Тебе идёт этот цвет.
+Sedí mi to. | Мне это хорошо сидит.
+Zoberiem si plavky a šľapky. | Возьму купальник и шлёпанцы.
+Na pláž si zoberiem klobúk a slnečné okuliare. | На пляж возьму шляпу и солнечные очки.
+Máte túto sukňu v inej farbe? | У вас есть эта юбка другого цве́та?
+
+[short]
+# Часть 3: слова из уроков 138–141 (+ новые слова урока автоматически)
+čašník | официант
+účet | счёт
+šálka | чашка
+sprepitné | чаевые
+lekáreň | аптека
+priezvisko | фамилия
+pohovor | собеседование
+plat | зарплата
+dovolenka | отпуск
+nastúpiť | выйти на работу
+bunda | куртка
+kabát | пальто
+sveter | свитер
+mikina | худи
+šál | шарф
+čiapka | шапка
+rukavice | перчатки
+čižmy | сапоги
+nohavice | брюки
+rifle | джинсы
+
+[words]
+# Часть 4: цвета, ткани и формы (вперемешку с фразами)
+červený | красный
+žltý | жёлтый
+zelený | зелёный
+ružový | розовый
+oranžový | оранжевый
+fialový | фиолетовый
+svetlomodrý | голубой
+červené tričko | красная футболка
+zelená sukňa | зелёная юбка
+ružové šaty | розовое платье
+biela košeľa | белая рубашка
+bavlna | хлопок
+bavlnený | хлопковый
+ľan | лён
+ľanový | льняной
+hodváb | шёлк
+hodvábny | шёлковый
+hodvábna blúzka | шёлковая блузка
+letný | летний
+krátky rukáv | короткий рукав
+dlhý rukáv | длинный рукав
+pánske plavky | мужские плавки
+žlté šaty | жёлтое платье
+zelené kraťasy | зелёные шорты
+fialový klobúk | фиолетовая шляпа
+oranžové plavky | оранжевый купальник
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Tie kraťasy sú mi malé. | Эти шорты мне малы.
+Mám rada bavlnené tričká. | Я люблю хлопковые футболки.
+Hľadám košeľu s krátkym rukávom. | Я ищу рубашку с коротким рукавом.
+Tá sukňa je príliš krátka. | Эта юбка слишком короткая.
+Kde sú moje slnečné okuliare? | Где мои солнечные очки?
+On nosí šiltovku aj v zime. | Он носит кепку даже зимой.
+Hodvábna blúzka sa musí prať ručne. | Шёлковую блузку надо стирать вручную.
+Vyzlečiem si tričko, je mi teplo. | Сниму футболку, мне жарко.
+V lete nosím ľanové šaty. | Летом я ношу льняное платье.
+Tie šaty ti pristanú. | Тебе идёт это платье.
+Dnes je tridsať stupňov. | Сегодня тридцать градусов.
+Toto tričko je z bavlny. | Эта футболка из хлопка.
+
+[old]
+# Часть 4: старые фразы из уроков 137–141
+Prosím si tašku. | Пакет, пожалуйста.
+Zaplatím kartou. | Заплачу картой.
+Je mi zima. | Мне холодно.
+Môžem si to vyskúšať? | Можно примерить?
+Idem na dovolenku. | Я еду в отпуск.
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.

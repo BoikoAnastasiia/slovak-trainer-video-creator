@@ -1,0 +1,85 @@
+number: 172
+title: Падежи: винительный — кого? что?
+thumb: Zavolajte vedúceho, prosím. | Poproste recepčnú o kľúč.
+review_topic: уроке про дательный падеж
+intro: Продолжаем серию про падежи. Сегодня винительный: он отвечает на вопросы «кого?» и «что?». Кого мы ждём, зовём, кого просим, что ищем и покупаем. Главное правило: если это человек мужского рода, слово получает новое окончание, и прилагательное рядом тоже меняется. А если это вещь мужского рода, слово не меняется совсем. Женские слова заканчиваются на «у». И будьте внимательны: по-русски мы просим у кого-то и знакомим с кем-то, а по-словацки в обоих случаях просто винительный.
+desc: Словацкие падежи: винительный (koho? čo?). Мужской род живое: frajera, vedúceho, tlmočníka, veterinára — и прилагательное: svojho frajera. Мужской род неживое не меняется: záručný list, taxík. Женский род -u: recepčnú, žehličku, zubnú kefku, letenku. Poproste recepčnú o druhý kľúč. Zavolajte vedúceho, prosím. Predstavíš mi svojho frajera?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про дательный падеж (только словацкий)
+Zavolaj synovcovi, nech príde skôr.
+Vnučkám čítam rozprávky pred spaním.
+Ujovi sa nepáči môj snúbenec.
+Posuň kreslo bližšie k lampe.
+Vďaka novému budíku už nemeškám.
+Nesadaj si tak blízko k televízoru!
+Kvôli hlučnému mixéru sme sa zobudili.
+Daj ten darček tete, nie ujovi.
+Vďaka žalúziám je v spálni tma aj cez deň.
+
+[new_words]
+# Часть 2: кого? что? (в частях 3 и 4)
+frajera | парня
+recepčnú | администратора (на ресепшене)
+vedúceho | заведующего, начальника
+tlmočníka | переводчика
+žehličku | утюг
+zubnú kefku | зубную щётку
+letenku | авиабилет
+záručný list | гарантийный талон
+
+[new]
+# Часть 2: винительный в живых фразах
+Predstavíš mi svojho frajera? | Познакомишь меня со своим парнем?
+Poproste recepčnú o druhý kľúč. | Попросите у администратора второй ключ.
+Zavolajte vedúceho, prosím. | Позовите, пожалуйста, заведующего.
+Na cudzineckú políciu si vezmite tlmočníka. | В полицию по делам иностранцев возьмите переводчика.
+Zapni žehličku, musím vyžehliť košeľu. | Включи утюг, мне нужно погладить рубашку.
+Zabudla som si zubnú kefku. | Я забыла зубную щётку.
+Kúpili sme lacnú letenku do Londýna. | Мы купили дешёвый авиабилет в Лондон.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+ujovi | дяде
+synovcovi | племяннику
+vďaka budíku | благодаря будильнику
+kvôli mixéru | из-за миксера
+oproti mikrovlnke | напротив микроволновки
+kvôli prievanu | из-за сквозняка
+z gauča | с дивана
+bez paplóna | без одеяла
+do koša | в мусорку
+vankúš – vankúše | подушка — подушки
+cudzinecká polícia | полиция по делам иностранцев
+asi | наверное
+hneď | сразу, сейчас же
+
+[words]
+# Часть 4: ещё винительный
+veterinára | ветеринара
+opatrovateľku | няню
+upratovačku | уборщицу
+Hľadám parkovacie miesto. | Ищу парковочное место.
+zmrzlinu | мороженое
+noviny | газету
+
+[phrases]
+# Часть 4: разговор
+Nemôžem nájsť záručný list od práčky. | Не могу найти гарантийный талон от стиральной машины.
+Zavolaj mi taxík, prosím. | Вызови мне такси, пожалуйста.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# kuriéra | курьера (слишком просто)
+# psa | собаку (как в русском)
+# bicykel | велосипед
+# zaťa, nevestu, pravnúčatá | зятя, невестку, правнуков
+# ovládač | пульт
+# nové obliečky | новое постельное бельё
+# metlu, vedro, handru | веник, ведро, тряпку

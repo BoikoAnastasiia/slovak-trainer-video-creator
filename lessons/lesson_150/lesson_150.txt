@@ -1,0 +1,107 @@
+number: 150
+title: Готовка: на кухне
+thumb: Čo dnes uvaríme? | Nakrájaj cibuľu.
+review_topic: уроке про полицию по делам иностранцев
+intro: Сегодня мы на кухне: режем, жарим, варим и печём. Учимся понимать рецепт и говорить, что делать. Запомните: «му́ка» по-словацки — это мука́ для теста, а «па́нвица» — сковородка.
+desc: Готовка по-словацки: кухня, продукты и кухонные глаголы. Nakrájaj cibuľu nadrobno, opražím ju na panvici, pečieme to 40 minút pri 180 stupňoch, pridaj trochu soli a korenia.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про полицию по делам иностранцев (только словацкий)
+Mám termín na deviatu.
+Prišla som si podať žiadosť o predĺženie pobytu.
+Aké doklady potrebujem?
+Chýba vám potvrdenie o ubytovaní.
+Počkajte, kým vás vyvolajú.
+Poplatok zaplatíte v automate.
+Povolenie si môžete prevziať o {30=tridsať} dní.
+Prepáčte, nerozumiem. Môžete hovoriť pomalšie?
+Kde si mám vziať poradové číslo?
+
+[new_words]
+# Часть 2: кухня (в частях 3 и 4)
+hrniec | кастрюля
+panvica | сковородка
+cibuľa | лук
+cesnak | чеснок
+múka | мука́
+krájať | резать
+smažiť | жарить
+piecť | печь (в духовке)
+
+[new]
+# Часть 2: готовим
+Nakrájaj cibuľu nadrobno. | Нарежь лук мелко.
+Cibuľu opražím na panvici. | Лук я обжарю на сковородке.
+Daj vodu do hrnca a počkaj, kým zovrie. | Налей воду в кастрюлю и подожди, пока закипит.
+Koľko múky tam treba? Asi {200=dvesto} gramov. | Сколько туда нужно муки́? Где-то {200=двести} грамм.
+Pečieme to {40=štyridsať} minút pri {180=stoosemdesiatich} stupňoch. | Печём {40=сорок} минут при {180=ста восьмидесяти} градусах.
+Pridaj trochu soli a korenia. | Добавь немного соли и перца.
+Nesmaž to príliš dlho, pripáli sa to. | Не жарь слишком долго, а то подгорит.
+
+[short]
+# Часть 3: слова прошлых уроков: полиция, почта, кафе, числа (+ новые слова урока автоматически)
+žiadosť | заявление
+termín | запись (на приём)
+potvrdenie | справка, подтверждение
+poplatok | пошлина, сбор
+okienko | окошко
+balík | посылка
+schránka | почтовый ящик
+oznámenie | извещение
+polievka | суп
+účet | счёт
+pokladňa | касса
+štyridsať | сорок
+päťdesiat | пятьдесят
+dvesto | двести
+päťsto | пятьсот
+tisíc | тысяча
+polovica | половина
+rok | год
+asi | наверное
+hneď | сразу, сейчас же
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: на кухне
+na masle | на сливочном масле
+nadrobno | мелко
+dve vajcia | два яйца́
+pol kila múky | полкило муки́
+strúhaný syr | тёртый сыр
+Je to hotové. | Готово.
+
+[phrases]
+# Часть 4: на кухне
+Čo dnes uvaríme? | Что сегодня приготовим?
+Voňia to výborne! | Пахнет отлично!
+
+[old]
+# Часть 4: старые фразы про еду (остальное старое скрипт доберёт сам до 35 %)
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Akú kávu piješ? Čiernu, bez cukru. | Какой кофе ты пьёшь? Чёрный, без сахара.
+Radšej si dám čaj. | Лучше я возьму чай.
+Syr je dnes v akcii. | Сыр сегодня по акции.
+Prepáčte, nerozumiem. Môžete hovoriť pomalšie? | Извините, я не понимаю. Можете говорить помедленнее?
+Koľko to stojí spolu? | Сколько всего?
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# variť | варить, готовить
+# miešať | мешать
+# rúra | духовка
+# sporák | плита
+# lyžica | ложка
+# vajce | яйцо
+# mlieko | молоко
+# cukor | сахар
+# olej | растительное масло
+# zemiaky | картошка
+# Ošúpem zemiaky. | Я почищу картошку.
+# Rúru predhrej na {180=stoosemdesiat} stupňov. | Разогрей духовку до {180=ста восьмидесяти} градусов.
+# Vymiešaj vajcia s cukrom. | Взбей яйца с сахаром.
+# Polievka sa varí pol hodiny. | Суп варится полчаса.
+# Môžeš ochutnať? | Можешь попробовать?

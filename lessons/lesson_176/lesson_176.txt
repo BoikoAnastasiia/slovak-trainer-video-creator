@@ -1,0 +1,80 @@
+number: 176
+title: Покупаем рождественские подарки
+thumb: Môžete mi to zabaliť ako darček? | Všetko na poslednú chvíľu!
+review_topic: уроке про Святого Николая
+intro: Скоро Рождество, и время покупать подарки. Сегодня учимся попросить упаковать покупку как подарок, купить подарочный сертификат и понять продавца: можно ли обменять или вернуть товар и что для этого нужно. И признаемся честно: многие из нас всё покупают в последний момент.
+desc: Рождественские подарки по-словацки: подарочная упаковка, подарочный сертификат, распродажа, обмен и возврат товара, чек, переполненные магазины, книжный магазин, парфюмерия, магазин игрушек. Môžete mi to zabaliť ako darček? Ak sa to nebude páčiť, môžete to vymeniť do tridsiatich dní. Všetko kupujem na poslednú chvíľu.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про Микулаша (только словацкий)
+Mikuláš prichádza v noci z piateho na šiesteho decembra.
+Deti si večer vyčistia čižmy a dajú ich do okna.
+Ráno sú v čižmách sladkosti a mandarínky.
+Zlobivé deti dostanú uhlie alebo zemiak.
+Mikuláš chodí s čertom a anjelom.
+Bol si tento rok poslušný?
+Zarecituj básničku a dostaneš balíček.
+V škôlke bude zajtra Mikuláš, deti sa už tešia.
+Na Mikuláša si dávame malé darčeky aj v práci.
+
+[new_words]
+# Часть 2: покупаем подарки (в частях 3 и 4)
+darčekový poukaz | подарочный сертификат
+darčekové balenie | подарочная упаковка
+výpredaj | распродажа
+vrátiť tovar | вернуть товар
+vymeniť za inú veľkosť | обменять на другой размер
+na poslednú chvíľu | в последний момент
+nákupný zoznam | список покупок
+preplnené obchody | переполненные магазины
+
+[new]
+# Часть 2: в магазине
+Môžete mi to zabaliť ako darček? | Можете упаковать это как подарок?
+Darčekové balenie je zadarmo. | Подарочная упаковка бесплатно.
+Ak sa to nebude páčiť, môžete to vymeniť do tridsiatich dní. | Если не понравится, можно обменять в течение тридцати дней.
+Bez bločku to nemôžeme vrátiť. | Без чека мы не можем это вернуть.
+Potrebujem darčekový poukaz na päťdesiat eur. | Мне нужен подарочный сертификат на пятьдесят евро.
+Nemám nápad, čo kúpiť svokre. | Не знаю, что купить свекрови.
+Všetko kupujem na poslednú chvíľu. | Я всё покупаю в последний момент.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+Mikuláš | Святой Николай
+čert | чёрт
+uhlie | уголь
+sladkosti | сладости
+vyčistené čižmy | начищенные сапоги
+zlobivé deti | непослушные дети
+básnička | стишок
+v nákupnom centre | в торговом центре
+zľava | скидка
+pokladňa | касса
+darček | подарок
+asi | наверное
+
+[words]
+# Часть 4: ещё в магазине
+baliaci papier | упаковочная бумага
+stuha | лента
+Je to posledný kus? | Это последний экземпляр?
+kníhkupectvo | книжный магазин
+parfuméria | парфюмерия
+hračkárstvo | магазин игрушек
+
+[phrases]
+# Часть 4: разговор
+Tento rok si dávame len jeden darček, inak je to drahé. | В этом году дарим друг другу только по одному подарку, иначе дорого.
+Kde je tu najbližšie hračkárstvo? | Где здесь ближайший магазин игрушек?
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Máte to aj v inej farbe? | У вас есть это в другом цвете?
+# poukaz na masáž | сертификат на массаж
+# Doručíte to do Vianoc? | Доставите до Рождества?

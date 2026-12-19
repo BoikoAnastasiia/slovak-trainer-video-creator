@@ -1,0 +1,36 @@
+number: 18
+title: Приметы: держу пальцы, стучу по дереву и угол стола
+thumb: Držím ti palce! | Zaklopem na drevo!
+intro: Завтра у Оксаны экзамен по вождению. Коллега желает удачи и рассказывает о словацких приметах.
+desc: Словацкий на слух: словацкие приметы, коллеги на «ты». Держу пальцы (držím ti palce — у словаков большой палец прячут в ладони, а не держат кулачки), стучу по дереву (zaklopem na drevo), угол стола (na roh stola si nesadaj — семь лет не выйдешь замуж), разбитое зеркало (rozbité zrkadlo), чёрная кошка (čierna mačka), гадание на святую Люцию (13 декабря, тринадцать имён на бумажках), яблоко в Сочельник (rozkrojiť jablko na polovicu — режем пополам, звёздочка внутри к здоровью). Полезно знать: «Snáď to zvládnem» — «Надеюсь, справлюсь»; «skúška z autoškoly» — экзамен по вождению. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Петер
+role_O: Оксана
+voice_P: sk-SK-LukasNeural
+voice_O: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Oksana, zajtra máš skúšku z autoškoly, však? Držím ti palce! | Оксана, завтра у тебя экзамен по вождению, да? Держу за тебя пальцы!
+O: Palce? U nás sa držia päste. | Пальцы? У нас держат кулачки.
+P: U nás palce. Takto, schované v dlani. | А у нас пальцы. Вот так, спрятанные в ладони.
+O: Dobre, ďakujem. Snáď to zvládnem. | Хорошо, спасибо. Надеюсь, справлюсь.
+P: Určite to zvládneš. Zaklopem na drevo! | Точно справишься. Стучу по дереву!
+O: Aj vy klopete na drevo? A pľujete cez plece? | Вы тоже стучите по дереву? А через плечо плюёте?
+P: Pľuť nie, to len u vás. My len klopeme. A sadni si, prečo stojíš? | Нет, плевать — это у вас. Мы только стучим. Да садись, чего стоишь?
+O: Tu je voľné miesto, na rohu stola. | Вот свободное место, на углу стола.
+P: Nie, nie! Na roh stola si nesadaj, sedem rokov sa nevydáš! | Нет-нет! На угол не садись, семь лет замуж не выйдешь!
+O: To hovorí aj moja babka! Tak to máme rovnaké. | Это и моя бабушка говорит! Значит, у нас это одинаково.
+P: Veľa vecí je rovnakých. Rozbité zrkadlo — sedem rokov nešťastia. | Многое одинаково. Разбитое зеркало — семь лет несчастий.
+O: A čierna mačka? | А чёрная кошка?
+P: Keď ti prebehne cez cestu, niektorí to radšej obídu. Ja nie, ja mám mačku doma. | Если она перебежит дорогу, некоторые идут в обход. А я нет, у меня дома своя кошка.
+O: A sú aj nejaké čisto slovenské? | А есть какие-то чисто словацкие?
+P: Na Luciu, trinásteho decembra, dievčatá napíšu na papieriky trinásť chlapčenských mien. | На святую Люцию, тринадцатого декабря, девушки пишут на бумажках тринадцать мужских имён.
+O: A potom? | А потом?
+P: Každý deň jeden papierik spália. Posledný, čo ostane na Štedrý deň, je meno budúceho manžela. | Каждый день сжигают по одной бумажке. Последняя, что останется в Сочельник, — имя будущего мужа.
+O: To je romantické! A čo ešte na Vianoce? | Как романтично! А что ещё на Рождество?
+P: Na Štedrý večer rozkrojíme jablko na polovicu. Keď je vo vnútri hviezdička, celý rok budeš zdravá. | В Сочельник режем яблоко пополам. Если внутри звёздочка, весь год будешь здорова.
+O: A keď je tam červík? | А если там червячок?
+P: Tak to radšej nikomu nehovor a rýchlo ho zjedz! | Тогда лучше никому не говори и быстро его съешь!
+O: Dobre. Tak zajtra mi drž palce! | Ладно. Тогда завтра держи за меня пальцы!
+P: Držím! A keď skúšku spravíš, ideme oslavovať. | Держу! А когда сдашь, идём праздновать.

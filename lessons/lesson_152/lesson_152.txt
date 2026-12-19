@@ -1,0 +1,99 @@
+number: 152
+title: У врача: простуда, грипп и самочувствие
+thumb: Čo vás trápi? | Je mi zle.
+review_topic: уроке про окончания
+intro: Сейчас сезон гриппа, поэтому идём к врачу. Учимся сказать, что болит, как давно и как мы себя чувствуем, и понимать вопросы врача. Запомните: «хри́пка» — это грипп, «те́плота» — температура, а «пе́енка» — больничный.
+desc: У врача по-словацки: простуда и грипп, температура, слабость, тошнота, кашель, насморк, больничный. Som objednaná na desiatu, čo vás trápi?, je mi zle a mám teplotu, bolí ma hlava a hrdlo, odkedy to máte?, beriete nejaké lieky?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про окончания (только словацкий)
+Idem k lekárovi.
+Bola som u lekára.
+Opýtam sa šéfa.
+Idem s kamarátom do kina.
+Zavolám mame.
+Balík som nechala u susedky.
+Rozprávali sme sa o práci.
+Odkiaľ ideš? Z pošty.
+Po práci idem k lekárovi a potom na poštu.
+
+[new_words]
+# Часть 2: болезнь и симптомы (в частях 3 и 4)
+chrípka | грипп
+prechladnutie | простуда
+teplota | температура
+kašeľ | кашель
+nádcha | насморк
+slabosť | слабость
+nevoľnosť | тошнота
+lieky | лекарства
+
+[new]
+# Часть 2: на приёме у врача
+Som objednaná na desiatu. | У меня запись на десять.
+Čo vás trápi? | Что вас беспокоит?
+Je mi zle a mám teplotu. | Мне плохо, и у меня температура.
+Bolí ma hlava a hrdlo. | У меня болит голова и горло.
+Odkedy to máte? Asi tri dni. | Как давно это у вас? Дня три.
+Beriete nejaké lieky? | Вы принимаете какие-нибудь лекарства?
+Predpíšem vám lieky a dám vám {PN-ku=péenku}. | Я выпишу вам лекарства и больничный.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+lekár | врач
+lekáreň | аптека
+termín | запись (на приём)
+potvrdenie | справка, подтверждение
+poplatok | пошлина, сбор
+žiadosť | заявление
+šéf | начальник
+kamarát | друг
+kuchyňa | кухня
+balík | посылка
+oznámenie | извещение
+hrniec | кастрюля
+cibuľa | лук
+účet | счёт
+pokladňa | касса
+asi | наверное
+hneď | сразу, сейчас же
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: симптомы
+Je mi na vracanie. | Меня тошнит.
+Točí sa mi hlava. | У меня кружи́тся голова.
+Bolí ma brucho. | У меня болит живот.
+nemám chuť do jedla | нет аппетита
+teplota {38=tridsaťosem} | температура {38=тридцать восемь}
+kartička poistenca | карточка страховки
+
+[phrases]
+# Часть 4: что сказать и что услышать
+Kašlem a mám nádchu. | Я кашляю, и у меня насморк.
+Zostaňte doma a pite veľa tekutín. | Оставайтесь дома и пейте много жидкости.
+
+[old]
+# Часть 4: старые фразы, которые пригодятся у врача (остальное старое скрипт доберёт сам до 35 %)
+Mám termín na deviatu. | У меня запись на девять.
+Ráno som bola v lekárni. | Утром я была в аптеке.
+Bola som u lekára. | Я была у врача.
+Som unavená. | Я устала.
+Zaplatím kartou. | Заплачу картой.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Užívajte to ráno a večer. | Принимайте это утром и вечером.
+# Natierajte to dvakrát denne. | Мажьте это два раза в день.
+# Príďte na kontrolu o dva týždne. | Приходите на контроль через две недели.
+# Je to horšie po jedle. | После еды хуже.
+# Bolí to? | Больно?
+# výmenný lístok | направление
+# masť | мазь
+# tabletky | таблетки
+# recept | рецепт
+# Mám suchú kožu. | У меня сухая кожа.

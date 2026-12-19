@@ -1,0 +1,80 @@
+number: 175
+title: Святой Николай: сапоги на окне, чёрт и ангел
+thumb: Mikuláš, čert a anjel | Bol si poslušný?
+review_topic: уроке про творительный падеж
+intro: Шестого декабря в Словакии празднуют день Святого Николая. Вечером накануне дети чистят сапоги и ставят их на окно, а утром находят там сладости и мандарины. Тем, кто плохо себя вёл, могут положить уголь или картошку. Николай ходит вместе с чёртом и ангелом, приходит в детские сады и в школы, а дети рассказывают ему стишки.
+desc: Mikuláš по-словацки: 6 декабря, начищенные сапоги на окне, сладости и мандарины, уголь для непослушных, чёрт и ангел, стишок в детском саду. Deti si večer vyčistia čižmy a dajú ich do okna. Ráno sú v čižmách sladkosti a mandarínky. Bol si tento rok poslušný? Zarecituj básničku a dostaneš balíček.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про творительный падеж (только словацкий)
+Prehliadka hradu je so sprievodcom.
+V práci hovorím s cudzincami po anglicky.
+Ráno sa v električke tlačím s dôchodcami.
+Musím byť milá so zákazníkmi, aj keď sú drzí.
+Čo s batožinou, ak nás neubytujú skôr?
+Tento dokument musí byť s pečiatkou a podpisom.
+Lístok do prvej triedy je s doplatkom.
+Volala som s mechanikom pred hodinou, auto ešte nie je hotové.
+Chceli by sme izbu s výhľadom na Dunaj.
+
+[new_words]
+# Часть 2: Микулаш (в частях 3 и 4)
+Mikuláš | Святой Николай
+čert | чёрт
+anjel | ангел
+uhlie | уголь
+sladkosti | сладости
+vyčistené čižmy | начищенные сапоги
+zlobivé deti | непослушные дети
+balíček | подарок, пакетик
+
+[new]
+# Часть 2: как празднуют
+Mikuláš prichádza v noci z piateho na šiesteho decembra. | Николай приходит в ночь с пятого на шестое декабря.
+Deti si večer vyčistia čižmy a dajú ich do okna. | Вечером дети чистят сапоги и ставят их на окно.
+Ráno sú v čižmách sladkosti a mandarínky. | Утром в сапогах сладости и мандарины.
+Zlobivé deti dostanú uhlie alebo zemiak. | Непослушные дети получают уголь или картошку.
+Mikuláš chodí s čertom a anjelom. | Николай ходит с чёртом и ангелом.
+Bol si tento rok poslušný? | Ты в этом году был послушным?
+Zarecituj básničku a dostaneš balíček. | Расскажи стишок — и получишь подарок.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+Vianoce | Рождество
+stromček | ёлочка
+darček | подарок
+vianočné trhy | рождественская ярмарка
+so sprievodcom | с экскурсоводом
+s dôchodcami | с пенсионерами
+s batožinou | с багажом
+pred týždňom | неделю назад
+pred hodinou | час назад
+so zárukou | с гарантией
+asi | наверное
+hneď | сразу, сейчас же
+
+[words]
+# Часть 4: ещё про Микулаша
+mandarínky | мандарины
+čokoládový Mikuláš | шоколадный Николай
+básnička | стишок
+poslušný | послушный
+rozdávať darčeky | раздавать подарки
+v škôlke | в детском саду
+
+[phrases]
+# Часть 4: разговор
+V škôlke bude zajtra Mikuláš, deti sa už tešia. | Завтра в садик придёт Николай, дети уже ждут.
+Na Mikuláša si dávame malé darčeky aj v práci. | На Николая мы дарим маленькие подарки и на работе.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# adventný veniec | рождественский венок
+# adventný kalendár | адвент-календарь
+# Lucia (13. decembra) | день святой Люции

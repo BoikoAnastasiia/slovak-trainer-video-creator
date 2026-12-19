@@ -1,0 +1,83 @@
+number: 171
+title: Падежи: дательный — кому? чему?
+thumb: Zavolaj synovcovi! | Vďaka novému budíku už nemeškám.
+review_topic: уроке про родительный падеж
+intro: Продолжаем серию про падежи. Сегодня дательный: он отвечает на вопросы «кому?» и «чему?». Кому мы что-то даём, звоним, кому что-то нравится. У мужчин тут особое окончание, а во множественном числе свои. И ещё две ловушки: по-русски «из-за» и «напротив» требуют родительного падежа, а по-словацки после этих слов идёт дательный.
+desc: Словацкие падежи: дательный (komu? čomu?). Окончание -ovi у мужчин: ujovi, synovcovi, snúbencovi. Множественное число -om / -ám: vnučkám, krstným rodičom. После k / ku, vďaka, kvôli, oproti. Глаголы dať, zavolať, páčiť sa. Ujovi sa nepáči môj snúbenec. Vďaka novému budíku už nemeškám. Kvôli hlučnému mixéru sme sa zobudili.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про родительный падеж (только словацкий)
+Tento darček je od mojej sesternice.
+Cez víkend sme boli u svokrovcov.
+Nemáme dosť vidličiek pre všetkých hostí.
+Vstaň z gauča a poď mi pomôcť!
+Bez záclon je izba príliš svetlá.
+Kúpili sme päť párov papúč.
+Je to auto môjho manžela.
+Svokra nemá rada, keď prídeme bez detí.
+Na stole je päť tanierov, ale ani jedna vidlička.
+
+[new_words]
+# Часть 2: кому? чему? (в частях 3 и 4)
+ujovi | дяде
+tete | тёте
+synovcovi | племяннику
+vnučkám | внучкам
+ku kreslu | к креслу
+k lampe | к лампе
+vďaka budíku | благодаря будильнику
+kvôli mixéru | из-за миксера
+
+[new]
+# Часть 2: дательный в живых фразах
+Zavolaj synovcovi, nech príde skôr. | Позвони племяннику, пусть придёт пораньше.
+Vnučkám čítam rozprávky pred spaním. | Внучкам я читаю сказки перед сном.
+Ujovi sa nepáči môj snúbenec. | Дяде не нравится мой жених.
+Posuň kreslo bližšie k lampe. | Подвинь кресло поближе к лампе.
+Vďaka novému budíku už nemeškám. | Благодаря новому будильнику я больше не опаздываю.
+Nesadaj si tak blízko k televízoru! | Не садись так близко к телевизору!
+Kvôli hlučnému mixéru sme sa zobudili. | Из-за шумного миксера мы проснулись.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+od svokra | от свёкра
+veľa sestier | много сестёр
+z gauča | с дивана
+bez paplóna | без одеяла
+päť vidličiek | пять вилок
+do batohu | в рюкзак
+vedľa vešiaka | рядом с вешалкой
+z vysávača | из пылесоса
+vankúš – vankúše | подушка — подушки
+nabíjačka – nabíjačky | зарядка — зарядки
+svokra | свекровь (тёща)
+asi | наверное
+hneď | сразу, сейчас же
+
+[words]
+# Часть 4: ещё дательный
+snúbencovi | жениху
+priateľke | девушке, подруге
+krstným rodičom | крёстным
+oproti mikrovlnke | напротив микроволновки
+kvôli prievanu | из-за сквозняка
+ku krabici | к коробке
+
+[phrases]
+# Часть 4: разговор
+Daj ten darček tete, nie ujovi. | Отдай этот подарок тёте, а не дяде.
+Vďaka žalúziám je v spálni tma aj cez deň. | Благодаря жалюзи в спальне темно даже днём.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# ovládač | пульт
+# žehlička | утюг
+# obliečky | постельное бельё
+# vnučka | внучка
+# Pomôž babke s taškami. — это творительный, для урока 174

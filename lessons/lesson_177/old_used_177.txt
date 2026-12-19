@@ -1,0 +1,81 @@
+Postavíme snehuliaka? | Слепим снеговика?
+lekáreň | аптека (не «лікарня»)
+Povedzte mi niečo o sebe. Volám sa Anna, som programátorka a mám päť rokov skúseností. | Расскажите о себе. Меня зовут Анна, я программистка, у меня пять лет опыта.
+tričko | футболка
+Linka stojí, niečo sa pokazilo. | Линия остановилась, что-то сломалось.
+nalačno | натощак
+Posuň kreslo bližšie k lampe. | Подвинь кресло поближе к лампе.
+do koša | в мусорку
+Tá sukňa je príliš krátka. | Эта юбка слишком короткая.
+Zavolajte vedúceho, prosím. | Позовите, пожалуйста, заведующего.
+Nastúpim v decembri. | Я выйду на работу в декабре.
+baliaci papier | упаковочная бумага
+s výhľadom na Dunaj | с видом на Дунай
+Aké je vaše priezvisko? | Какая у вас фамилия?
+ofina | чёлка
+Nič zvláštne. | Ничего особенного.
+vek | возраст (не «век»)
+ponožky | носки
+Teším sa na víkend. | Жду не дождусь выходных.
+Cez víkend sme boli u svokrovcov. | На выходных мы были у родителей мужа.
+bratranec | двоюродный брат
+Koľko stojí vedenie podnikateľského účtu? | Сколько платить за обслуживание счёта для бизнеса?
+Kedy je prestávka na obed? | Когда обеденный перерыв?
+Mám termín na deviatu. | У меня запись на девять.
+V lete nosím ľanové šaty. | Летом я ношу льняное платье.
+Mesačná splátka je {850=osemsto päťdesiat} eur. | Ежемесячный платёж — 850 евро.
+vodoinštalatér | сантехник
+Je to pre dospelého alebo pre dieťa? | Это для взрослого или для ребёнка?
+Bez záclon je izba príliš svetlá. | Без штор комната слишком светлая.
+bežky | беговые лыжи
+Na pláž si zoberiem klobúk a slnečné okuliare. | На пляж возьму шляпу и солнечные очки.
+Rada sa prechádzam po parku. | Я люблю гулять по парку.
+ako čašníčka | официанткой
+Idem k samoobslužnej pokladni. | Я иду к кассе самообслуживания.
+ružové šaty | розовое платье
+hodváb | шёлк
+Kto ma zastúpi? | Кто меня подменит?
+Zavolaj mi taxík, prosím. | Вызови мне такси, пожалуйста.
+Susedia sú hluční, celú noc nespím. | Соседи шумные, всю ночь не сплю.
+ťažká skúška | трудный экзамен
+Včera som bola vo fitku, potom v obchode a večer v reštaurácii. | Вчера я была в зале, потом в магазине, а вечером в ресторане.
+Je mi na vracanie. | Меня тошнит.
+Naši synovia sú už veľkí. | Наши сыновья уже большие.
+kvôli mixéru | из-за миксера
+Kúpili sme päť párov papúč. | Мы купили пять пар тапочек.
+od svokra | от свёкра
+Nejde kúrenie, radiátory sú studené. | Не работает отопление, батареи холодные.
+Nasaď si prilbu! | Надень каску!
+so záchranármi | с бригадой скорой
+Dajte mi jednu batériu. | Дайте мне одну батарейку.
+zips | молния
+Našla som tri huby. | Я нашла три гриба.
+v škôlke | в детском саду
+Kde je moja nabíjačka? | Где моя зарядка?
+zastávka | остановка
+hneď | сразу, сейчас же
+Svokra nemá rada, keď prídeme bez detí. | Свекровь не любит, когда мы приходим без детей.
+dejiny | история
+Bola som vo fitku a potom som varila. | Я была в зале, а потом готовила.
+Aký tvar nechtov chcete? | Какую форму ногтей хотите?
+košeľa | рубашка
+Hľadám dámsku páperovú bundu. | Я ищу женский пуховик.
+sako | пиджак
+poobedná zmena | дневная смена
+od švagra | от брата мужа (жены)
+nevoľnosť | тошнота
+Namiešaj maltu, ale nie príliš riedku. | Замеси раствор, но не слишком жидкий.
+Pridaj trochu soli a korenia. | Добавь немного соли и перца.
+zelená sukňa | зелёная юбка
+sukňa | юбка
+doporučený list | заказное письмо
+Daj vodu do hrnca a počkaj, kým zovrie. | Налей воду в кастрюлю и подожди, пока закипит.
+Môžete sa na to prísť pozrieť? | Можете прийти посмотреть?
+svah | склон (горнолыжный)
+hnedý | коричневый
+Zapnite si pás. | Пристегнитесь.
+Skoro som zabudla. | Я чуть не забыла.
+V Európe sú Vianoce dôležitejší sviatok ako Nový rok. | В Европе Рождество — более важный праздник, чем Новый год.
+drzý čašník | наглый официант
+oproti mikrovlnke | напротив микроволновки
+tabletky na horúčku | таблетки от температуры

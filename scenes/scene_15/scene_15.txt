@@ -1,0 +1,37 @@
+number: 15
+title: Как прошли выходные: горы, тёща и шницели
+thumb: Aký bol víkend? | Krátky, ako vždy.
+intro: Понедельник, утро, кухня на работе. Коллеги рассказывают, как прошли выходные.
+desc: Словацкий на слух: коллеги в понедельник болтают о выходных, на «ты». Как прошли выходные (aký bol víkend), были в Татрах, вид (výhľad), заблудились (stratili ste sa), тёща (svokra), еле дышал (ledva dýchal), лежала на диване, пришли гости (prišla návšteva), без предупреждения (bez ohlásenia), шницели (rezne). Полезно знать: návšteva — это и визит, и сами гости, в единственном числе; «Platí!» — «Договорились!»; chata в горах — приют, где можно поесть и переночевать. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_T: Томаш
+role_L: Ленка
+voice_T: sk-SK-LukasNeural
+voice_L: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+T: Dobré ráno! Aký bol víkend? | Доброе утро! Как прошли выходные?
+L: Krátky, ako vždy. A tvoj? | Быстро, как всегда. А у тебя?
+T: Náročný. Boli sme v Tatrách a dnes ma bolí úplne všetko. | Тяжело. Мы были в Татрах, и сегодня у меня болит абсолютно всё.
+L: V takom počasí? Nebola vám zima? | В такую погоду? Вам не было холодно?
+T: Bola, ale ten výhľad bol úžasný! | Было, но вид был потрясающий!
+L: A kam ste išli? | А куда вы ходили?
+T: Na Popradské pleso. Malo to trvať hodinu a pol, išli sme tri. | К Попрадскому озеру. Должны были дойти за полтора часа, а шли три.
+L: Tri? Stratili ste sa? | Три? Вы заблудились?
+T: Nie, svokra chcela všetko fotiť. | Нет, тёща хотела всё фотографировать.
+L: Ty si bol na horách so svokrou? Si hrdina! | Ты был в горах с тёщей? Да ты герой!
+T: Počkaj, to nie je všetko. Nakoniec bola hore prvá a ja som ledva dýchal. | Подожди, это ещё не всё. В итоге она поднялась первой, а я еле дышал.
+L: Ty si ma pobavil! A dali ste si aspoň niečo dobré? | Ну ты меня насмешил! А вы хоть поели что-нибудь вкусное?
+T: Jasné, kapustnicu na chate. Ja som mal dve porcie. A čo si robila ty? | Конечно, капустняк в горном приюте. Я съел две порции. А ты что делала?
+L: V sobotu som upratovala a v nedeľu som ležala na gauči. | В субботу убирала, а в воскресенье лежала на диване.
+T: To znie lepšie ako moje Tatry. | Звучит лучше, чем мои Татры.
+L: Aj bolo! Kým neprišla návšteva. | Так и было! Пока не пришли гости.
+T: Aká návšteva? | Какие гости?
+L: Rodičia, bez ohlásenia. A ja v pyžame! | Родители, без предупреждения. А я в пижаме!
+T: A mama ti určite hneď pozrela do chladničky. | И мама, конечно, сразу заглянула к тебе в холодильник.
+L: Samozrejme! Teraz mám rezne na celý týždeň. | Разумеется! Теперь у меня шницели на всю неделю.
+T: Rezne? Tak to dnes obedujeme spolu! | Шницели? Тогда сегодня обедаем вместе!
+L: Dobre, ale kávu varíš ty. | Ладно, но кофе варишь ты.
+T: Platí! A čo plánuješ na budúci víkend? | Договорились! А какие планы на следующие выходные?
+L: Nič. A telefón si vypnem! | Никаких. И телефон выключу!

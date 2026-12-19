@@ -1,0 +1,85 @@
+number: 167
+title: В аптеке: от горла, от простуды, без рецепта
+thumb: Potrebujem niečo na hrdlo. | Je to bez receptu?
+review_topic: уроке про множественное число
+intro: Сегодня идём в аптеку: просим что-нибудь от горла, от кашля и от простуды, спрашиваем, нужен ли рецепт, и понимаем, что скажет фармацевт: как принимать и сколько раз в день. Запомните: по-словацки лекарство не «от» кашля, а «на» кашель.
+desc: Словацкий для аптеки: пастилки и таблетки для рассасывания, спрей для горла и носа, сироп от кашля, порошок от простуды, таблетки от температуры, градусник, без рецепта и по рецепту, как принимать. Potrebujem niečo na bolesť hrdla. Máte niečo na prechladnutie bez receptu? Užívajte to trikrát denne po jedle.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про множественное число (только словацкий)
+Na tejto ulici sú tri semafory.
+V sklade je dvanásť paliet.
+Dvaja kamaráti idú na zápas.
+V byte nejdú dve zásuvky.
+Potrebujem päť vriec cementu.
+Koľko zmien máš tento mesiac?
+Poznáš našich nových susedov?
+Daj mi dve kladivá a jednu vŕtačku.
+Bez výpisu z registra vám účet neotvoríme.
+
+[new_words]
+# Часть 2: что купить в аптеке (в частях 3 и 4)
+pastilky na hrdlo | пастилки для горла
+sprej do nosa | спрей для носа
+sirup na kašeľ | сироп от кашля
+prášok na prechladnutie | порошок от простуды
+tabletky na horúčku | таблетки от температуры
+bez receptu | без рецепта
+na recept | по рецепту
+teplomer | градусник
+
+[new]
+# Часть 2: у прилавка
+Potrebujem niečo na bolesť hrdla. | Мне нужно что-нибудь от боли в горле.
+Máte niečo na prechladnutie bez receptu? | У вас есть что-нибудь от простуды без рецепта?
+Je to pre dospelého alebo pre dieťa? | Это для взрослого или для ребёнка?
+Má aj teplotu? | А температура у него есть?
+Užívajte to trikrát denne po jedle. | Принимайте три раза в день после еды.
+Prášok sa rozpustí v teplej vode. | Порошок растворяют в тёплой воде.
+Na tento liek potrebujete recept od lekára. | На это лекарство нужен рецепт от врача.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+lekáreň | аптека
+lieky | лекарства
+chrípka | грипп
+prechladnutie | простуда
+teplota | температура
+kašeľ | кашель
+nádcha | насморк
+slabosť | слабость
+lekár | врач
+pohotovosť | неотложка
+dvaja kolegovia | двое коллег
+päť križovatiek | пять перекрёстков
+bez prilby | без каски
+fľaša vody | бутылка воды
+
+[words]
+# Часть 4: ещё в аптеке
+dvakrát denne | два раза в день
+nalačno | натощак
+kvapky do nosa | капли в нос
+šumivé tablety | шипучие таблетки
+vitamín C | витамин {C=цэ}
+Má to vedľajšie účinky? | У этого есть побочные эффекты?
+
+[phrases]
+# Часть 4: что сказать
+Je to pre priateľa, je prechladnutý a bolí ho hrdlo. | Это для парня, он простыл, и у него болит горло.
+Potrebujem cmúľacie tablety a sprej na hrdlo. | Мне нужны таблетки для рассасывания и спрей для горла.
+
+[old]
+# Часть 4: старые фразы (остальное старое скрипт доберёт сам до 35 %)
+Bolí ma hlava a hrdlo. | У меня болит голова и горло.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Koľko to bude spolu? | Сколько всего? (было много раз)
+# náplasť | пластырь
+# obväz | бинт
+# masť | мазь
+# Je to vhodné aj pre deti? | Это подходит и детям?

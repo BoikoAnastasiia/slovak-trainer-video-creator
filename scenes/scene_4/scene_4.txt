@@ -1,0 +1,34 @@
+number: 4
+title: Остановила полиция: документы и штраф
+thumb: Cestná kontrola. | Fúknite sem, prosím.
+intro: Сценка для водителей. Полиция остановила машину: документы, алкотестер и штраф за скорость.
+desc: Словацкий на слух: живой диалог с дорожной полицией. Проверка документов (права, техпаспорт, удостоверение личности), превышение скорости в населённом пункте, аптечка и светоотражающий жилет, алкотестер, штраф на месте (bloková pokuta), оплата картой через терминал или квитанцией в течение 15 дней, не горит задний фонарь. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Полицейская
+role_V: Водитель
+voice_P: sk-SK-ViktoriaNeural
+voice_V: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň, cestná kontrola. Vodičský preukaz, technický preukaz a doklad totožnosti, prosím. | Добрый день, дорожная проверка. Водительское удостоверение, техпаспорт и паспорт, пожалуйста.
+V: Dobrý deň. Nech sa páči. Stalo sa niečo? | Добрый день. Пожалуйста. Что-то случилось?
+P: Išli ste v obci osemdesiatkou. Tu je povolená päťdesiatka. | Вы ехали по населённому пункту восемьдесят. Здесь разрешено пятьдесят.
+V: Prepáčte, nevšimol som si značku. | Извините, я не заметил знак.
+P: Značka je hneď za kruhovým objazdom. Máte v aute lekárničku a reflexnú vestu? | Знак сразу за круговой развязкой. В машине есть аптечка и светоотражающий жилет?
+V: Áno, lekárničku mám v kufri a vestu pod sedadlom. | Да, аптечка в багажнике, а жилет под сиденьем.
+P: Dobre. Pili ste dnes alkohol? | Хорошо. Вы сегодня пили алкоголь?
+V: Nie, nepil som nič. | Нет, ничего не пил.
+P: Fúknite sem, prosím. Dlho a rovnomerne. | Дуньте сюда, пожалуйста. Долго и равномерно.
+P: Nula, v poriadku. | Ноль, всё в порядке.
+P: Za prekročenie rýchlosti vám môžem dať blokovú pokutu na mieste. Bude to sto eur. | За превышение скорости могу выписать вам штраф на месте. Будет сто евро.
+V: Sto eur? Môžem zaplatiť kartou? | Сто евро? Можно заплатить картой?
+P: Áno, máme terminál. Alebo vám dám šek a zaplatíte do pätnástich dní na pošte alebo cez banku. | Да, у нас есть терминал. Или дам вам квитанцию, и оплата в течение пятнадцати дней на почте или через банк.
+V: Tak radšej kartou, hneď. | Тогда лучше картой, сразу.
+P: Ak s pokutou nesúhlasíte, vec postúpime ďalej na úrad. Súhlasíte? | Если вы не согласны со штрафом, дело передадим дальше, в управление. Согласны?
+V: Áno, súhlasím. | Да, согласен.
+P: Podpíšte sa tu, prosím. Tu máte doklad o zaplatení. | Распишитесь здесь, пожалуйста. Вот квитанция об оплате.
+P: A ešte, nesvieti vám ľavé zadné svetlo. Treba ho čo najskôr opraviť. | И ещё, у вас не горит левый задний фонарь. Нужно починить как можно скорее.
+V: Aha, nevedel som. Ďakujem. | А, не знал. Спасибо.
+P: Doklady si zoberte. Šťastnú cestu a jazdite opatrne. | Документы заберите. Счастливого пути, ездите осторожно.
+V: Ďakujem, dovidenia. | Спасибо, до свидания.

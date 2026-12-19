@@ -1,0 +1,84 @@
+number: 160
+title: Парикмахерская, маникюр и педикюр
+thumb: Len zastrihnúť končeky. | Nie príliš krátko, prosím!
+review_topic: уроке про банк
+intro: Сегодня идём в парикмахерскую и на маникюр. Учимся записаться на стрижку, объяснить, что хотим: подровнять кончики, не слишком коротко, покрасить потемнее. И понимать, что спросит мастер: сколько срезать, помыть ли голову, какую форму ногтей сделать.
+desc: Словацкий для парикмахерской и маникюра: стрижка, чёлка, кончики, окрашивание, укладка, ногти, гель-лак, снятие покрытия, наращивание, педикюр. Chcela by som sa objednať na strih. Len zastrihnúť končeky, prosím. Koľko vám mám zobrať? Aký tvar nechtov chcete?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про банк (только словацкий)
+Chcela by som si založiť dva účty, osobný a podnikateľský.
+Mám živnosť, potrebujem účet na podnikanie.
+Aké je vaše IČO?
+Máte výpis zo živnostenského registra?
+Máte so sebou pas a povolenie na pobyt?
+Karta vám príde poštou do týždňa.
+Môžem mať oba účty v jednej aplikácii?
+Koľko stojí vedenie podnikateľského účtu?
+Môžem si nastaviť trvalý príkaz na odvody?
+
+[new_words]
+# Часть 2: парикмахерская и ногти (в частях 3 и 4)
+kaderníctvo | парикмахерская
+kaderníčka | парикмахер
+strih | стрижка
+ofina | чёлка
+končeky | кончики
+farbenie | окрашивание
+nechty | ногти
+gél lak | гель-лак
+
+[new]
+# Часть 2: у мастера
+Chcela by som sa objednať na strih. | Я бы хотела записаться на стрижку.
+Len zastrihnúť končeky, prosím. | Только подровнять кончики, пожалуйста.
+Koľko vám mám zobrať? | Сколько вам срезать?
+Nie príliš krátko, prosím. | Не слишком коротко, пожалуйста.
+Chcem si prefarbiť vlasy na tmavšie. | Хочу перекрасить волосы потемнее.
+Umyť a vyfénovať? | Помыть и высушить феном?
+Aký tvar nechtov chcete? | Какую форму ногтей хотите?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+osobný účet | личный счёт
+podnikateľský účet | счёт для бизнеса
+živnosť | живность (ИП)
+pobočka | отделение банка
+platobná karta | банковская карта
+odvody | взносы (в соцстрах и страховую)
+podpisový vzor | образец подписи
+termín | запись (на приём)
+tmavý | тёмный
+svetlý | светлый
+pekný | красивый
+krásny | красивый
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: ещё у мастера
+manikúra | маникюр
+pedikúra | педикюр
+odlakovanie | снятие покрытия
+predĺženie nechtov | наращивание ногтей
+fénovanie | укладка феном
+Nebolí to? | Не больно?
+
+[phrases]
+# Часть 4: что сказать мастеру
+Páči sa mi prirodzená farba, nič výrazné. | Мне нравится естественный цвет, ничего яркого.
+Tento odtieň sa mi páči, len o trochu svetlejší. | Мне нравится этот оттенок, только чуть светлее.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# prefarbiť odrasty | покрасить корни
+# melír | мелирование
+# farbenie obočia | покраска бровей
+# Môžem zaplatiť kartou? A toto je pre vás. | Можно заплатить картой? А это вам.

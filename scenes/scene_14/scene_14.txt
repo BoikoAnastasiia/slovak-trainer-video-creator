@@ -1,0 +1,39 @@
+number: 14
+title: Обсуждаем сериал: «Сверхъестественное» до трёх ночи
+thumb: Čo také dobré pozeráš? | Supernatural!
+intro: На работе, перерыв на кофе. Коллеги болтают о сериале.
+desc: Словацкий на слух: коллеги обсуждают сериал «Сверхъестественное» (Supernatural), на «ты». Не выспалась, смотрела до трёх ночи, призраки (duchovia), демоны, вампиры (upíri), сколько сезонов, мне надоело (prestalo ma to baviť), с дубляжом или с субтитрами (s dabingom alebo s titulkami), попкорн (pukance). Осторожно, ложный друг: séria по-словацки — это сезон, а серия — časť. Разговорные словечки: čože, jasné, no hej, nepreháňaj. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_T: Томаш
+role_L: Ленка
+voice_T: sk-SK-LukasNeural
+voice_L: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+T: Ty vyzeráš unavene. Zle si spala? | Ты выглядишь уставшей. Плохо спала?
+L: Skoro vôbec. Do tretej som pozerala seriál. | Почти совсем не спала. До трёх смотрела сериал.
+T: Zase? A čo také dobré pozeráš? | Опять? И что же ты такое хорошее смотришь?
+L: Supernatural. Už druhýkrát od začiatku. | «Сверхъестественное». Уже второй раз с самого начала.
+T: To je to o tých dvoch bratoch, čo lovia duchov? | Это про двух братьев, которые охотятся на призраков?
+L: Presne. Duchov, démonov, upírov, všetko, čo sa hýbe. | Именно. На призраков, демонов, вампиров, на всё, что движется.
+T: Videl som asi dve série a potom ma to prestalo baviť. | Я видел где-то два сезона, а потом мне надоело.
+L: Čože? Veď potom to len začína byť dobré! | Что? Так ведь потом только и начинается самое интересное!
+T: A koľko má sérií? | А сколько там сезонов?
+L: Pätnásť. | Пятнадцать.
+T: Pätnásť? To by som pozeral do dôchodku! | Пятнадцать? Я бы это до пенсии смотрел!
+L: Nepreháňaj. Dve časti denne a za pol roka to máš. | Не преувеличивай. Две серии в день, и за полгода справишься.
+T: A nebojíš sa? Ja by som potom nezaspal. | А тебе не страшно? Я бы потом не заснул.
+L: Na začiatku som sa bála. Teraz sa skôr smejem. | Сначала боялась. Теперь скорее смеюсь.
+T: A ktorý brat sa ti páči viac? | А какой из братьев тебе больше нравится?
+L: {Dean=Dýn}, jasné! Je vtipný, stále je hladný a má krásne auto. | Дин, конечно! Он смешной, вечно голодный, и у него красивая машина.
+T: Vtipný a stále hladný? To som predsa ja! | Смешной и вечно голодный? Так это же я!
+L: No hej, len to auto ti chýba. | Ну да, только машины тебе не хватает.
+T: Moja škodovka je tiež krásna! A pozeráš to s dabingom alebo s titulkami? | Моя «шкода» тоже красивая! А ты смотришь с дубляжом или с субтитрами?
+L: S titulkami. Aspoň si precvičím angličtinu. | С субтитрами. Хоть английский потренирую.
+T: Dobre, presvedčila si ma. Dnes večer si pustím prvú časť. | Ладно, убедила. Сегодня вечером включу первую серию.
+L: Super! Ale nepozeraj to sám potme. | Супер! Только не смотри один в темноте.
+T: Tak príď aj ty. Ja urobím pukance. | Тогда приходи и ты. Я сделаю попкорн.
+L: Dobre. A ja prinesiem soľ. | Хорошо. А я принесу соль.
+T: Soľ? Na pukance? | Соль? Для попкорна?
+L: Nie, proti duchom! | Нет, от призраков!

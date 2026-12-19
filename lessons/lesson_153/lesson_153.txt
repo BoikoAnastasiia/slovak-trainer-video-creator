@@ -1,0 +1,99 @@
+number: 153
+title: Рождество и Новый год: ёлка, подарки и традиции
+thumb: Veselé Vianoce! | Ozdobíme stromček?
+review_topic: уроке про визит к врачу
+intro: Скоро Рождество и Новый год. Учимся наряжать ёлочку и говорить о праздничных традициях. Важно: в Словакии, как и во всей Европе, главный праздник — Рождество, а не Новый год. Подарки получают двадцать четвёртого декабря вечером, и приносит их младенец Иисус, а не Дед Мороз.
+desc: Рождество и Новый год по-словацки: ёлка и украшения, подарки, Štedrý večer, карп и kapustnica, рождественские ярмарки, Silvester и фейерверк. Veselé Vianoce a šťastný nový rok! V Európe sú Vianoce dôležitejší sviatok ako Nový rok.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про визит к врачу (только словацкий)
+Som objednaná na desiatu.
+Čo vás trápi?
+Je mi zle a mám teplotu.
+Bolí ma hlava a hrdlo.
+Odkedy to máte? Asi tri dni.
+Beriete nejaké lieky?
+Predpíšem vám lieky a dám vám {PN-ku=péenku}.
+Kašlem a mám nádchu.
+Zostaňte doma a pite veľa tekutín.
+
+[new_words]
+# Часть 2: Рождество и Новый год (в частях 3 и 4)
+Vianoce | Рождество
+stromček | ёлочка
+ozdoby | украшения (ёлочные)
+svetielka | гирлянда (огоньки)
+darček | подарок
+kapor | карп
+Silvester | новогодняя ночь (31 декабря)
+ohňostroj | фейерверк
+
+[new]
+# Часть 2: праздники
+Veselé Vianoce a šťastný nový rok! | С Рождеством и с Новым годом!
+V Európe sú Vianoce dôležitejší sviatok ako Nový rok. | В Европе Рождество — более важный праздник, чем Новый год.
+Ozdobíme stromček spolu? | Нарядим ёлочку вместе?
+Na stromček dáme gule a svetielka. | На ёлочку повесим шары и гирлянду.
+Darčeky nosí Ježiško, nie Dedo Mráz. | Подарки приносит младенец Иисус (Ježiško), а не Дед Мороз.
+Na Štedrý večer jeme kapustnicu a kapra so zemiakovým šalátom. | В Сочельник мы едим капустный суп и карпа с картофельным салатом.
+Ideme na vianočné trhy na punč? | Пойдём на рождественскую ярмарку на пунш?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+chrípka | грипп
+teplota | температура
+lieky | лекарства
+lekár | врач
+kuchyňa | кухня
+hrniec | кастрюля
+cibuľa | лук
+polievka | суп
+kamarát | друг
+kamarátka | подруга
+balík | посылка
+účet | счёт
+pokladňa | касса
+bunda | куртка
+čiapka | шапка
+rukavice | перчатки
+asi | наверное
+hneď | сразу, сейчас же
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: праздничные слова
+Štedrý deň | Сочельник (24 декабря)
+na Vianoce | на Рождество
+pod stromčekom | под ёлочкой
+vianočné trhy | рождественская ярмарка
+varené víno | глинтвейн
+Pekné sviatky! | Хороших праздников!
+
+[phrases]
+# Часть 4: поговорим о праздниках
+Čo si dostala pod stromček? | Что тебе подарили под ёлочку?
+Silvestra oslávime s kamarátmi. | Новогоднюю ночь мы отметим с друзьями.
+
+[old]
+# Часть 4: старые зимние и уютные фразы (остальное старое скрипт доберёт сам до 35 %)
+Obleč si bundu, vonku je zima. | Надень куртку, на улице холодно.
+Je mi zima. | Мне холодно.
+Večer si zapálim sviečku a prečítam si knihu. | Вечером зажгу свечу и почитаю книгу.
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.
+Čo dnes uvaríme? | Что сегодня приготовим?
+Voňia to výborne! | Пахнет отлично!
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Mikuláš | Миколаш (6 декабря, Николай Чудотворец)
+# oblátky s medom | облатки с мёдом
+# lokše | локше (картофельные лепёшки)
+# šampanské | шампанское
+# polnoc | полночь
+# Kde budeš na Vianoce? Doma s rodinou. | Где ты будешь на Рождество? С семьёй.
+# Pri polnoci si pripijeme šampanským. | В полночь выпьем шампанского.
+# Na Silvestra sú v meste ohňostroje. | В новогоднюю ночь в городе фейерверки.
+# Musím ešte kúpiť darčeky. | Мне ещё нужно купить подарки.

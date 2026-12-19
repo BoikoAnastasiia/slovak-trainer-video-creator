@@ -1,0 +1,46 @@
+mikina | худи, толстовка
+Našla som tri huby. | Я нашла три гриба.
+zelená sukňa | зелёная юбка
+Vyzlečiem si tričko, je mi teplo. | Сниму футболку, мне жарко.
+inak | кстати
+Vyzleč si kabát. | Сними пальто.
+Sadni si aspoň na chvíľu. | Присядь хотя бы на минутку.
+živnosť | ИП (работа на себя)
+vo fitku | в зале
+Od pondelka budem pracovať v novej firme. | С понедельника я буду работать в новой фирме.
+úver | кредит
+Chladnička sa pokazila. | Холодильник сломался.
+hluční susedia | шумные соседи
+Koľko to stojí spolu? | Сколько всего?
+To je drahé. Máte niečo lacnejšie? | Это дорого. У вас есть что-нибудь подешевле?
+vek | возраст (не «век»)
+pracovná ponuka | вакансия
+Balík si môžete vyzdvihnúť na pošte. | Посылку можете забрать на почте.
+úrok | процент (по кредиту)
+čapované pivo | разливное пиво
+vrece cementu | мешок цемента
+Včera som bola vo fitku, potom v obchode a večer v reštaurácii. | Вчера я была в зале, потом в магазине, а вечером в ресторане.
+Aké máte skúsenosti? | Какой у вас опыт? (работодатель)
+Mám sa dobre, len som trochu unavená. | Всё хорошо, только немного устала.
+vŕtačka | дрель
+Fitko je dnes zatvorené. | Зал сегодня закрыт.
+Ako bolo v práci? Dobre, ale som unavená. | Как было на работе? Хорошо, но я устала.
+Volám sa Mária. Teší ma. Aj mňa. | Меня зовут Мария. Приятно познакомиться. Мне тоже.
+Dajte mi, prosím, tento melón. | Дайте мне, пожалуйста, вот этот арбуз.
+zips | молния
+šaty | платье (всегда мн. число)
+Ráno som bola v lekárni. | Утром я была в аптеке.
+čašníčka | официантка
+nemám chuť do jedla | нет аппетита
+do schránky | в почтовый ящик
+Bola som na prechádzke a počúvala som hudbu. | Я гуляла и слушала музыку.
+Videla som inzerát na dom. | Я видела объявление о доме.
+tielko | майка
+klobúk | шляпа
+Dokonca aj on sa smial. | Даже он смеялся.
+Zips sa pokazil. | Молния сломалась.
+Mesačná splátka je {850=osemsto päťdesiat} eur. | Ежемесячный платёж — 850 евро.
+Náhodou som stretla kamarátku, ktorá býva vedľa. | Я случайно встретила подругу, которая живёт рядом.
+Tie šaty sú krásne! | Это платье красивое!
+akcia | акция
+V lete nosím ľanové šaty. | Летом я ношу льняное платье.

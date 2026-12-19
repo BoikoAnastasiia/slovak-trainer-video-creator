@@ -1,0 +1,33 @@
+number: 8
+title: Рождественская ярмарка: глинтвейн, залог за кружку и сдача
+thumb: Záloha za hrnček. | Vydajte mi, prosím.
+intro: Рождественская ярмарка. Покупаем глинтвейн, разбираемся с залогом за кружку и просим сдачу.
+desc: Словацкий на слух: живой диалог на рождественской ярмарке (vianočné trhy). Глинтвейн (varené víno), белое или красное, с ромом, залог за кружку (záloha za hrnček) — как вернуть кружку и получить деньги обратно, «Vydám vám, alebo to necháte na charitu?» — как попросить сдачу, а не оставить её на благотворительность, как вежливо отказаться от пожертвования. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Продавец
+role_Z: Покупательница
+voice_P: sk-SK-LukasNeural
+voice_Z: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň, čo si dáte? | Добрый день, что будете?
+Z: Dve varené vína, prosím. | Два глинтвейна, пожалуйста.
+P: Biele alebo červené? | Белое или красное?
+Z: Červené. | Красное.
+P: Dvakrát červené. Chcete do neho aj rum? Je to o euro viac. | Два красных. Добавить ром? Это на евро больше.
+Z: Nie, bez rumu. | Нет, без рома.
+P: Tak štyri eurá za víno a dve eurá záloha za hrnček, krát dva, spolu dvanásť eur. | Значит, четыре евро за вино и два евро залог за кружку, умножить на два, всего двенадцать евро.
+Z: Záloha? Čo to znamená? | Залог? Что это значит?
+P: Keď hrnček vrátite, dostanete dve eurá späť. Alebo si ho môžete nechať na pamiatku. | Когда вернёте кружку, получите два евро обратно. Или можете оставить её себе на память.
+Z: Aha, rozumiem. Tu je dvadsať eur. | А, понятно. Вот двадцать евро.
+P: Ďakujem. Vydám vám, alebo to necháte na charitu? Celý výťažok zo stánku ide na charitu. | Спасибо. Дать вам сдачу или оставите на благотворительность? Вся выручка этого домика идёт на благотворительность.
+Z: Vydajte mi, prosím. | Дайте мне сдачу, пожалуйста.
+P: Jasné, nech sa páči, osem eur. | Конечно, пожалуйста, восемь евро.
+Z: Dobrý deň, chcem vrátiť hrnčeky. | Добрый день, я хочу вернуть кружки.
+P: Dva hrnčeky, to sú štyri eurá späť. Nedáte si radšej ešte jedno? Naplním vám rovno ten istý hrnček. | Две кружки — это четыре евро обратно. А может, ещё одно? Налью прямо в эту же кружку.
+Z: Nie, ďakujem, stačilo. Len zálohu, prosím. | Нет, спасибо, хватит. Только залог, пожалуйста.
+P: Nech sa páči. A nechceli by ste prispieť aspoň euro na detský domov? | Пожалуйста. А не хотите пожертвовать хотя бы евро детскому дому?
+Z: Dnes nie, ďakujem. | Сегодня нет, спасибо.
+P: V poriadku. Pekné sviatky! | Хорошо. Хороших праздников!
+Z: Aj vám, ďakujem! | И вам, спасибо!

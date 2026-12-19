@@ -1,0 +1,46 @@
+V sobotu robíme nadčasy. | В субботу работаем сверхурочно.
+Je tu zápcha, pôjdem inou cestou. | Тут пробка, поеду в объезд.
+posteľ | кровать
+Nevadí. | Ничего страшного.
+Najbližší voľný termín je až {15. januára=pätnásteho januára}. | Ближайшая свободная дата только {15 января=пятнадцатого января}.
+Pozor! | Осторожно!
+Bloček? | Чек нужен? (продавец)
+Aké je vaše IČO? | Какой у вас идентификационный номер?
+osobný účet | личный счёт
+výpis z registra trestov | справка о несудимости
+zásuvka | розетка
+Na svadbu si oblečie oblek a kravatu. | На свадьбу он наденет костюм и галстук.
+naozaj | правда, действительно
+priezvisko | фамилия (не «прозвище»)
+samoobslužná pokladňa | касса самообслуживания
+rifle | джинсы
+ozdoby | украшения (ёлочные)
+náhodou | случайно
+Včera som bola vo fitku, potom v obchode a večer v reštaurácii. | Вчера я была в зале, потом в магазине, а вечером в ресторане.
+stierače | дворники
+Aké je dnes počasie? | Какая сегодня погода?
+Idem na dovolenku. | Я еду в отпуск.
+Mám päť rokov skúseností. | У меня пять лет опыта.
+Kam to bude? | Куда едем?
+Určite sa stretneme cez víkend. | Обязательно встретимся на выходных.
+Chcela by som prezuť auto na zimné. | Я бы хотела переобуть машину на зимнюю резину.
+samoplatca | платно (за свой счёт)
+nastúpiť | выйти на работу
+Je chladno a zamračené. | Прохладно и пасмурно.
+šaty | платье (всегда мн. число)
+ľahká večera | лёгкий ужин
+Dve vrecká slnečnicových semienok. | Две пачки семечек.
+Do Bratislavy som sa presťahovala v roku {2022=dvetisíc dvadsaťdva}. | Я переехала в Братиславу в {2022=две тысячи двадцать втором} году.
+Budúci týždeň mám poobednú zmenu. | На следующей неделе у меня дневная смена.
+rozhodca | судья
+Kedy môžete nastúpiť? Môžem nastúpiť hneď. | Когда вы можете выйти на работу? Могу сразу.
+škaredé počasie | противная погода
+ako čašníčka | официанткой
+Chcela by som si založiť dva účty, osobný a podnikateľský. | Я бы хотела открыть два счёта: личный и для бизнеса.
+Nemám výmenný lístok. Môžem zaplatiť sama? | У меня нет направления. Могу заплатить сама?
+Bola som na prechádzke. | Я гуляла.
+Kúpil si nový oblek. | Он купил себе новый костюм.
+Chladnička sa pokazila. | Холодильник сломался.
+dobierka | наложенный платёж
+čerstvý | свежий (не «черствый»)
+Hovorím po anglicky, po rusky a trochu po slovensky. | Я говорю по-английски, по-русски и немного по-словацки.

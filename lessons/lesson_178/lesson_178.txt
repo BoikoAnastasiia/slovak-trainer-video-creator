@@ -1,0 +1,47 @@
+number: 178
+title: Рождественский ужин: облатки, карп и золотой поросёнок
+thumb: Ďakujem, už nevládzem. | Pozor, v kaprovi sú kosti.
+review_topic: уроке про съёмную квартиру
+intro: Сегодня рождественский ужин: что едят в Сочельник, какие есть приметы и как вежливо отказаться от добавки. Про ёлку и ярмарку мы уже говорили, теперь садимся за стол.
+desc: Словацкий рождественский ужин (Štedrá večera): облатки с мёдом и чесноком, капустняк с грибами и колбасой, жареный карп, рыбный суп, шарики из теста с маком, рождественская плетёнка. Приметы: чешуйка карпа в кошельке, лишняя тарелка для гостя, золотой поросёнок. Как взять добавки и как вежливо отказаться: Ešte si pridaj! — Ďakujem, už nevládzem. Pozor, v kaprovi sú kosti.
+
+[review]
+Noví nájomníci sú milí, ale hluční.
+Bez kaucie vám byt neprenajmeme.
+Zavolaj domovníkovi, vo výťahu niekto uviazol.
+Poproste recepčnú o nabíjačku.
+Hovorili sme o vyúčtovaní, prišiel nám nedoplatok.
+Pred týždňom sme sa rozprávali s majiteľom o kaucii.
+Daj kľúče od bytu realitnému maklérovi.
+Majiteľ nám vráti kauciu, až keď sa odsťahujeme.
+
+[new_words]
+oblátky | облатки (тонкие вафли)
+šupina | чешуйка
+vianočka | рождественская плетёнка (сладкий хлеб)
+opekance | шарики из теста (с маком)
+prestrieť stôl | накрыть на стол
+vyprážaný | жареный (в панировке)
+pridať si | взять добавки
+ochutnať | попробовать (на вкус)
+
+[new]
+Pred večerou si dáme oblátky s medom a cesnakom. | Перед ужином едим облатки с мёдом и чесноком.
+Daj si šupinu z kapra do peňaženky, aby boli celý rok peniaze. | Положи чешуйку карпа в кошелёк, чтобы весь год были деньги.
+Prestrieme jeden tanier navyše pre nečakaného hosťa. | Ставим одну лишнюю тарелку для неожиданного гостя.
+Pozor, v kaprovi sú kosti. | Осторожно, в карпе косточки.
+Ešte si pridaj, je toho dosť. | Возьми ещё, еды много.
+Ďakujem, už nevládzem. | Спасибо, я больше не могу.
+Kapustnicu robíme so sušenými hubami a klobásou. | Капустняк варим с сушёными грибами и колбасой.
+
+[words]
+vyprážaný kapor | жареный карп
+rybacia polievka | рыбный суп
+opekance s makom | шарики из теста с маком
+sviatočný stôl | праздничный стол
+po štedrovečernej večeri | после рождественского ужина
+na Štefana | в день Стефана (26 декабря)
+
+[phrases]
+Na Štedrý deň sa do večere nejie, aby sme videli zlaté prasiatko. | В Сочельник до ужина не едят, чтобы увидеть золотого поросёнка.
+Po večeri rozbaľujeme darčeky pod stromčekom. | После ужина распаковываем подарки под ёлочкой.

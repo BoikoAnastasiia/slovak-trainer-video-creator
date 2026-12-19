@@ -1,0 +1,36 @@
+number: 16
+title: На обеде с коллегой: что попробовать в Словакии
+thumb: Vyprážaný syr a Kofola? | Budeš ako Slovenka!
+intro: Обед на работе. Коллега-словак рассказывает, какую словацкую еду обязательно надо попробовать.
+desc: Словацкий на слух: коллега-словак показывает Оксане словацкую еду, на «ты». Жареный сыр (vyprážaný syr) в панировке (v trojobale) с белым соусом (tatárska omáčka — соус тартар), чесночный суп (cesnačka), кофола (Kofola), картофельные лепёшки с маком (lokše s makom), копчёный овечий сыр (oštiepok), вафли (oblátky), Horalky и Tatranky. Полезно знать: «Platím ja!» — «Я угощаю!»; «Presvedčil si ma» — «Ты меня убедил». Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_M: Марек
+role_O: Оксана
+voice_M: sk-SK-LukasNeural
+voice_O: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+M: Oksana, už si bola na obede? Poď so mnou, ukážem ti, čo musíš ochutnať. | Оксана, ты уже обедала? Пошли со мной, покажу, что тебе надо попробовать.
+O: Dobre. Ale halušky som už jedla. | Хорошо. Только галушки я уже ела.
+M: Tak dnes vyprážaný syr. To je klasika, má ho každá reštaurácia. | Тогда сегодня жареный сыр. Это классика, он есть в каждом ресторане.
+O: Vyprážaný syr? Celý kus syra? | Жареный сыр? Целый кусок сыра?
+M: Áno, v trojobale, s hranolkami a tatárskou omáčkou. | Да, в панировке, с картошкой фри и белым соусом.
+O: To znie dosť ťažko. | Звучит довольно тяжело.
+M: Je to ťažké, ale dobré. A ako polievku si daj cesnačku. | Тяжело, но вкусно. А на первое возьми чесночный суп.
+O: Z cesnaku? A čo kolegovia? | Из чеснока? А как же коллеги?
+M: Kolegovia ju jedia tiež, takže nikto nič necíti. | Коллеги его тоже едят, так что никто ничего не почувствует.
+O: A čo pijú Slováci k obedu? | А что словаки пьют за обедом?
+M: Kofolu, určite. Je to taká naša kola, ale menej sladká. | Кофолу, конечно. Это такая наша кола, только не такая сладкая.
+O: Kofolu poznám, tá je dobrá. A čo si dám na sladké? | Кофолу я знаю, она вкусная. А что взять на сладкое?
+M: Na vianočných trhoch si kúp lokše s makom. | На рождественской ярмарке купи картофельные лепёшки с маком.
+O: Zemiaky a mak? To by u nás nikto nejedol. | Картошка с маком? У нас бы такое никто не ел.
+M: Tak ochutnaj a uvidíš. A keď pôjdeš do hôr, kúp si oštiepok. | Попробуй, и увидишь. А когда поедешь в горы, купи копчёный сыр.
+O: A čo je to oštiepok? | А это что такое?
+M: Údený ovčí syr, tvrdý, v tvare vajíčka. | Копчёный овечий сыр, твёрдый, похож на яйцо.
+O: A prečo majú všetci na stole nejaké oblátky? | А почему у всех на столе какие-то вафли?
+M: To sú Horalky a Tatranky. Bez nich Slovák nejde ani na túru. | Это наши знаменитые вафельки. Без них словак даже в поход не пойдёт.
+O: Dobre, presvedčil si ma. Dnes vyprážaný syr a cesnačka. | Ладно, ты меня убедил. Сегодня жареный сыр и чесночный суп.
+M: A k tomu Kofola. Uvidíš, budeš ako Slovenka! | И к этому кофола. Вот увидишь, станешь настоящей словачкой!
+O: Hlavne, aby som potom nezaspala za stolom. | Главное, чтобы я потом не уснула за рабочим столом.
+M: Na to je káva. Platím ja! | Для этого есть кофе. Я угощаю!

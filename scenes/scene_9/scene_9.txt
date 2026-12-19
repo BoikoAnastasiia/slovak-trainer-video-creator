@@ -1,0 +1,35 @@
+number: 9
+title: В аптеке: электронный рецепт и сироп для ребёнка
+thumb: Mám e-recept. | Dávajte päť mililitrov.
+intro: В аптеке. Мама забирает по рецепту антибиотик для ребёнка, аптекарь объясняет, как его давать.
+desc: Словацкий на слух: живой диалог в аптеке (lekáreň). Электронный рецепт (e-recept), страховая карточка ребёнка (kartička poistenca), замена лекарства другой фирмы (náhrada), доплата (doplatok), как приготовить сироп, дозировка (dávkovanie), мерная ложечка (odmerka), сколько дней давать антибиотик, где хранить, детский пластырь (náplasti). Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_L: Аптекарь
+role_M: Мама
+voice_L: sk-SK-LukasNeural
+voice_M: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+L: Dobrý deň, čo pre vás? | Добрый день, что вам?
+M: Dobrý deň. Mám e-recept od detskej lekárky. | Добрый день. У меня электронный рецепт от детского врача.
+L: Dajte mi, prosím, kartičku poistenca dieťaťa. | Дайте, пожалуйста, страховую карточку ребёнка.
+M: Nech sa páči. | Пожалуйста.
+L: Tak, máte tu antibiotikum, sirup. Presne tento nemáme, ale môžem vám dať náhradu. Je to to isté, len od inej firmy. | Так, у вас тут антибиотик, сироп. Именно такого нет, но могу дать замену. Это то же самое, только другой фирмы.
+M: Je to rovnaké? | Это то же самое?
+L: Áno, rovnaká účinná látka, rovnaké dávkovanie. Len doplatok je o niečo vyšší, dve eurá namiesto jedného. | Да, то же действующее вещество, та же дозировка. Только доплата немного больше: два евро вместо одного.
+M: Dobre, to je v poriadku. | Хорошо, это нормально.
+L: Sirup treba najprv pripraviť. Do fľaštičky nalejete prevarenú vodu po túto čiaru a dobre zatrasiete. | Сироп сначала нужно приготовить. Нальёте в бутылочку кипячёную воду до этой черты и хорошо встряхнёте.
+M: Prevarenú vodu, po čiaru. | Кипячёную воду, до черты.
+L: Áno. Dávajte päť mililitrov dvakrát denne, ráno a večer, po jedle. Odmerka je v balení. | Да. Давайте по пять миллилитров два раза в день, утром и вечером, после еды. Мерная ложечка в упаковке.
+M: Koľko dní? | Сколько дней?
+L: Sedem dní, aj keď sa dieťaťu uľaví skôr. Antibiotikum sa nesmie vysadiť predčasne. | Семь дней, даже если ребёнку станет лучше раньше. Антибиотик нельзя бросать раньше времени.
+M: Rozumiem. A kde ho mám skladovať? | Понятно. А где его хранить?
+L: Po príprave v chladničke, a vydrží len týždeň. Zvyšok potom nevylievajte, prineste ho sem do lekárne. | После приготовления — в холодильнике, и годен он только неделю. Остаток потом не выливайте, принесите сюда в аптеку.
+M: Dobre. A ešte potrebujem náplasti, také detské, s obrázkami. | Хорошо. И ещё мне нужен пластырь, детский, с картинками.
+L: Tieto s autíčkami alebo tieto s jednorožcami? | Вот эти, с машинками, или эти, с единорогами?
+M: S jednorožcami. | С единорогами.
+L: Ešte niečo? Máme teraz akciu na probiotiká, k antibiotikám sa hodia. | Что-нибудь ещё? У нас сейчас акция на пробиотики, к антибиотикам они как раз подходят.
+M: Nie, ďakujem, to je všetko. | Нет, спасибо, это всё.
+L: Tak spolu šesť eur päťdesiat. Nech sa páči, a nech je malý čoskoro zdravý. | Тогда всего шесть евро пятьдесят. Пожалуйста, и пусть малыш скорее поправится.
+M: Ďakujem, dovidenia. | Спасибо, до свидания.

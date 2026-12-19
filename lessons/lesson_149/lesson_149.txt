@@ -1,0 +1,103 @@
+number: 149
+title: Полиция по делам иностранцев: документы и вид на жительство
+thumb: Cudzinecká polícia | Mám termín na deviatu.
+review_topic: уроке про почту
+intro: Сегодня идём в полицию по делам иностранцев, по-словацки «цу́дзинецка по́лиция». Подаём заявление, спрашиваем, какие документы нужны, и платим пошлину. Запомните: «по́воление на по́быт» — это вид на жительство, «жи́адость» — заявление, а «те́рмин» — запись на приём.
+desc: Полиция по делам иностранцев по-словацки: вид на жительство, заявление, документы, пошлина, запись на приём. Mám termín na deviatu, aké doklady potrebujem?, chýba vám potvrdenie o ubytovaní, prechodný a trvalý pobyt.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про почту (только словацкий)
+Dobrý deň, mám pre vás balík. Ste doma?
+Som pred vchodom. Zídete dole?
+Nefunguje vám zvonček.
+Je to na dobierku, {24,90=dvadsaťštyri deväťdesiat}.
+Môžete to nechať u suseda?
+Nechám vám oznámenie v schránke.
+Balík si môžete vyzdvihnúť na pošte.
+Nie som doma, budem tam o desať minút.
+Mám tu oznámenie, prišiel mi balík.
+
+[new_words]
+# Часть 2: полиция и документы (в частях 3 и 4)
+cudzinecká polícia | полиция по делам иностранцев
+povolenie na pobyt | вид на жительство
+žiadosť | заявление
+pas | паспорт (заграничный)
+termín | запись (на приём)
+potvrdenie | справка, подтверждение
+poplatok | пошлина, сбор
+okienko | окошко
+
+[new]
+# Часть 2: в полиции по делам иностранцев
+Mám termín na deviatu. | У меня запись на девять.
+Prišla som si podať žiadosť o predĺženie pobytu. | Я пришла подать заявление на продление вида на жительство.
+Aké doklady potrebujem? | Какие документы мне нужны?
+Chýba vám potvrdenie o ubytovaní. | У вас не хватает подтверждения о проживании.
+Počkajte, kým vás vyvolajú. | Подождите, пока вас вызовут.
+Poplatok zaplatíte v automate. | Пошлину запла́тите в автомате.
+Povolenie si môžete prevziať o {30=tridsať} dní. | Вид на жительство сможете забрать через {30=тридцать} дней.
+
+[short]
+# Часть 3: слова прошлых уроков: почта, числа, деньги (+ новые слова урока автоматически)
+balík | посылка
+schránka | почтовый ящик
+dobierka | наложенный платёж
+oznámenie | извещение
+vchod | подъезд (вход)
+zvonček | дверной звонок
+rok | год
+hypotéka | ипотека
+úver | кредит
+splátka | платёж, взнос
+zmluva | договор
+tisíc | тысяча
+stovka | сотня (купюра)
+polovica | половина
+poschodie | этаж
+účet | счёт
+plat | зарплата
+asi | наверное
+zatiaľ | пока
+hneď | сразу, сейчас же
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: документы
+na polícii | в полиции
+prechodný pobyt | временный вид на жительство
+trvalý pobyt | постоянный вид на жительство
+nájomná zmluva | договор аренды
+výpis z registra trestov | справка о несудимости
+zdravotné poistenie | медицинская страховка
+
+[phrases]
+# Часть 4: что сказать в полиции
+Prepáčte, nerozumiem. Môžete hovoriť pomalšie? | Извините, я не понимаю. Можете говорить помедленнее?
+Kde si mám vziať poradové číslo? | Где мне взять номерок?
+
+[old]
+# Часть 4: старые фразы, которые пригодятся в полиции (остальное старое скрипт доберёт сам до 35 %)
+Narodila som sa v roku {1990=tisíc deväťsto deväťdesiat}. | Я родилась в {1990=тысяча девятьсот девяностом} году.
+Do Bratislavy som sa presťahovala v roku {2022=dvetisíc dvadsaťdva}. | Я переехала в Братиславу в {2022=две тысячи двадцать втором} году.
+Na ktorom poschodí bývaš? | На котором этаже ты живёшь?
+Zaplatím kartou. | Заплачу картой.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+Mám tu oznámenie, prišiel mi balík. | У меня извещение, мне пришла посылка.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# doklad | документ
+# fotka | фотография
+# odtlačky prstov | отпечатки пальцев
+# platnosť | срок действия
+# predĺženie | продление
+# ubytovanie | проживание, жильё
+# Kedy mi skončí platnosť pobytu? | Когда у меня заканчивается вид на жительство?
+# Potrebujem to preložiť do slovenčiny? | Мне нужно это переводить на словацкий?
+# Musí to byť overené? | Это должно быть заверено?
+# Odfotíme vás a zoberieme vám odtlačky prstov. | Мы вас сфотографируем и снимем отпечатки пальцев.
+# Prídite si po kartu o mesiac. | Приходите за карточкой через месяц.

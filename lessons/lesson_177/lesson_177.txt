@@ -1,0 +1,80 @@
+number: 177
+title: Повторение падежей: снимаем квартиру
+thumb: Bez kaucie? | Zavolaj domovníkovi!
+review_topic: уроке про рождественские подарки
+old_share: 0.5
+intro: Это урок-повторение: вспоминаем все шесть падежей. Сегодня каждое слово звучит не отдельно, а вместе с предлогом или глаголом, чтобы падеж было слышно и по-русски. А новые слова — про съёмную квартиру: залог, перерасчёт, недоплата и управдом. Половина урока — то, что вы уже учили.
+desc: Урок-повторение всех словацких падежей в живых фразах, тема — съёмная квартира и коммунальные платежи: залог, управдом, перерасчёт, недоплата, квартиранты, риелтор. Bez kaucie vám byt neprenajmeme. Zavolaj domovníkovi, vo výťahu niekto uviazol. Hovorili sme o vyúčtovaní, prišiel nám nedoplatok. Majiteľ nám vráti kauciu, až keď sa odsťahujeme.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+# Правило (4.12.2026): форма в падеже — всегда с глаголом или предлогом, чтобы падеж был слышен и по-русски.
+
+[review]
+# Часть 1: вспоминаем урок про рождественские подарки (только словацкий)
+Môžete mi to zabaliť ako darček?
+Darčekové balenie je zadarmo.
+Ak sa to nebude páčiť, môžete to vymeniť do tridsiatich dní.
+Bez bločku to nemôžeme vrátiť.
+Potrebujem darčekový poukaz na päťdesiat eur.
+Nemám nápad, čo kúpiť svokre.
+Všetko kupujem na poslednú chvíľu.
+Tento rok si dávame len jeden darček, inak je to drahé.
+Kde je tu najbližšie hračkárstvo?
+
+[new_words]
+# Часть 2: съёмная квартира (в частях 3 и 4)
+zaplatiť kauciu | заплатить залог
+bez kaucie | без залога
+ísť k domovníkovi | пойти к управдому
+hovoriť o vyúčtovaní | говорить о перерасчёте
+prísť s nedoplatkom | прийти с недоплатой
+platiť za energie | платить за коммуналку
+
+[new]
+# Часть 2: все падежи во фразах
+Noví nájomníci sú milí, ale hluční. | Новые квартиранты милые, но шумные.
+Bez kaucie vám byt neprenajmeme. | Без залога мы вам квартиру не сдадим.
+Zavolaj domovníkovi, vo výťahu niekto uviazol. | Позвони управдому, в лифте кто-то застрял.
+Poproste recepčnú o nabíjačku. | Попросите у администратора зарядку.
+Hovorili sme o vyúčtovaní, prišiel nám nedoplatok. | Мы говорили о перерасчёте, нам пришла недоплата.
+Pred týždňom sme sa rozprávali s majiteľom o kaucii. | Неделю назад мы говорили с хозяином о залоге.
+Daj kľúče od bytu realitnému maklérovi. | Отдай ключи от квартиры риелтору.
+
+[short]
+# Часть 3: слова прошлых уроков — с предлогом (+ новые слова урока автоматически)
+bez vedúceho | без заведующего
+od netere | от племянницы
+pre tlmočníka | для переводчика
+k recepčnej | к администратору
+s vysávačom | с пылесосом
+so švagrom | с братом мужа
+o realitnom maklérovi | о риелторе
+vo výťahu | в лифте
+na námestí | на площади
+hodiť do koša | выбросить в мусорку
+asi | наверное
+
+[words]
+# Часть 4: старое из серии, но во фразе
+Kľúče sú vedľa vešiaka. | Ключи рядом с вешалкой.
+Kvôli prievanu sme zavreli okno. | Из-за сквозняка мы закрыли окно.
+Čakáme na tlmočníka. | Мы ждём переводчика.
+Uviazla som medzi poschodiami. | Я застряла между этажами.
+Zapni žehličku. | Включи утюг.
+Platíme veľa za energie. | Мы много платим за коммуналку.
+
+[phrases]
+# Часть 4: разговор
+Majiteľ nám vráti kauciu, až keď sa odsťahujeme. | Хозяин вернёт нам залог, только когда мы съедем.
+Na námestí pri bankomate čaká sprievodca s cudzincami. | На площади у банкомата ждёт экскурсовод с иностранцами.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 50 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# obliečky | постельное бельё
+# mikrovlnka | микроволновка
+# ovládač | пульт
+# Vytopili nás susedia zhora. | Нас затопили соседи сверху.

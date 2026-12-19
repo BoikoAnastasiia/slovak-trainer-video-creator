@@ -1,0 +1,125 @@
+number: 143
+title: Повторение 136–142 и немного одежды
+thumb: Opakovanie | + opasok, sako, tenisky
+reps_phrases: 4
+reps_words: 4
+
+# Урок-повторение: лучшее из уроков 136–142 + несколько новых слов про одежду.
+
+[review]
+# Часть 1: повторяем урок 142 (только словацкий)
+Je mi teplo.
+Tie šaty sú krásne!
+Kúpila som si žlté šaty a biele sandále.
+Tá farba ti pristane.
+Sedí mi to.
+Zoberiem si plavky a šľapky.
+Máte túto sukňu v inej farbe?
+Hľadám košeľu s krátkym rukávom.
+Tie šaty ti pristanú.
+Dnes je tridsať stupňov.
+
+[new_words]
+# Часть 2: новые слова про одежду (в частях 3 и 4)
+opasok | ремень
+kravata | галстук
+sako | пиджак
+vesta | жилет
+pyžamo | пижама
+tenisky | кроссовки
+lodičky | туфли-лодочки
+gombík | пуговица
+zips | молния
+vrecko | карман (и «пакетик»)
+
+[new]
+# Часть 2: новые фразы
+Potrebujem nový opasok. | Мне нужен новый ремень.
+Na svadbu si oblečie oblek a kravatu. | На свадьбу он наденет костюм и галстук.
+Ráno si obujem tenisky a idem do fitka. | Утром надену кроссовки и пойду в зал.
+Odpadol mi gombík. | У меня оторвалась пуговица.
+Zips sa pokazil. | Молния сломалась.
+Mobil mám vo vrecku. | Телефон у меня в кармане.
+
+[short]
+# Часть 3: слова из уроков 136–142 вперемешку (+ новые слова урока автоматически)
+fitko | спортзал
+prechádzka | прогулка
+trafika | киоск
+pokladňa | касса
+košík | корзина
+zľava | скидка
+čašník | официант
+účet | счёт
+polievka | суп
+sprepitné | чаевые
+čerstvý | свежий
+priezvisko | фамилия
+dovolenka | отпуск
+pohovor | собеседование
+životopis | резюме
+bunda | куртка
+čiapka | шапка
+rukavice | перчатки
+kabínka | примерочная
+veľkosť | размер
+tričko | футболка
+šaty | платье
+kraťasy | шорты
+plavky | купальник, плавки
+
+[words]
+# Часть 4: слова и формы из уроков 136–143
+čierny opasok | чёрный ремень
+biele tenisky | белые кроссовки
+modrá kravata | синий галстук
+tmavomodré sako | тёмно-синий пиджак
+do fitka | в зал
+vo fitku | в зале
+do práce | на работу
+v práci | на работе
+dve kávy | два кофе
+päť rožkov | пять булочек
+štyri lístky | четыре билета
+s mliekom | с молоком
+bez cukru | без сахара
+z bavlny | из хлопка
+z vlny | из шерсти
+kožená bunda | кожаная куртка
+ľanová košeľa | льняная рубашка
+hodvábna blúzka | шёлковая блузка
+dámske | женское
+pánske | мужское
+Je mi zima. | Мне холодно.
+Je mi teplo. | Мне жарко.
+idem do obchodu | иду в магазин
+som v reštaurácii | я в ресторане
+nová bunda | новая куртка
+čierne čižmy | чёрные сапоги
+žlté šaty | жёлтое платье
+teplé ponožky | тёплые носки
+
+[phrases]
+# Часть 4: лучшие фразы уроков 136–142 (по 4 раза)
+Ako sa máš? Ujde to. A ty? | Как дела? Нормально. А ты?
+Čo si robila cez víkend? | Что ты делала на выходных?
+Bola som vo fitku a potom som varila. | Я была в зале, а потом готовила.
+Dvakrát červené Marlboro, prosím. | Две пачки красного Мальборо, пожалуйста.
+Prosím si štyri rožky. | Четыре булочки, пожалуйста.
+Idem k samoobslužnej pokladni. | Я иду к кассе самообслуживания.
+Máte voľný stôl pre dvoch? | У вас есть свободный столик на двоих?
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.
+Spolu alebo zvlášť? Spolu, zaplatím kartou. | Вместе или раздельно? Вместе, я заплачу картой.
+Hľadám nové zamestnanie. | Я ищу новую работу.
+Pracujem ako programátorka. | Я работаю программисткой.
+Môžem nastúpiť hneď. | Я могу выйти на работу сразу.
+Obleč si bundu, vonku je zima. | Надень куртку, на улице холодно.
+Môžem si to vyskúšať? | Можно примерить?
+Je mi to malé. | Мне это мало.
+Ľanová košeľa je v lete najlepšia. | Льняная рубашка летом лучше всего.
+Dajte mi, prosím, tento melón. | Дайте мне, пожалуйста, вот этот арбуз.
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.
+Chlieb je čerstvý. | Хлеб свежий.
+Po práci idem do fitka. | После работы я иду в зал.
+Kúpila som si čierny kabát. | Я купила себе чёрное пальто.
+Tie šaty ti pristanú. | Тебе идёт это платье.

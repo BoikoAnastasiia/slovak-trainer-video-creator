@@ -1,0 +1,41 @@
+number: 13
+title: В ресторане с друзьями: заказ, счёт и опоздавшие
+thumb: Čo by ste nám odporučili? | Spolu alebo zvlášť?
+intro: В ресторане. Друзья заказали столик на четверых, но пришли пока только двое.
+desc: Словацкий на слух: ужин в ресторане с друзьями. Столик заказан (rezervácia), друзья опаздывают (meškajú), что будете пить, что посоветуете (odporučiť), галушки с брынзой (bryndzové halušky), рёбрышки (rebierka), приятного аппетита (dobrú chuť), упаковать остаток с собой (zabaliť zvyšok), платить вместе или раздельно (spolu alebo zvlášť). Друзья на «ты», с официанткой на «вы». Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_C: Официантка
+role_P: Петер
+role_Z: Зузка
+voice_C: sk-SK-ViktoriaNeural
+voice_P: sk-SK-LukasNeural
+voice_Z: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+# Голосов два: официантка и Зузка — Viktoria (их реплики не стоят подряд), Петер — Lukáš.
+
+[scene]
+C: Dobrý večer. Máte rezerváciu? | Добрый вечер. У вас заказан столик?
+P: Áno, na siedmu, na meno Novák. Pre štyroch. | Да, на семь, на фамилию Новак. На четверых.
+C: Nech sa páči, tamten stôl pri okne. | Пожалуйста, вон тот столик у окошка.
+P: Sadni si, Zuzka. Janka s Marekom meškajú, sú v zápche. | Садись, Зузка. Янка с Мареком опаздывают, они в пробке.
+Z: Ako vždy! Tak si zatiaľ objednajme niečo na pitie. | Как всегда! Тогда давай пока закажем что-нибудь попить.
+P: Dobrý nápad. Čašníčka už ide. | Хорошая идея. Официантка уже идёт.
+C: Čo si dáte na pitie? | Что будете пить?
+P: Ja si dám veľké pivo. A ty, Zuzka? | Мне большое пиво. А тебе, Зузка?
+Z: Ja kofolu. Dnes šoférujem. | Мне кофолу. Я сегодня за рулём.
+P: Škoda! Tak ja vypijem aj za teba. | Жаль! Тогда я выпью и за тебя.
+C: Už máte vybraté, alebo ešte chvíľku? | Вы уже выбрали или ещё минутку?
+P: Čo by ste nám odporučili? | А что вы нам посоветуете?
+C: Dnes máme výborné bryndzové halušky. A rebierka, porcia je veľká, pokojne pre dvoch. | Сегодня у нас отличные галушки с брынзой. И рёбрышки, порция большая, спокойно хватит на двоих.
+P: Počuješ? Rebierka! Dáme si jednu porciu napoly? | Слышишь? Рёбрышки! Возьмём одну порцию пополам?
+Z: Radšej nie, ty zješ všetko sám. Ja si dám halušky, ale bez slaniny. | Лучше не надо, ты всё съешь сам. Я возьму галушки, но без сала.
+P: Halušky bez slaniny? To je ako pivo bez peny! | Галушки без сала? Это как пиво без пены!
+C: Nech sa páči, halušky a rebierka. Pozor, tanier je horúci. | Пожалуйста, галушки и рёбрышки. Осторожно, тарелка горячая.
+P: Ďakujeme. Dobrú chuť! A Janka s Marekom stále nikde. | Спасибо. Приятного аппетита! А Янки с Мареком всё нет.
+Z: Janka mi práve píše. Sedia v inej reštaurácii a čakajú na nás! | Янка мне как раз пишет. Они сидят в другом ресторане и ждут нас!
+P: To nie je možné! Povedz im, nech prídu aspoň na dezert. | Не может быть! Скажи им, пусть приедут хотя бы на десерт.
+C: Chutilo vám? Dáte si ešte niečo? | Вам понравилось? Хотите ещё что-нибудь?
+P: Bolo to výborné. Zvyšok nám, prosím, zabaľte. A ešte štyrikrát palacinky, kamaráti už idú. | Было очень вкусно. Остальное упакуйте нам, пожалуйста, с собой. И ещё четыре порции блинчиков, друзья уже едут.
+C: Samozrejme. Platíte spolu alebo zvlášť? | Конечно. Платите вместе или раздельно?
+P: Spolu. Zaplatí ten, kto meškal! | Вместе. Заплатит тот, кто опоздал!
+Z: Súhlasím! Nabudúce prídu prví. | Согласна! В следующий раз придут первыми.

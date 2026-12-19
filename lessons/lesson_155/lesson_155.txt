@@ -1,0 +1,99 @@
+number: 155
+title: Стройка: на объекте
+thumb: Nasaď si prilbu! | Podaj mi kladivo.
+review_topic: уроке про поликлинику
+intro: Этот урок для тех, кто работает на стройке. Учимся понимать бригадира, называть инструменты и материалы, спрашивать про сверхурочные и зарплату. Фразы в этом уроке в мужском роде.
+desc: Словацкий для строителей: стройка, бригадир, инструменты и материалы, каска, кирпич, раствор, тачка, сверхурочные и зарплата. Nasaď si prilbu! Podaj mi kladivo a vŕtačku. Dones tehly hore na lešenie. Kedy dostaneme výplatu?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про поликлинику (только словацкий)
+Chcela by som sa objednať k ušnému lekárovi.
+Najbližší voľný termín je až {15. januára=pätnásteho januára}.
+Ste objednaná? Na aké meno?
+Kde ste poistená?
+Máte výmenný lístok od obvodného lekára?
+Bez výmenného lístka to bude stáť {70=sedemdesiat} eur.
+Ak je to akútne, choďte na pohotovosť.
+Nemám výmenný lístok. Môžem zaplatiť sama?
+Nemáte niečo skôr?
+
+[new_words]
+# Часть 2: стройка (в частях 3 и 4)
+stavba | стройка, объект
+majster | бригадир, прораб
+náradie | инструменты
+lešenie | строительные леса
+tehla | кирпич
+malta | раствор
+prilba | каска
+fúrik | тачка
+
+[new]
+# Часть 2: что говорит бригадир
+Zajtra začíname o siedmej. | Завтра начинаем в семь.
+Nasaď si prilbu! | Надень каску!
+Podaj mi kladivo a vŕtačku. | Подай мне молоток и дрель.
+Dones tehly hore na lešenie. | Принеси кирпичи наверх, на леса.
+Namiešaj maltu, ale nie príliš riedku. | Замеси раствор, но не слишком жидкий.
+V sobotu robíme nadčasy. | В субботу работаем сверхурочно.
+Kedy dostaneme výplatu? | Когда будет зарплата?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+práca | работа
+plat | зарплата
+zmluva | договор
+skúsenosti | опыт
+nastúpiť | выйти на работу
+dovolenka | отпуск
+poschodie | этаж
+nemocnica | больница
+pohotovosť | неотложка
+výmenný lístok | направление
+poisťovňa | страховая
+lekár | врач
+lekáreň | аптека
+pokladňa | касса
+účet | счёт
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: на стройке
+Pozor! | Осторожно!
+kladivo | молоток
+vŕtačka | дрель
+rebrík | лестница, стремянка
+vrece cementu | мешок цемента
+Koľko je na hodinu? | Сколько платят в час?
+
+[phrases]
+# Часть 4: что сказать новичку
+Som tu nový, čo mám robiť? | Я тут новенький, что мне делать?
+Nerozumiem, ukážte mi to. | Не понимаю, покажите.
+
+[old]
+# Часть 4: старые фразы про работу (остальное старое скрипт доберёт сам до 35 %)
+Môžem nastúpiť hneď. | Я могу выйти на работу сразу.
+Aký je plat? | Какая зарплата?
+Idem do práce. | Я иду на работу.
+Po práci idem do fitka. | После работы я иду в зал.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# omietka | штукатурка
+# dlažba | плитка (на пол)
+# obklad | плитка (на стену)
+# šichta | смена
+# Upratať pracovisko. | Убрать рабочее место.
+# Máš papiere? | Документы есть?
+# Pozor, padá to! | Осторожно, падает!
+# Dnes končíme skôr. | Сегодня заканчиваем раньше.
+# Kde je toaleta? | Где туалет?
+# Potrebujem pracovné rukavice. | Мне нужны рабочие перчатки.

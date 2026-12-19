@@ -1,0 +1,86 @@
+number: 163
+title: В баре: пиво, футбол и хоккей
+thumb: Dve veľké čapované, prosím. | Komu fandíš?
+review_topic: уроке про такси
+intro: Сегодня идём в бар: заказываем пиво, смотрим матч и болеем. Учимся спросить, кто играет и какой счёт, поругать судью и угостить друзей. Кстати, в Словакии хоккей любят даже больше, чем футбол. Фразы в этом уроке в мужском роде.
+desc: Словацкий для бара и спорта: пивная, разливное и безалкогольное пиво, матч, судья, ничья, болельщик, хоккей, чемпионат мира. Dve veľké čapované, prosím. Na zdravie! Komu fandíš? Aký je stav? Rozhodca je slepý, to bola penalta!
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про такси (только словацкий)
+Na najbližšej križovatke odbočte doľava.
+Choďte rovno až po semafor.
+Zastavte, prosím, pri tom obchode.
+Na kruhovom objazde druhý výjazd.
+Tu nemôžem zastaviť, je tu zákaz zastavenia.
+Otočím sa a zastavím na druhej strane.
+Môžete ma vyložiť tu za rohom?
+Je tu zápcha, pôjdem inou cestou.
+Ktorý vchod? — Ten druhý, pri parkovisku.
+
+[new_words]
+# Часть 2: бар и спорт (в частях 3 и 4)
+krčma | пивная, кабак
+čapované pivo | разливное пиво
+nealko pivo | безалкогольное пиво
+zápas | матч
+rozhodca | судья
+remíza | ничья
+fanúšik | болельщик
+výhra | победа
+
+[new]
+# Часть 2: в баре
+Dve veľké čapované, prosím. | Два больших разливных, пожалуйста.
+Na zdravie! | За здоровье!
+Kto dnes hrá? | Кто сегодня играет?
+Komu fandíš? | За кого болеешь?
+Aký je stav? — Dva jedna pre nás. | Какой счёт? — Два-один в нашу пользу.
+Rozhodca je slepý, to bola penalta! | Судья слепой, это был пенальти!
+Toto kolo platím ja. | Этот круг плачу я.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+doľava | налево
+doprava | направо
+rovno | прямо
+križovatka | перекрёсток
+jednosmerka | улица с односторонним движением
+zápcha | пробка
+obchádzka | объезд
+dejiny | история
+štátny sviatok | государственный праздник
+kedysi | когда-то, раньше
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: ещё про спорт
+polčas | перерыв между таймами
+vyhrali sme | мы выиграли
+prehrali sme | мы проиграли
+Pozeráš hokej? | Смотришь хоккей?
+majstrovstvá sveta | чемпионат мира
+Kde to dávajú? | Где это показывают?
+
+[phrases]
+# Часть 4: разговор
+Ideme po práci na pivo? — Jasné, ale len na jedno. | Идём после работы на пиво? — Конечно, но только на одно.
+Slováci žijú hokejom viac ako futbalom. | Словаки живут хоккеем больше, чем футболом.
+
+[old]
+# Часть 4: старые фразы (остальное старое скрипт доберёт сам до 35 %)
+Ešte jedno pivo, prosím. | Ещё одно пиво, пожалуйста.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Dva jedna pre Slovan. | Два-один в пользу «Слована».
+# ofsajd | офсайд
+# predĺženie | овертайм
+# Kto dal gól? | Кто забил?
+# tipovať | делать ставку (на матч)
+# Pivo je teplé. | Пиво тёплое.

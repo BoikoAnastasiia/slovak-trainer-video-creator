@@ -1,0 +1,48 @@
+number: 181
+title: Числа в жизни: девятка, единица в школе и третий ряд
+thumb: Choď deviatkou. | Syn dostal jednotku.
+review_topic: уроке про офис
+intro: Сегодня числа, какими их говорят в жизни: на каком трамвае ехать, какую оценку получил ребёнок, в каком ряду места, какого числа день рождения. А ещё треть, близнецы и улица с односторонним движением. И важно: в словацкой школе единица — это лучшая оценка.
+desc: Словацкие числа в жизни: девятка (трамвай), единица — лучшая оценка, пятёрка — худшая, третий ряд, двадцать первое декабря, двухкомнатная квартира, треть зарплаты, во-первых и во-вторых, близнецы, одностороннее движение (jednosmerka), купюры десятка и двадцатка. Do centra choď deviatkou, je to štvrtá zastávka. Syn dostal z matematiky jednotku.
+
+[review]
+Tlačiareň zase nejde, došiel toner.
+Porada sa presúva na desiatu.
+Stretneme sa v malej zasadačke.
+Zabudla som heslo do počítača.
+Pošli mi to mailom, aj s prílohou.
+Termín je do piatku, stihneš to?
+Zajtra mám home office.
+Kto si zobral moju šálku z kuchynky?
+Ak niečo, napíš mi do chatu alebo volaj na mobil.
+
+[new_words]
+deviatka | девятка (трамвай номер девять)
+jednotka | единица (лучшая оценка в школе)
+päťka | пятёрка (худшая оценка)
+tretina | треть
+dvojizbový byt | двухкомнатная квартира
+dvojčatá | близнецы
+jednosmerka | улица с односторонним движением
+po prvé | во-первых
+
+[new]
+Do centra choď deviatkou, je to štvrtá zastávka. | В центр езжай на девятке, это четвёртая остановка.
+Syn dostal z matematiky jednotku. | Сын получил по математике лучшую оценку (единицу).
+Sedíme v treťom rade, sedadlo dvanásť. | Мы сидим в третьем ряду, место двенадцать.
+Narodila som sa dvadsiateho prvého decembra. | Я родилась двадцать первого декабря.
+Hľadáme dvojizbový byt, najviac do {800=osemsto} eur. | Ищем двухкомнатную квартиру, максимум до {800=восьмисот} евро.
+Tretinu výplaty dávame za nájom. | Треть зарплаты отдаём за аренду.
+Po prvé nemám čas, po druhé nemám peniaze. | Во-первых, нет времени, во-вторых, нет денег.
+
+[words]
+každý druhý deň | через день
+prvá pomoc | первая помощь
+na prvý pohľad | с первого взгляда
+v druhom ročníku | на втором курсе
+desaťeurovka | десятка (купюра)
+Je to jednosmerka. | Тут одностороннее движение.
+
+[phrases]
+Máme dvojčatá, chodia do tretej triedy. | У нас близнецы, ходят в третий класс.
+Nemáte drobné? Mám len dvadsaťeurovku. | Нет мелочи? У меня только двадцатка.

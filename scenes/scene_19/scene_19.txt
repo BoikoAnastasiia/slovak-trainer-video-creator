@@ -1,0 +1,36 @@
+number: 19
+title: Выбираем часы на подарок
+thumb: Tak mi dajte tie väčšie. | Športové hodinky
+intro: В магазине. Оксана выбирает парню часы для бега и советуется с продавцом.
+desc: Словацкий на слух: выбираем подарок парню, который бегает, — спортивные часы (športové hodinky, например Garmin). Как сказать «тогда»: tak, tak potom — «Tak potom odporúčam…», «Tak mi dajte tie väčšie». Пульс, темп, GPS, противоударные и водонепроницаемые (odolné voči nárazom aj vode), стрелку заело (zasekla sa ručička), сенсорный экран и кнопки в перчатках, батарея на две недели, обмен в течение 30 дней с чеком. И главное — переспросить, какие часы вам дают: две модели выглядят одинаково. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Продавец
+role_O: Оксана
+voice_P: sk-SK-LukasNeural
+voice_O: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň, môžem vám s niečím pomôcť? | Добрый день, вам чем-нибудь помочь?
+O: Dobrý deň. Hľadám darček pre priateľa. Je blázon do behu, behá aj v daždi, aj v zime. | Добрый день. Ищу подарок парню. Он помешан на беге: бегает и в дождь, и зимой.
+P: Tak potom športové hodinky. Aké nosí teraz? | Тогда спортивные часы. А какие он носит сейчас?
+O: Mal Timex Ironman. Po roku sa pokazili, dala som ich opraviť a o dva mesiace sa zasekla ručička. | У него были Timex Ironman. Через год сломались, я отдала их в ремонт, а через два месяца стрелку заело.
+P: To poznám. Ručičky nemajú rady nárazy. Tieto sú digitálne a sú odolné voči nárazom aj vode. | Знакомо. Стрелки не любят ударов. А эти цифровые, не боятся ни ударов, ни воды.
+O: A merajú pulz? | А пульс они меряют?
+P: Áno, pulz, tempo, kilometre aj spánok. A majú vlastnú GPS, takže trasu zapíšu aj bez mobilu. | Да: пульс, темп, километры и сон. И у них свой GPS, так что маршрут запишут и без телефона.
+O: Mobil má pri behu aj tak, počúva hudbu. | Телефон у него на пробежке всё равно с собой, он слушает музыку.
+P: Tak potom nepotrebujete model s hudbou, ten je o stovku drahší. | Тогда модель с музыкой вам не нужна, она на сотню дороже.
+O: A dajú sa ovládať aj v rukaviciach? V zime behá v rukaviciach. | А ими можно управлять в перчатках? Зимой он бегает в перчатках.
+P: Dotykový displej v rukaviciach nefunguje, ale tieto majú aj tlačidlá. Tie stlačíte aj v rukaviciach. | Сенсорный экран в перчатках не работает, но у этих есть ещё и кнопки. Их можно нажать и в перчатках.
+O: Tak to je super. | Тогда отлично.
+P: A ešte niečo: tieto dva modely vyzerajú rovnako, ale nie sú. | И ещё: эти две модели выглядят одинаково, но они разные.
+O: Naozaj? Aký je rozdiel? | Правда? А в чём разница?
+P: Tie za tristo eur sú väčšie a batéria vydrží dva týždne. Tie za dvestošesťdesiat sú menšie a vydržia len týždeň. | Те, что за триста евро, больше, и батарейки хватает на две недели. Те, что за двести шестьдесят, поменьше, и хватает только на неделю.
+O: Tak mi dajte tie väčšie. Nabíjať ich každý týždeň by ho nebavilo. | Тогда давайте те, что побольше. Заряжать каждую неделю ему надоест.
+P: Dobre. Čierne, alebo sivé? | Хорошо. Чёрные или серые?
+O: Čierne. Počkajte, to sú tie väčšie, však? Na krabici je štyridsaťdva milimetrov. | Чёрные. Подождите, это ведь те, что побольше? На коробке сорок два миллиметра.
+P: Máte pravdu, prepáčte, to sú tie menšie. Veľké majú štyridsaťsedem. Tu sú. | Вы правы, извините, это маленькие. У больших сорок семь. Вот они.
+O: A keby mu nesedeli, môže ich vymeniť? | А если они ему не подойдут, можно поменять?
+P: Áno, do tridsiatich dní, s bločkom a v pôvodnej krabici. | Да, в течение тридцати дней, с чеком и в родной коробке.
+O: Dobre. Platím kartou. | Хорошо. Я картой.
+P: Prešlo to. Bloček vám dám rovno do krabice, nech sa nestratí. | Прошло. Чек положу прямо в коробку, чтобы не потерялся.

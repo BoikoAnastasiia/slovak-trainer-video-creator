@@ -1,0 +1,87 @@
+klobúk | шляпа
+z vlny | из шерсти
+do schránky | в почтовый ящик
+občiansky | паспорт (удостоверение личности)
+kravata | галстук
+Prosím si neperlivú vodu. | Воду без газа, пожалуйста.
+Je to z vlny? | Это из шерсти?
+Môžem si nastaviť trvalý príkaz na odvody? | Можно настроить автоплатёж на взносы?
+jedna huba | один гриб
+žiadosť | заявление
+STK | техосмотр
+vo fitku | в зале
+Aký pekný kabát! Kde si ho kúpila? | Какое красивое пальто! Где ты его купила? (здесь si — «ты», а не «себе»)
+Susedia sú hluční, celú noc nespím. | Соседи шумные, всю ночь не сплю.
+Bolí ma brucho. | У меня болит живот.
+pečivo | выпечка, хлеб
+deň pracovného pokoja | праздничный выходной
+pohotovosť | неотложка
+slnečno | солнечно
+Mám termín na deviatu. | У меня запись на девять.
+vedenie účtu | обслуживание счёта
+Máte to vo veľkosti M? | У вас есть это в размере M?
+Pridaj trochu soli a korenia. | Добавь немного соли и перца.
+Vek nie je dôležitý. | Возраст не важен.
+Vyzleč si kabát. | Сними пальто.
+zamestnanie | работа, место работы
+päť eur | пять евро
+Hľadám dámsku páperovú bundu. | Я ищу женский пуховик.
+doporučený list | заказное письмо
+kabát | пальто
+sukňa | юбка
+akontácia | первый взнос (за машину)
+prenajímateľ | хозяин квартиры (арендодатель)
+rifle | джинсы
+Na ktorom poschodí bývaš? | На котором этаже ты живёшь?
+V lete nosím ľanové šaty. | Летом я ношу льняное платье.
+počúvať | слушать
+termín | запись (на приём)
+Moja spolubývajúca je z Maďarska. | Моя соседка по квартире из Венгрии.
+zatiaľ | пока
+zdravotné poistenie | медицинская страховка
+Zajtra pôjdeme do kaviarne. | Завтра мы пойдём в кафе.
+pracovná ponuka | вакансия
+Čo vás trápi? | Что вас беспокоит?
+priezvisko | фамилия (не «прозвище»)
+Koľko vám dlžím? | Сколько я вам должна?
+Dnes robíme do desiatej, je veľa objednávok. | Сегодня работаем до десяти, много заказов.
+Nechám vám oznámenie v schránke. | Я оставлю вам извещение в почтовом ящике.
+Kúpila som si čierny kabát. | Я купила себе чёрное пальто.
+báť sa | бояться
+žlté šaty | жёлтое платье
+slobodná | незамужняя
+Zvlášť, prosím. | Раздельно, пожалуйста.
+malta | раствор
+deväťdesiat | девяносто
+Tá farba ti pristane. | Тебе идёт этот цвет.
+čierny opasok | чёрный ремень
+všimnúť si | заметить
+štyri rožky | четыре булочки
+vchod | подъезд (вход)
+bunda | куртка
+mikina | худи, толстовка
+hrubý | толстый (не «грубый»)
+Prosím si štyri lístky na električku. | Четыре билета на трамвай, пожалуйста.
+Lekáreň je na rohu. | Аптека на углу.
+Varila som. | Я готовила.
+Treba vymeniť celý kohútik. | Нужно поменять весь кран.
+mláka | лужа
+Aké je vaše priezvisko? | Какая у вас фамилия?
+nastúpiť | выйти на работу
+prechádzka | прогулка
+A ty? | А ты?
+skoro | почти (не «скоро»)
+upratovať | убираться
+V Európe sú Vianoce dôležitejší sviatok ako Nový rok. | В Европе Рождество — более важный праздник, чем Новый год.
+tričko | футболка
+Dajte mi, prosím, tento melón. | Дайте мне, пожалуйста, вот этот арбуз.
+Koľko múky tam treba? Asi {200=dvesto} gramov. | Сколько туда нужно муки́? Где-то {200=двести} грамм.
+Vonku je mínus päť, obleč si páperovú bundu. | На улице минус пять, надень пуховик.
+vlastné zdroje | собственные средства (на ипотеку)
+Kedy si môžem prísť po auto? | Когда можно забрать машину?
+Skoro som zabudla. | Я чуть не забыла.
+vek | возраст (не «век»)
+vlna | шерсть
+chrípka | грипп
+ružové šaty | розовое платье
+Hľadám nové zamestnanie. | Я ищу новую работу.

@@ -1,0 +1,87 @@
+number: 165
+title: Как говорят словаки: фразы на каждый день
+thumb: To je jedno. | Kašli na to!
+review_topic: уроке про склад и смены
+intro: Сегодня учим короткие фразы, которые словаки говорят каждый день: всё равно, ничего страшного, посмотрим, бывает, забей. Их почти не бывает в учебниках, но без них трудно понять живой разговор. Эти фразы подойдут и мужчинам, и женщинам.
+desc: Разговорный словацкий: фразы на каждый день. To je jedno. Nevadí. Fakt? Však hej. Uvidíme. To sa stáva. Ani náhodou. Kašli na to. Asi to nestihnem. Nemám šajn. Mám toho dosť. Mne je to fuk. Do kelu!
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про склад и смены (только словацкий)
+Budúci týždeň mám poobednú zmenu.
+Kedy je prestávka na obed?
+Môžem si vymeniť zmenu s kolegom?
+Máš preukaz na vysokozdvižný vozík?
+Treba to naložiť na paletu a zabaliť fóliou.
+Linka stojí, niečo sa pokazilo.
+Dnes robíme do desiatej, je veľa objednávok.
+Robím na tri zmeny: týždeň rannú, týždeň poobednú, týždeň nočnú.
+Zabudol som si kartu, môžem sa zapísať ručne?
+
+[new_words]
+# Часть 2: короткие выражения (в частях 3 и 4)
+To je jedno. | Всё равно.
+Nevadí. | Ничего страшного.
+Fakt? | Правда?
+Však hej. | Ну да, вот именно.
+Uvidíme. | Посмотрим.
+To sa stáva. | Бывает.
+Ani náhodou. | Ни за что.
+Kašli na to. | Забей.
+
+[new]
+# Часть 2: в ситуации
+Asi to nestihnem, prídem neskôr. | Наверное, не успею, приду позже.
+Dnes sa mi nechce nič robiť. | Сегодня мне ничего не хочется делать.
+Nemám šajn, kde to je. | Понятия не имею, где это.
+Mám toho dosť, idem domov. | С меня хватит, иду домой.
+Daj pokoj, to nemyslíš vážne! | Да ладно, ты же не всерьёз!
+To snáď nie! Zase prší. | Да не может быть! Опять дождь.
+Zober si to, zíde sa ti. | Возьми, пригодится.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+zmena | смена
+prestávka | перерыв
+paleta | поддон
+šatňa | раздевалка
+brigáda | подработка (не «бригада»)
+krčma | пивная, кабак
+rozhodca | судья
+remíza | ничья
+zápcha | пробка
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+vlastne | вообще-то, собственно
+
+[words]
+# Часть 4: ещё выражения
+No a čo? | Ну и что?
+Ako kedy. | Когда как.
+Dobre ti tak. | Так тебе и надо.
+Mne je to fuk. | Мне всё равно (по барабану).
+Do kelu! | Чёрт!
+Myslíš? | Думаешь?
+
+[phrases]
+# Часть 4: мини-диалоги
+Prepáč, meškám. — Nevadí, to sa stáva. | Извини, опаздываю. — Ничего, бывает.
+Čo budeme robiť cez víkend? — Uvidíme podľa počasia. | Что будем делать на выходных? — Посмотрим по погоде.
+
+[old]
+# Часть 4: старые фразы (остальное старое скрипт доберёт сам до 35 %)
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Ako sa máš? — Ide to. | Как дела? — Нормально. (было в 136: Ujde to)
+# Netáraj! | Не болтай ерунды!
+# Si normálny? | Ты с ума сошёл?
+# Nehnevaj sa. | Не обижайся.
+# Mám to v paži. | Мне пофиг.
+# Ešte to tak! | Только этого не хватало!
+# Hotovo. | Готово.

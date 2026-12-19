@@ -1,0 +1,125 @@
+number: 140
+title: Работа и собеседование
+thumb: Pracujem ako… | Nastúpim hneď!
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+
+[review]
+# Часть 1: повторяем урок 139 (только словацкий)
+Chlieb je čerstvý.
+Aké je vaše priezvisko?
+Lekáreň je na rohu.
+Hľadám nové zamestnanie.
+To je naozaj lacné.
+Bývam na druhom poschodí.
+Ideme do cukrárne?
+Môžeme si tykať?
+Volám sa Mária. Teší ma. Aj mňa.
+Po fitku som išla do obchodu a kúpila som si neperlivú vodu.
+
+[new_words]
+# Часть 2: новые слова (в частях 3 и 4)
+práca | работа
+pohovor | собеседование
+životopis | резюме
+pracovná ponuka | вакансия
+zamestnávateľ | работодатель
+plat | зарплата
+výplata | зарплата (разговорное)
+skúsenosti | опыт
+zmluva | договор
+skúšobná doba | испытательный срок
+plný úväzok | полная занятость
+čiastočný úväzok | частичная занятость
+živnosť | ИП (работа на себя)
+pracovný čas | рабочее время
+dovolenka | отпуск (не «довольно»)
+nastúpiť | выйти на работу
+
+[new]
+# Часть 2: новые фразы
+Pracujem ako programátorka. | Я работаю программисткой.
+Mám päť rokov skúseností. | У меня пять лет опыта.
+Predtým som pracovala na Ukrajine. | Раньше я работала в Украине.
+Hľadám prácu na plný úväzok. | Я ищу работу на полную ставку.
+Poslala som vám životopis. | Я отправила вам резюме.
+Ďakujem za pozvanie na pohovor. | Спасибо за приглашение на собеседование.
+Hovorím po anglicky, po rusky a trochu po slovensky. | Я говорю по-английски, по-русски и немного по-словацки.
+Aký je plat? | Какая зарплата?
+Je možný home office? | Можно работать из дома?
+Môžem nastúpiť hneď. | Я могу выйти на работу сразу.
+Povedzte mi niečo o sebe. | Расскажите о себе. (работодатель)
+Aké máte skúsenosti? | Какой у вас опыт? (работодатель)
+Prečo chcete u nás pracovať? | Почему вы хотите у нас работать? (работодатель)
+Aké sú vaše platové predstavy? | Какие у вас ожидания по зарплате? (работодатель)
+Máte pracovné povolenie? | У вас есть разрешение на работу? (работодатель)
+Ozveme sa vám. | Мы с вами свяжемся. (работодатель)
+
+[short]
+# Часть 3: новые слова уроков 137–139 (+ новые слова урока автоматически)
+pokladňa | касса
+košík | корзина
+akcia | акция
+zľava | скидка
+pečivo | выпечка
+vajcia | яйца
+zelenina | овощи
+čašník | официант
+jedálny lístok | меню
+účet | счёт
+polievka | суп
+šálka | чашка
+cukor | сахар
+cibuľa | лук
+sprepitné | чаевые
+čerstvý | свежий
+pero | ручка
+lekáreň | аптека
+priezvisko | фамилия
+vek | возраст
+hrubý | толстый
+zamestnanie | работа, место работы
+poschodie | этаж
+cukráreň | кондитерская
+
+[words]
+# Часть 4: формы и связки этого урока
+do práce | на работу
+v práci | на работе
+z práce | с работы
+po práci | после работы
+jeden rok | один год
+dva roky | два года
+päť rokov | пять лет
+ako učiteľka | учительницей
+ako predavačka | продавщицей
+ako čašníčka | официанткой
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Idem do práce. | Я иду на работу.
+Som v práci. | Я на работе.
+Idem z práce. | Я иду с работы.
+Po práci idem do fitka. | После работы я иду в зал.
+Hlásim sa na pozíciu programátorky. | Я откликаюсь на вакансию программиста.
+Našla som si prácu! | Я нашла работу!
+Vezmem si dovolenku. | Я возьму отпуск.
+Idem na dovolenku. | Я еду в отпуск.
+Od pondelka budem pracovať v novej firme. | С понедельника я буду работать в новой фирме.
+Nastúpim v decembri. | Я выйду на работу в декабре.
+Pracovala som ako čašníčka dva roky. | Я два года работала официанткой.
+Povedzte mi niečo o sebe. Volám sa Anna, som programátorka a mám päť rokov skúseností. | Расскажите о себе. Меня зовут Анна, я программистка, у меня пять лет опыта.
+Kedy môžete nastúpiť? Môžem nastúpiť hneď. | Когда вы можете выйти на работу? Могу сразу.
+Ako bolo v práci? Dobre, ale som unavená. | Как было на работе? Хорошо, но я устала.
+
+[old]
+# Часть 4: старые фразы из уроков 136–139
+Čo si robila cez víkend? | Что ты делала на выходных?
+Učila som sa slovenčinu. | Я учила словацкий.
+Dvakrát červené Marlboro, prosím. | Две пачки красного Мальборо, пожалуйста.
+Idem k samoobslužnej pokladni. | Я иду к кассе самообслуживания.
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.
+Spolu alebo zvlášť? | Вместе или раздельно?
+Aké je vaše priezvisko? | Какая у вас фамилия?

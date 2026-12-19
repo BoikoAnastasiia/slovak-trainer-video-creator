@@ -1,0 +1,133 @@
+number: 137
+title: В киоске и магазине
+thumb: Dvakrát Marlboro, | dve batérie…
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+
+[review]
+# Часть 1: повторяем урок 136 (только словацкий)
+Ako sa máš? Ujde to. A ty?
+Čo si robila cez víkend?
+Bola som vo fitku.
+Idem do fitka.
+Učila som sa slovenčinu.
+Bola som na prechádzke a počúvala som hudbu.
+Stretla som sa s kamarátkou v kaviarni.
+Mám sa dobre, len som trochu unavená.
+Po fitku som unavená.
+Cez víkend som upratovala byt.
+
+[new_words]
+# Часть 2: новые слова (в части 4 — по 3 раза)
+pokladňa | касса
+samoobslužná pokladňa | касса самообслуживания
+košík | корзина
+vozík | тележка
+akcia | акция
+zľava | скидка
+regál | полка, стеллаж
+pečivo | выпечка, хлеб
+mlieko | молоко
+maslo | масло
+syr | сыр
+vajcia | яйца
+ovocie | фрукты
+zelenina | овощи
+
+[new]
+# Часть 2: новые фразы
+Dajte mi, prosím, tento melón. | Дайте мне, пожалуйста, вот этот арбуз.
+Môžete mi dať tamten melón? | Можете дать мне вон тот арбуз?
+Dvakrát červené Marlboro, prosím. | Две пачки красного Мальборо, пожалуйста.
+Dajte mi jednu batériu. | Дайте мне одну батарейку.
+Dve vrecká slnečnicových semienok. | Две пачки семечек.
+Prosím si štyri lístky na električku. | Четыре билета на трамвай, пожалуйста.
+Máte zapaľovač? | У вас есть зажигалка?
+Prosím si neperlivú vodu. | Воду без газа, пожалуйста.
+Koľko to stojí spolu? | Сколько всего?
+Prosím si tašku. | Пакет, пожалуйста.
+Nie, ďakujem, mám vlastnú. | Нет, спасибо, у меня свой.
+To je všetko. | Это всё.
+Zaplatím kartou. | Заплачу картой.
+Čo si prosíte? | Что вы хотите? (продавец)
+Ešte niečo? | Ещё что-нибудь? (продавец)
+Chcete tašku? | Пакет нужен? (продавец)
+Kartou alebo v hotovosti? | Картой или наличными? (продавец)
+Priložte kartu. | Приложите карту. (продавец)
+Bloček? | Чек нужен? (продавец)
+
+[short]
+# Часть 3: короткие слова из уроков 127–136 (русский -> пауза -> словацкий)
+mapa | карта
+teraz | сейчас
+okno | окно
+pekný | красивый
+múdry | умный
+lacný | дешёвый
+stolička | стул
+špinavý | грязный
+ťažký | тяжёлый
+tmavý | тёмный
+čerstvý | свежий
+kanvica | чайник
+uterák | полотенце
+mladý | молодой
+slabý | слабый
+jedáleň | столовая
+mokrý | мокрый
+práčka | стиральная машина
+rýchly | быстрый
+posteľ | кровать
+fitko | спортзал
+prechádzka | прогулка
+kamarátka | подруга
+unavená | уставшая
+
+[words]
+# Часть 4: слова и числа этого урока
+trafika | киоск
+semienka | семечки
+jedna batéria | одна батарейка
+dve batérie | две батарейки
+päť batérií | пять батареек
+jeden rožok | одна булочка
+štyri rožky | четыре булочки
+päť rožkov | пять булочек
+jedno jablko | одно яблоко
+tri jablká | три яблока
+päť jabĺk | пять яблок
+jeden lístok | один билет
+dva lístky | два билета
+šesť lístkov | шесть билетов
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Prosím si tieto jablká. | Вот эти яблоки, пожалуйста.
+Prosím si štyri rožky. | Четыре булочки, пожалуйста.
+Dajte mi päť jabĺk. | Дайте мне пять яблок.
+Kúpim si semienka. | Куплю себе семечки.
+Kúpila som dve batérie a štyri lístky. | Я купила две батарейки и четыре билета.
+Idem k samoobslužnej pokladni. | Я иду к кассе самообслуживания.
+Vzala som si košík. | Я взяла корзину.
+Kde je mlieko? | Где молоко?
+Syr je dnes v akcii. | Сыр сегодня по акции.
+Kúpila som mlieko, maslo a vajcia. | Я купила молоко, масло и яйца.
+Naskenujte tovar. | Отсканируйте товар. (касса самообслуживания)
+Vyberte spôsob platby. | Выберите способ оплаты. (касса самообслуживания)
+Zabudla som peňaženku. | Я забыла кошелёк.
+Idem do trafiky. | Я иду в киоск.
+Kúpila som to v trafike. | Я купила это в киоске.
+Idem do obchodu. | Я иду в магазин.
+Čakám pred obchodom. | Я жду перед магазином.
+Čo si prosíte? Dvakrát červené Marlboro a zapaľovač. | Что желаете? Две пачки красного Мальборо и зажигалку.
+Ešte niečo? Nie, to je všetko, ďakujem. | Ещё что-нибудь? Нет, это всё, спасибо.
+
+[old]
+# Часть 4: старые фразы из уроков 127–136
+Teraz nemám čas. | Сейчас у меня нет времени.
+Mobil je nabitý. | Телефон заряжен.
+Ten uterák je mokrý. | Это полотенце мокрое.
+Večer som varila a potom som oddychovala. | Вечером я готовила, а потом отдыхала.
+Bola som v obchode a kúpila som chlieb. | Я была в магазине и купила хлеб.
+Včera som pracovala celý deň. | Вчера я работала весь день.

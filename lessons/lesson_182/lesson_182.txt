@@ -1,0 +1,48 @@
+number: 182
+title: Зоопарк: обезьяны, пингвины и кормление
+thumb: Pozri, opica! | Kedy je krmenie?
+review_topic: уроке про числа
+intro: Сегодня идём с детьми в зоопарк: обезьяны, пингвины, верблюды и черепаха. Учим, как спросить, когда кормление, как сказать ребёнку, что животных кормить нельзя, и как купить билеты на всех.
+desc: Словацкий для похода в зоопарк с детьми: обезьяна (opica), верблюд (ťava), пингвин (tučniak), черепаха (korytnačka), змея (had), детёныш (mláďatko), вольер (výbeh), кормление (krmenie), детский билет, лиса, заяц, медведь, лягушка. Pozri, opica sa hojdá na lane! Kedy je krmenie tučniakov?
+
+[review]
+Do centra choď deviatkou, je to štvrtá zastávka.
+Syn dostal z matematiky jednotku.
+Sedíme v treťom rade, sedadlo dvanásť.
+Narodila som sa dvadsiateho prvého decembra.
+Hľadáme dvojizbový byt, najviac do osemsto eur.
+Tretinu výplaty dávame za nájom.
+Po prvé nemám čas, po druhé nemám peniaze.
+Máme dvojčatá, chodia do tretej triedy.
+Nemáte drobné? Mám len dvadsaťeurovku.
+
+[new_words]
+opica | обезьяна
+ťava | верблюд
+tučniak | пингвин
+korytnačka | черепаха
+had | змея
+mláďatko | детёныш
+výbeh | вольер
+krmenie | кормление
+
+[new]
+Pozri, opica sa hojdá na lane! | Смотри, обезьяна качается на верёвке!
+Kedy je krmenie tučniakov? | Когда кормление пингвинов?
+Zvieratá sa nesmú kŕmiť. | Животных кормить нельзя.
+Slonica má malé mláďatko. | У слонихи маленький детёныш.
+Levy práve spia v tieni. | Львы сейчас спят в тенёчке.
+Bojíš sa hadov? | Ты боишься змей?
+Ešte chcem ísť k ťavám! | Я ещё хочу к верблюдам!
+
+[words]
+žaba | лягушка
+líška | лиса
+zajac | заяц
+medveď | медведь
+detská vstupenka | детский билет
+s deťmi do zoo | с детьми в зоопарк
+
+[phrases]
+Dve detské a jednu dospelú vstupenku, prosím. | Два детских и один взрослый билет, пожалуйста.
+Kozičky môžete pohladkať v detskej zoo. | Козочек можно погладить в детском зоопарке.

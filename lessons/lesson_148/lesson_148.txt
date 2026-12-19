@@ -1,0 +1,103 @@
+number: 148
+title: Почта: посылка и звонок почтальона
+thumb: Mám pre vás balík. | Ste doma?
+review_topic: уроке про годы и ипотеку
+intro: Сегодня говорим про почту. Звонит почтальон, у него для вас посылка, а вас нет дома. Учимся понимать, что он говорит, и отвечать. Запомните: «ба́лик» — это посылка, «на до́бьерку» — наложенным платежом, то есть пла́тите при получении, а «вы́здвигнуть» — забрать посылку.
+desc: Почта по-словацки: звонок почтальона, посылка, наложенный платёж, извещение в почтовом ящике. Mám pre vás balík, ste doma?, je to na dobierku, nechám vám oznámenie v schránke, môžete to nechať u suseda?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про годы и ипотеку (только словацкий)
+Narodila som sa v roku {1990=tisíc deväťsto deväťdesiat}.
+Do Bratislavy som sa presťahovala v roku {2022=dvetisíc dvadsaťdva}.
+Chceme si zobrať hypotéku.
+Hypotéka na {30=tridsať} rokov.
+Mesačná splátka je {850=osemsto päťdesiat} eur.
+Kúpili sme auto na splátky.
+Akontácia je {5 000=päťtisíc} eur.
+Splácam hypotéku už desať rokov.
+Za rok som ušetrila {3 000=tritisíc} eur.
+
+[new_words]
+# Часть 2: почта (в частях 3 и 4)
+balík | посылка
+poštárka | почтальонша
+schránka | почтовый ящик
+dobierka | наложенный платёж
+oznámenie | извещение
+vchod | подъезд (вход)
+zvonček | дверной звонок
+vyzdvihnúť | забрать (посылку)
+
+[new]
+# Часть 2: звонит почтальон
+Dobrý deň, mám pre vás balík. Ste doma? | Здравствуйте, у меня для вас посылка. Вы дома?
+Som pred vchodom. Zídete dole? | Я у подъезда. Спу́ститесь?
+Nefunguje vám zvonček. | У вас не работает звонок.
+Je to na dobierku, {24,90=dvadsaťštyri deväťdesiat}. | Это наложенным платежом, {24,90=двадцать четыре девяносто}.
+Môžete to nechať u suseda? | Можете оставить у соседа?
+Nechám vám oznámenie v schránke. | Я оставлю вам извещение в почтовом ящике.
+Balík si môžete vyzdvihnúť na pošte. | Посылку можете забрать на почте.
+
+[short]
+# Часть 3: слова прошлых уроков, в том числе числа (+ новые слова урока автоматически)
+rok | год
+hypotéka | ипотека
+úver | кредит
+splátka | платёж, взнос
+štyridsať | сорок
+päťdesiat | пятьдесят
+dvesto | двести
+tisíc | тысяча
+stovka | сотня (купюра)
+polovica | половина
+pokladňa | касса
+účet | счёт
+zmluva | договор
+poschodie | этаж
+dovolenka | отпуск
+asi | наверное
+zatiaľ | пока
+hneď | сразу, сейчас же
+radšej | лучше (охотнее)
+aspoň | хотя бы
+
+[words]
+# Часть 4: на почте
+na pošte | на почте
+do schránky | в почтовый ящик
+Podpíšte sa tu. | Распишитесь здесь.
+občiansky | паспорт (удостоверение личности)
+výdajné miesto | пункт выдачи
+doporučený list | заказное письмо
+
+[phrases]
+# Часть 4: что ответить почтальону и что сказать на почте
+Nie som doma, budem tam o desať minút. | Меня нет дома, буду через десять минут.
+Mám tu oznámenie, prišiel mi balík. | У меня извещение, мне пришла посылка.
+
+[old]
+# Часть 4: старые фразы про деньги и дом (остальное старое скрипт доберёт сам до 35 %)
+Na ktorom poschodí bývaš? | На котором этаже ты живёшь?
+Zaplatím kartou. | Заплачу картой.
+Kartou alebo v hotovosti? | Картой или наличными? (продавец)
+Nemám drobné, mám iba stovku. | У меня нет мелочи, есть только сотня.
+Práve sa obliekam, hneď som tam. | Я как раз одеваюсь, сейчас буду.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# zásielka | отправление, посылка (официально)
+# kuriér | курьер
+# adresa | адрес
+# doručiť | доставить
+# poslať | отправить
+# známka | марка
+# obálka | конверт
+# Kde je najbližšia pošta? | Где ближайшая почта?
+# Chcem poslať balík na Ukrajinu. | Я хочу отправить посылку в Украину.
+# Koľko stojí poštovné? | Сколько стоит пересылка?
+# Balík je uložený na pošte {18=osemnásť} dní. | Посылка хранится на почте 18 дней.
+# Prosím vás, môžete to dať do schránky? | Можете, пожалуйста, положить в ящик?

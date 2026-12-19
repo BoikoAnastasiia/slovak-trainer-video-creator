@@ -1,0 +1,31 @@
+# Секреты — ключ Azure
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Кэш озвучки
+.tts_cache/
+.tts_cache_fake/
+
+# Медиа (видео, звук, обложки)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+
+# macOS
+.DS_Store
+
+# Локальные настройки Claude
+.claude/settings.local.json
+
+# Личные заметки
+CLAUDE.local.md

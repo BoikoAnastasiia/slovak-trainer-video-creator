@@ -1,0 +1,86 @@
+number: 161
+title: История Словакии: от королевства до евро
+thumb: Od roku 1993 je Slovensko samostatný štát. | Euro máme od roku 2009.
+review_topic: уроке про парикмахерскую и маникюр
+intro: Сегодня немного истории Словакии, но только то, что пригодится в жизни: откуда названия улиц и мостов, почему в праздник закрыты магазины, о чём вспоминают семнадцатого ноября. Заодно тренируем годы и прошедшее время. Кстати, Бархатную революцию словаки называют нежной.
+desc: История Словакии по-словацки: Великая Моравия, Венгерское королевство, коронации в Братиславе, Чехословакия, Словацкое национальное восстание, коммунизм, Бархатная (Нежная) революция, независимость в 1993 году, Евросоюз и евро. Годы и прошедшее время. Československo vzniklo v roku 1918. Od roku 1993 je Slovensko samostatný štát.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про парикмахерскую и маникюр (только словацкий)
+Chcela by som sa objednať na strih.
+Len zastrihnúť končeky, prosím.
+Koľko vám mám zobrať?
+Nie príliš krátko, prosím.
+Chcem si prefarbiť vlasy na tmavšie.
+Umyť a vyfénovať?
+Aký tvar nechtov chcete?
+Páči sa mi prirodzená farba, nič výrazné.
+Tento odtieň sa mi páči, len o trochu svetlejší.
+
+[new_words]
+# Часть 2: история (в частях 3 и 4)
+dejiny | история
+storočie | век (столетие)
+Uhorsko | Венгерское королевство
+Československo | Чехословакия
+povstanie | восстание
+Nežná revolúcia | Бархатная революция
+samostatný štát | независимое государство
+štátny sviatok | государственный праздник
+
+[new]
+# Часть 2: коротко об истории
+Slováci boli tisíc rokov súčasťou Uhorska. | Словаки тысячу лет были частью Венгерского королевства.
+V Bratislave korunovali uhorských kráľov. | В Братиславе короновали венгерских королей.
+Československo vzniklo v roku {1918=tisíc deväťsto osemnásť}. | Чехословакия появилась в {1918=тысяча девятьсот восемнадцатом} году.
+Most SNP je pomenovaný po Slovenskom národnom povstaní. | Мост назван в честь Словацкого национального восстания.
+Za komunizmu sa nesmelo cestovať na Západ. | При коммунизме нельзя было ездить на Запад.
+Sedemnásteho novembra si pripomíname Nežnú revolúciu. | Семнадцатого ноября вспоминаем Бархатную революцию.
+Od roku {1993=tisíc deväťsto deväťdesiattri} je Slovensko samostatný štát. | С {1993=тысяча девятьсот девяносто третьего} года Словакия — независимое государство.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+kaderníctvo | парикмахерская
+strih | стрижка
+ofina | чёлка
+končeky | кончики
+nechty | ногти
+odlakovanie | снятие покрытия
+osobný účet | личный счёт
+živnosť | живность (ИП)
+pobočka | отделение банка
+odvody | взносы (в соцстрах и страховую)
+Vianoce | Рождество
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: ещё про историю
+Veľká Morava | Великая Моравия
+rozdelenie Československa | разделение Чехословакии
+deň pracovného pokoja | праздничный выходной
+vstup do Európskej únie | вступление в Евросоюз
+pamätník | памятник
+kedysi | когда-то, раньше
+
+[phrases]
+# Часть 4: в разговоре
+Prečo je dnes voľno? — Je štátny sviatok. | Почему сегодня выходной? — Государственный праздник.
+Euro máme od roku {2009=dvetisíc deväť}. | Евро у нас с {2009=две тысячи девятого} года.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Cyril a Metod | Кирилл и Мефодий
+# hrad Devín | замок Девин
+# Prešporok | старое название Братиславы
+# okupácia v roku 1968 | оккупация в 1968 году
+# Slovensko vstúpilo do EÚ v roku 2004. | Словакия вступила в ЕС в 2004 году.
+# Prvého januára je Deň vzniku Slovenskej republiky. | Первого января — День образования Словацкой Республики.

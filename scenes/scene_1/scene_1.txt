@@ -1,0 +1,38 @@
+number: 1
+title: На ресепшене в отеле
+thumb: Zablokujeme vám zálohu. | Izbu treba uvoľniť do jedenástej.
+intro: Это сценка на понимание словацкого на слух. Вы приехали в отель, и администратор объясняет всё быстро и много, как в жизни: документы, залог на карте, туристический налог, завтрак, парковка и выезд. Сначала послушаем разговор целиком, потом разберём каждую реплику, а в конце послушаем ещё раз.
+desc: Словацкий на слух: живой диалог на ресепшене в отеле. Бронь, паспорт, залог на карте, туристический налог, завтрак, вай-фай, подземный гараж, выезд и доплата за поздний выезд. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_R: Администратор
+role_H: Гость
+voice_R: sk-SK-ViktoriaNeural
+voice_H: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+# Сначала весь диалог без текста, потом по репликам: словацкий -> пауза -> русский -> словацкий,
+# в конце диалог ещё раз со словацким текстом на экране.
+
+[scene]
+R: Dobrý deň, vitajte. Máte u nás rezerváciu? | Добрый день, добро пожаловать. У вас есть бронь?
+H: Dobrý deň, áno, na meno Novák. | Добрый день, да, на мою фамилию (Новак).
+R: Moment, pozriem sa. Áno, dvojlôžková izba na dve noci, s raňajkami. Sedí to? | Секунду, посмотрю. Да, двухместный номер на две ночи, с завтраком. Всё верно?
+H: Áno, sedí. | Да, верно.
+R: Potrebujem od vás občiansky alebo pas, prosím. | Мне нужен ваш паспорт или удостоверение личности, пожалуйста.
+H: Nech sa páči. | Пожалуйста.
+R: Ďakujem. Vyplňte tu, prosím, adresu a dole sa podpíšte. | Спасибо. Заполните здесь, пожалуйста, адрес и распишитесь внизу.
+R: Ešte sa platí daň za ubytovanie, dve eurá na osobu a noc. | Ещё оплачивается туристический налог, два евро с человека за ночь.
+H: Dobre. A izbu platím teraz? | Хорошо. А номер я оплачиваю сейчас?
+R: Nie, platíte pri odchode. Teraz vám iba zablokujeme na karte zálohu sto eur. | Нет, оплачиваете при выезде. Сейчас мы только заблокируем на карте залог сто евро.
+H: Prepáčte, môžete to zopakovať pomalšie? | Извините, можете повторить помедленнее?
+R: Jasné. Sto eur zablokujeme, ale nestiahneme. Keď budete odchádzať, peniaze sa uvoľnia. | Конечно. Сто евро заблокируем, но не спишем. Когда будете уезжать, деньги разблокируются.
+H: Aha, rozumiem. | А, понятно.
+R: Vaša izba je číslo {312=tristodvanásť}, na treťom poschodí. Výťah je hneď za rohom vľavo. | Ваш номер {312=триста двенадцать}, на третьем этаже. Лифт сразу за углом слева.
+R: Raňajky sú od siedmej do pol desiatej v reštaurácii na prízemí. | Завтрак с семи до половины десятого в ресторане на первом этаже.
+H: A je tu wifi? | А здесь есть вай-фай?
+R: Áno, heslo máte na kartičke spolu s kľúčom. | Да, пароль на карточке вместе с ключом.
+H: Môžem tu niekde zaparkovať? | Можно где-нибудь здесь припарковаться?
+R: Máme podzemnú garáž, desať eur na deň. Alebo je oproti bezplatné parkovisko, ale býva plné. | У нас есть подземный гараж, десять евро в сутки. Или напротив бесплатная парковка, но она обычно забита.
+H: Tak garáž, prosím. A do koľkej musím uvoľniť izbu? | Тогда гараж, пожалуйста. А до скольких нужно освободить номер?
+R: Do jedenástej. Ak chcete odísť neskôr, dajte nám vedieť, za príplatok sa to dá. | До одиннадцати. Если хотите уехать позже, скажите нам, за доплату можно.
+H: Dobre, ďakujem. | Хорошо, спасибо.
+R: Niet za čo. Keby ste niečo potrebovali, recepcia je otvorená nonstop. Príjemný pobyt! | Не за что. Если что-то понадобится, ресепшен работает круглосуточно. Приятного отдыха!

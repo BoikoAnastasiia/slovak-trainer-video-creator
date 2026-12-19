@@ -1,0 +1,73 @@
+number: 187
+title: Повторяем дом: мебель и вещи
+thumb: gauč, skriňa, vankúš | Kam si dal ovládač?
+review_topic: уроке про поломки в квартире
+theme_review: yes
+links: 136, 139, 150, 156, 169, 170, 171, 172
+old_share: 0
+intro: Это урок-повторение: мебель и вещи в квартире. Собрали вместе слова и фразы из прошлых уроков: шкаф, диван, подушка, посуда на кухне. И добавили немного нового: пульт, постельное бельё и выдвижной ящик. Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: мебель и вещи дома по-словацки. Шкаф (skriňa), диван (gauč), кресло (kreslo), подушка (vankúš), одеяло (paplón), ковёр (koberec), зеркало (zrkadlo), пылесос (vysávač), постельное бельё (obliečky), пульт (ovládač), выдвижной ящик (šuflík). Посуда и техника на кухне, шторы, утюг, зарядка. Kam si dal ovládač? Treba vymeniť obliečky.
+
+# Строка: словацкий | русский
+# Повторение по теме: почти всё уже учили. Новые: obliečky, ovládač, šuflík + 2 фразы.
+
+[review]
+Kvapká kohútik a tečie pod umývadlom.
+Vo vani je upchatý odtok.
+Nejde kúrenie, radiátory sú studené.
+Vyhodilo poistky a nemám prúd.
+Nemám teplú vodu, asi sa pokazil bojler.
+Zavolaj domovníkovi, vo výťahu niekto uviazol.
+Môžete sa na to prísť pozrieť?
+Vytopili nás susedia zhora.
+Koľko si za to zoberiete?
+Kto to zaplatí, ja alebo prenajímateľ?
+Budem doma až po piatej, vyhovuje vám to?
+
+[new_words]
+skriňa | шкаф
+gauč | диван
+kreslo | кресло
+vankúš | подушка
+paplón | одеяло
+koberec | ковёр
+zrkadlo | зеркало
+vysávač | пылесос
+obliečky | постельное бельё
+ovládač | пульт
+šuflík | выдвижной ящик
+
+[new]
+Vstaň z gauča a poď mi pomôcť! | Вставай с дивана и помоги мне!
+Posuň kreslo bližšie k lampe. | Подвинь кресло поближе к лампе.
+V predsieni visí veľké zrkadlo. | В прихожей висит большое зеркало.
+Bez záclon je izba príliš svetlá. | Без штор комната слишком светлая.
+Zatiahni záves. | Задёрни штору.
+Kde je moja nabíjačka? | Где моя зарядка?
+Zapni žehličku, musím vyžehliť košeľu. | Включи утюг, мне нужно погладить рубашку.
+Kam si dal ovládač? | Куда ты дел пульт?
+Treba vymeniť obliečky. | Нужно поменять постельное бельё.
+
+[short]
+posteľ | кровать
+stolička | стул
+polica | полка
+chladnička | холодильник
+umývačka | посудомойка
+hrniec | кастрюля
+panvica | сковородка
+vidlička | вилка
+nožnice | ножницы
+vešiak | вешалка
+
+[words]
+Nové vankúše sú mäkké. | Новые подушки мягкие.
+spať bez paplóna | спать без одеяла
+hodiť do koša | выбросить в мусорку
+oproti mikrovlnke | напротив микроволновки
+hlboký tanier | глубокая тарелка (для супа)
+ostrý nôž | острый нож
+
+[phrases]
+Vďaka žalúziám je v spálni tma aj cez deň. | Благодаря жалюзи в спальне темно даже днём.
+Na stole je päť tanierov, ale ani jedna vidlička. | На столе пять тарелок, но ни одной вилки.

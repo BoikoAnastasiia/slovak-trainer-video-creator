@@ -1,0 +1,129 @@
+number: 141
+title: Одежда: зима и холод
+reps_old: 2
+thumb: Je mi zima! | Bunda, šál, čiapka
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+
+[review]
+# Часть 1: повторяем урок 140 (только словацкий)
+Pracujem ako programátorka.
+Mám päť rokov skúseností.
+Hľadám prácu na plný úväzok.
+Môžem nastúpiť hneď.
+Idem do práce.
+Po práci idem do fitka.
+Našla som si prácu!
+Idem na dovolenku.
+Ozveme sa vám.
+Ako bolo v práci? Dobre, ale som unavená.
+
+[new_words]
+# Часть 2: новые слова (в частях 3 и 4)
+bunda | куртка
+kabát | пальто
+páperová bunda | пуховик
+sveter | свитер
+mikina | худи, толстовка
+šál | шарф
+čiapka | шапка
+rukavice | перчатки
+čižmy | сапоги
+zimné topánky | зимние ботинки
+ponožky | носки
+nohavice | брюки
+rifle | джинсы
+pančuchy | колготки
+oblek | костюм (мужской)
+kabínka | примерочная
+veľkosť | размер
+
+[new]
+# Часть 2: новые фразы
+Je mi zima. | Мне холодно.
+Obleč si bundu, vonku je zima. | Надень куртку, на улице холодно.
+Kúpila som si čierny kabát. | Я купила себе чёрное пальто.
+Mám sivú čiapku a sivý šál. | У меня серая шапка и серый шарф.
+Kde je pánske oddelenie? | Где мужской отдел?
+Môžem si to vyskúšať? | Можно примерить?
+Kde je kabínka? | Где примерочная?
+Máte to vo veľkosti M? | У вас есть это в размере M?
+Je mi to malé. | Мне это мало.
+Je to z vlny? | Это из шерсти?
+
+[short]
+# Часть 3: слова из уроков 137–140 (+ новые слова урока автоматически)
+pokladňa | касса
+zľava | скидка
+akcia | акция
+čašník | официант
+účet | счёт
+šálka | чашка
+cukor | сахар
+cibuľa | лук
+čerstvý | свежий
+lekáreň | аптека
+priezvisko | фамилия
+vek | возраст
+poschodie | этаж
+práca | работа
+pohovor | собеседование
+životopis | резюме
+plat | зарплата
+zmluva | договор
+dovolenka | отпуск
+nastúpiť | выйти на работу
+
+[words]
+# Часть 4: цвета, ткани и формы (вперемешку с фразами)
+čierny | чёрный
+biely | белый
+sivý | серый
+hnedý | коричневый
+tmavomodrý | тёмно-синий
+béžový | бежевый
+čierny kabát | чёрное пальто
+čierna bunda | чёрная куртка
+čierne rukavice | чёрные перчатки
+biely sveter | белый свитер
+biela čiapka | белая шапка
+hnedé čižmy | коричневые сапоги
+vlna | шерсть
+vlnený | шерстяной
+koža | кожа
+kožený | кожаный
+kožená bunda | кожаная куртка
+flis | флис
+dámske | женское
+pánske | мужское
+teplý | тёплый
+zimný | зимний
+teplé ponožky | тёплые носки
+vlnený šál | шерстяной шарф
+hrubé pančuchy | плотные колготки
+tmavomodré rifle | тёмно-синие джинсы
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Ten sveter je vlnený. | Этот свитер шерстяной.
+Je mi to veľké. | Мне это велико.
+Obujem si čižmy. | Я обую сапоги.
+Vyzleč si kabát. | Сними пальто.
+Nemám rukavice, je mi zima. | У меня нет перчаток, мне холодно.
+Kúpil si nový oblek. | Он купил себе новый костюм.
+Hľadám dámsku páperovú bundu. | Я ищу женский пуховик.
+Tieto rifle sú príliš dlhé. | Эти джинсы слишком длинные.
+Ponožky sú z vlny. | Носки из шерсти.
+Kožená bunda je drahá, ale pekná. | Кожаная куртка дорогая, но красивая.
+Vonku je mínus päť, obleč si páperovú bundu. | На улице минус пять, надень пуховик.
+Tá čiapka je moja, tá biela je tvoja. | Эта шапка моя, а белая — твоя.
+
+[old]
+# Часть 4: старые фразы из уроков 137–140
+Prosím si tašku. | Пакет, пожалуйста.
+Zaplatím kartou. | Заплачу картой.
+Koľko to stojí spolu? | Сколько всего?
+Zabudla som peňaženku. | Я забыла кошелёк.
+Hľadám nové zamestnanie. | Я ищу новую работу.
+Spolu alebo zvlášť? | Вместе или раздельно?

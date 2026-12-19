@@ -1,0 +1,40 @@
+number: 2
+title: У врача: регистратура и приём
+thumb: Čo vás trápi? | Vyzlečte sa do pol pása.
+intro: Это сценка на понимание словацкого на слух. Мужчина заболел и пришёл к врачу без записи. Сначала медсестра в регистратуре, потом врач: что беспокоит, послушать лёгкие, посмотреть горло, электронный рецепт и больничный. Сначала послушаем разговор целиком, потом разберём каждую реплику, а в конце послушаем ещё раз.
+desc: Словацкий на слух: живой диалог у врача. Без записи, карточка страховки, приёмная, что вас беспокоит, температура, аллергия, разденьтесь до пояса, дышите глубоко, электронный рецепт, больничный (PN-ka), контроль. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_S: Медсестра
+role_P: Пациент
+role_L: Врач
+voice_S: sk-SK-ViktoriaNeural
+voice_P: sk-SK-LukasNeural
+voice_L: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+# Голосов по-словацки два: медсестра и врач — Viktoria, пациент — Lukáš (на экране у ролей разные цвета).
+
+[scene]
+S: Dobrý deň. Ste objednaný? | Добрый день. Вы записаны?
+P: Nie, nie som. Je mi zle už tretí deň. | Нет. Мне плохо уже третий день.
+S: Dajte mi, prosím, kartičku poistenca a počkajte v čakárni. Zavoláme vás. | Дайте, пожалуйста, карточку страховки и подождите в приёмной. Вас позовут.
+P: Bude to dlho trvať? | Долго ждать?
+S: Pred vami sú ešte traja pacienti, tak asi pol hodiny. | Перед вами ещё трое пациентов, так что где-то полчаса.
+L: Pán Novák, nech sa páči ďalej. Čo vás trápi? | Господин (Новак), пройдите, пожалуйста. Что вас беспокоит?
+P: Bolí ma hrdlo, kašlem a v noci som mal teplotu. | Болит горло, кашляю, и ночью была температура.
+L: Odkedy to máte? A koľko ste mali? | С какого дня это у вас? И какая была температура?
+P: Od pondelka. Večer skoro tridsaťdeväť. | С понедельника. Вечером почти тридцать девять.
+L: Beriete nejaké lieky? Ste na niečo alergický? | Принимаете какие-нибудь лекарства? Есть на что-нибудь аллергия?
+P: Bral som len niečo na horúčku. Alergiu nemám. | Принимал только жаропонижающее. Аллергии нет.
+L: Dobre. Vyzlečte sa do pol pása, vypočujem si vás. | Хорошо. Разденьтесь до пояса, я вас послушаю.
+L: Dýchajte zhlboka. A teraz nedýchajte. Môžete sa obliecť. | Дышите глубоко. А теперь не дышите. Можете одеваться.
+L: Ešte sa pozriem do hrdla. Otvorte ústa a povedzte á. | Ещё посмотрю горло. Откройте рот и скажите «а».
+L: Hrdlo máte červené, ale pľúca sú čisté. Je to vírus, antibiotiká netreba. | Горло красное, но лёгкие чистые. Это вирус, антибиотики не нужны.
+P: A čo mám robiť? | А что мне делать?
+L: Veľa piť, odpočívať a na horúčku brať tabletky. Recept vám pošlem elektronicky, v lekárni stačí ukázať kartičku poistenca. | Много пить, отдыхать, от температуры принимать таблетки. Рецепт я отправлю электронно, в аптеке достаточно показать карточку страховки.
+P: Prepáčte, takže papierový recept nedostanem? | Извините, то есть бумажного рецепта не будет?
+L: Nie, všetko je v systéme. Potrebujete PN-ku do práce? | Нет, всё в системе. Вам нужен больничный для работы?
+P: Áno, prosím. | Да, пожалуйста.
+L: Dám vám PN-ku do piatku. Ak vám nebude lepšie, príďte v piatok na kontrolu. | Дам больничный до пятницы. Если не станет лучше, в пятницу жду вас на контроль.
+L: A keby ste mali horúčku nad tridsaťdeväť a pol alebo by sa vám ťažko dýchalo, volajte hneď. | А если температура будет выше тридцати девяти с половиной или станет тяжело дышать, звоните сразу.
+P: Dobre, ďakujem. Dovidenia. | Хорошо, спасибо. До свидания.
+L: Dovidenia, skoré uzdravenie! | До свидания, скорейшего выздоровления!

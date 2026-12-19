@@ -1,0 +1,48 @@
+number: 183
+title: Герои сказок: Золушка, Красная Шапочка и пряничный домик
+thumb: Kde bolo, tam bolo… | Víla mávla prútikom.
+review_topic: уроке про зоопарк
+intro: Сегодня сказки. Словацкие дети знают те же сказки, что и наши: Золушку, Белоснежку, Красную Шапочку. Учим, как зовут героев по-словацки, и как начинается и заканчивается сказка.
+desc: Герои сказок по-словацки: Золушка (Popoluška), Белоснежка и гномы (Snehulienka a trpaslíci), Красная Шапочка (Červená čiapočka), Спящая красавица (Šípková Ruženka), мачеха, фея и волшебная палочка, пряничный домик, ведьма, заколдованный принц, трёхглавый дракон. Как начинается словацкая сказка: Kde bolo, tam bolo… и как заканчивается: …a žili šťastne, až kým nepomreli.
+
+[review]
+Pozri, opica sa hojdá na lane!
+Kedy je krmenie tučniakov?
+Zvieratá sa nesmú kŕmiť.
+Slonica má malé mláďatko.
+Levy práve spia v tieni.
+Bojíš sa hadov?
+Ešte chcem ísť k ťavám!
+Dve detské a jednu dospelú vstupenku, prosím.
+Kozičky môžete pohladkať v detskej zoo.
+
+[new_words]
+Popoluška | Золушка
+Snehulienka | Белоснежка
+Červená čiapočka | Красная Шапочка
+trpaslíci | гномы
+macocha | мачеха
+víla | фея
+čarovný prútik | волшебная палочка
+perníková chalúpka | пряничный домик
+
+[new]
+Kde bolo, tam bolo, žil raz jeden kráľ. | Жил-был один король. (дословно: где было, там было)
+A žili šťastne, až kým nepomreli. | И жили они долго и счастливо. (дословно: пока не умерли)
+Macocha nepustila Popolušku na bál. | Мачеха не пустила Золушку на бал.
+Vlk zjedol babičku aj Červenú čiapočku. | Волк съел и бабушку, и Красную Шапочку.
+Snehulienka býva so siedmimi trpaslíkmi. | Белоснежка живёт с семью гномами.
+Víla mávla čarovným prútikom. | Фея взмахнула волшебной палочкой.
+Brat so sestrou našli v lese perníkovú chalúpku. | Брат с сестрой нашли в лесу пряничный домик.
+
+[words]
+čarodejnica | ведьма
+zakliaty princ | заколдованный принц
+trojhlavý drak | трёхглавый дракон
+Šípková Ruženka | Спящая красавица
+O troch prasiatkach | Три поросёнка (сказка)
+rozprávka na dobrú noc | сказка на ночь
+
+[phrases]
+Mami, ešte jednu rozprávku, prosím! | Мама, ещё одну сказку, пожалуйста!
+Čarodejnica premenila princa na žabu. | Ведьма превратила принца в лягушку.

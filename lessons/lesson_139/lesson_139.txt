@@ -1,0 +1,125 @@
+number: 139
+title: Повторение и коварные слова
+thumb: Čerstvý ≠ черствый | Pero ≠ перо
+reps_old: 3
+
+# Урок-повторение: коварные слова из уроков ddPoliglot 47–135
+# (похожи на русские или украинские, но значат другое) + лучшее из уроков 136–138.
+
+[review]
+# Часть 1: повторяем урок 138 (только словацкий)
+Máte voľný stôl pre dvoch?
+Môžem dostať jedálny lístok?
+Dám si polievku a hlavné jedlo.
+Dvakrát kávu, prosím.
+Kávu s mliekom a bez cukru.
+Bez cibule, prosím.
+Zaplatíme, prosím.
+Spolu alebo zvlášť? Spolu, zaplatím kartou.
+Chutilo vám? Áno, bolo to výborné.
+Drobné si nechajte.
+
+[new_words]
+# Часть 2: коварные слова из старых уроков
+čerstvý | свежий (не «черствый»)
+pero | ручка (не «перо»)
+posteľ | кровать
+lekáreň | аптека (не «лікарня»)
+priezvisko | фамилия (не «прозвище»)
+slobodná | незамужняя
+vek | возраст (не «век»)
+hrubý | толстый (не «грубый»)
+zamestnanie | работа, место работы
+lacný | дешёвый
+naozaj | правда, действительно
+spolubývajúca | соседка по квартире
+poschodie | этаж
+záves | штора
+cukráreň | кондитерская
+smutný | грустный
+
+[new]
+# Часть 2: фразы с коварными словами
+Chlieb je čerstvý. | Хлеб свежий.
+Aké je vaše priezvisko? | Какая у вас фамилия?
+Je slobodná, nie je vydatá. | Она не замужем.
+Vek nie je dôležitý. | Возраст не важен.
+Lekáreň je na rohu. | Аптека на углу.
+Mám hrubý sveter. | У меня толстый свитер.
+Hľadám nové zamestnanie. | Я ищу новую работу.
+To je naozaj lacné. | Это правда дёшево.
+Moja spolubývajúca je z Maďarska. | Моя соседка по квартире из Венгрии.
+Bývam na druhom poschodí. | Я живу на третьем этаже. (по-словацки «на втором»: первый этаж — prízemie)
+Zatiahni záves. | Задёрни штору.
+Ideme do cukrárne? | Пойдём в кондитерскую?
+Prečo si taká smutná? | Почему ты такая грустная?
+
+[short]
+# Часть 3: новые слова уроков 136–138 вперемешку (+ коварные слова автоматически)
+fitko | спортзал
+prechádzka | прогулка
+hudba | музыка
+kamarátka | подруга
+trafika | киоск
+pokladňa | касса
+košík | корзина
+vozík | тележка
+akcia | акция
+zľava | скидка
+pečivo | выпечка
+mlieko | молоко
+maslo | масло
+syr | сыр
+vajcia | яйца
+zelenina | овощи
+čašník | официант
+jedálny lístok | меню
+účet | счёт
+polievka | суп
+šálka | чашка
+pohár | стакан, бокал
+cukor | сахар
+sprepitné | чаевые
+
+[words]
+# Часть 4: полезные слова, которых нет в русском
+tykať | говорить «ты»
+vykať | говорить «вы»
+Teší ma. | Приятно познакомиться.
+Aj mňa. | Мне тоже.
+Dopočutia. | До связи. (по телефону)
+prízemie | первый этаж
+v lekárni | в аптеке
+do cukrárne | в кондитерскую
+na poschodí | на этаже
+
+[phrases]
+# Часть 4: фразы-связки уроков 136–138
+Po fitku som išla do obchodu a kúpila som si neperlivú vodu. | После зала я пошла в магазин и купила себе воду без газа.
+Stretla som sa s kamarátkou v kaviarni a dala som si kávu s mliekom. | Я встретилась с подругой в кафе и взяла кофе с молоком.
+Včera som bola vo fitku, potom v obchode a večer v reštaurácii. | Вчера я была в зале, потом в магазине, а вечером в ресторане.
+Môžeme si tykať? | Можем перейти на «ты»?
+Volám sa Mária. Teší ma. Aj mňa. | Меня зовут Мария. Приятно познакомиться. Мне тоже.
+
+[old]
+# Часть 4: лучшее из уроков 136–138 (по 3 раза)
+Ako sa máš? Ujde to. A ty? | Как дела? Нормально. А ты?
+Čo si robila cez víkend? | Что ты делала на выходных?
+Nič zvláštne, bola som doma. | Ничего особенного, была дома.
+Idem do fitka. | Я иду в зал.
+Učila som sa slovenčinu. | Я учила словацкий.
+Mám sa dobre, len som trochu unavená. | Всё хорошо, только немного устала.
+Dvakrát červené Marlboro, prosím. | Две пачки красного Мальборо, пожалуйста.
+Dajte mi, prosím, tento melón. | Дайте мне, пожалуйста, вот этот арбуз.
+Prosím si štyri rožky. | Четыре булочки, пожалуйста.
+Dajte mi päť jabĺk. | Дайте мне пять яблок.
+Idem k samoobslužnej pokladni. | Я иду к кассе самообслуживания.
+Prosím si tašku. | Пакет, пожалуйста.
+Zabudla som peňaženku. | Я забыла кошелёк.
+Máte voľný stôl pre dvoch? | У вас есть свободный столик на двоих?
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.
+Spolu alebo zvlášť? | Вместе или раздельно?
+Drobné si nechajte. | Сдачи не надо.
+Zajtra pôjdeme do kaviarne. | Завтра мы пойдём в кафе.
+Čakám pred reštauráciou. | Я жду перед рестораном.

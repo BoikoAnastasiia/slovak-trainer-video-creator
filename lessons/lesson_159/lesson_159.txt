@@ -1,0 +1,90 @@
+number: 159
+title: Банк: личный счёт и счёт для живности
+thumb: Chcela by som si založiť dva účty. | Mám živnosť.
+review_topic: уроке про ремонт в квартире
+intro: Сегодня идём в банк открывать сразу два счёта: личный и для бизнеса, то есть для живности. Учимся понимать, что спросит сотрудник банка: какие документы у вас с собой, какой у вас идентификационный номер, есть ли выписка из реестра. И спрашиваем, сколько платить за обслуживание и можно ли настроить автоплатёж на взносы.
+desc: Словацкий для банка: открыть личный счёт и счёт для бизнеса (живность), идентификационный номер, выписка из реестра, банковская карта, ежемесячная плата, образец подписи, взносы, автоплатёж. Chcela by som si založiť dva účty, osobný a podnikateľský. Mám živnosť, potrebujem účet na podnikanie. Aké je vaše IČO?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про ремонт в квартире (только словацкий)
+Kvapká kohútik a tečie pod umývadlom.
+Vo vani je upchatý odtok.
+Nejde kúrenie, radiátory sú studené.
+Vyhodilo poistky a nemám prúd.
+Nemám teplú vodu, asi sa pokazil bojler.
+Prídem v piatok medzi ôsmou a dvanástou.
+Treba vymeniť celý kohútik.
+Môžete sa na to prísť pozrieť?
+Budem doma až po piatej, vyhovuje vám to?
+
+[new_words]
+# Часть 2: банк и живность (в частях 3 и 4)
+osobný účet | личный счёт
+podnikateľský účet | счёт для бизнеса
+živnosť | живность (ИП)
+živnostník | предприниматель (на живности)
+IČO | идентификационный номер (ИП)
+pobočka | отделение банка
+platobná karta | банковская карта
+odvody | взносы (в соцстрах и страховую)
+
+[new]
+# Часть 2: в банке
+Chcela by som si založiť dva účty, osobný a podnikateľský. | Я бы хотела открыть два счёта: личный и для бизнеса.
+Mám živnosť, potrebujem účet na podnikanie. | У меня живность, мне нужен счёт для бизнеса.
+Aké je vaše IČO? | Какой у вас идентификационный номер?
+Máte výpis zo živnostenského registra? | У вас есть выписка из реестра?
+Máte so sebou pas a povolenie na pobyt? | У вас с собой паспорт и вид на жительство?
+Karta vám príde poštou do týždňa. | Карта придёт по почте в течение недели.
+Môžem mať oba účty v jednej aplikácii? | Можно оба счёта в одном приложении?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+účet | счёт
+poplatok | пошлина, сбор
+žiadosť | заявление
+potvrdenie | справка, подтверждение
+termín | запись (на приём)
+pokladňa | касса
+zľava | скидка
+vodoinštalatér | сантехник
+prenajímateľ | хозяин квартиры (арендодатель)
+kohútik | кран
+kúrenie | отопление
+poistky | пробки (предохранители)
+správca | управляющий (домом)
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: ещё в банке
+mesačný poplatok | ежемесячная плата
+vedenie účtu | обслуживание счёта
+číslo účtu | номер счёта
+podpisový vzor | образец подписи
+vybrať peniaze | снять деньги
+Podpíšte sa tu, prosím. | Распишитесь здесь, пожалуйста.
+
+[phrases]
+# Часть 4: что спросить
+Koľko stojí vedenie podnikateľského účtu? | Сколько платить за обслуживание счёта для бизнеса?
+Môžem si nastaviť trvalý príkaz na odvody? | Можно настроить автоплатёж на взносы?
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# bankomat | банкомат
+# Bankomat mi zobral kartu. | Банкомат съел мою карту.
+# Stratila som kartu, treba ju zablokovať. | Я потеряла карту, её нужно заблокировать.
+# Chcem poslať peniaze do zahraničia. | Хочу отправить деньги за границу.
+# prevod | перевод
+# výpis z účtu | выписка со счёта
+# zostatok na účte | остаток на счёте
+# vložiť peniaze | положить деньги (на счёт)
+# Ako si nastavím trvalý príkaz na nájom? | Как настроить автоплатёж за аренду?

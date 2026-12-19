@@ -1,0 +1,77 @@
+number: 186
+title: Повторяем квартиру: потекло, сломалось, кто платит
+thumb: Kvapká kohútik. | Vytopili nás susedia!
+review_topic: уроке про деньги
+theme_review: yes
+links: 148, 149, 155, 156, 158, 173, 177
+old_share: 0
+intro: Это урок-повторение: всё, что ломается в квартире. Собрали вместе слова и фразы из прошлых уроков: течёт кран, нет света и горячей воды, застряли в лифте, и кто за это заплатит. И добавили немного нового: запасной ключ, соседи сверху и вопрос: сколько возьмёте за работу? Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: что сломалось в квартире, по-словацки. Сантехник (vodoinštalatér), хозяин квартиры (prenajímateľ), кран (kohútik), отопление (kúrenie), розетка (zásuvka), пробки (poistky), дверной замок (zámok), запасной ключ (náhradný kľúč). Капает кран, засорился слив, нет горячей воды, соседи затопили, застряла в лифте, кто за это заплатит. Vytopili nás susedia zhora. Koľko si za to zoberiete?
+
+# Строка: словацкий | русский
+# Повторение по теме: почти всё уже учили. Новые: zámok, náhradný kľúč, vymaľovať byt + 2 фразы.
+
+[review]
+Mesačná splátka je {850=osemsto päťdesiat} eur.
+Kúpili sme auto na splátky.
+Chcela by som si založiť dva účty, osobný a podnikateľský.
+Kartou alebo v hotovosti?
+Nemám drobné, mám iba stovku.
+Tretinu výplaty dávame za nájom.
+Hovorili sme o vyúčtovaní, prišiel nám nedoplatok.
+Zabudli ste si výdavok!
+Bankomat mi zobral kartu.
+Splácam hypotéku už desať rokov.
+Majiteľ nám vráti kauciu, až keď sa odsťahujeme.
+
+[new_words]
+vodoinštalatér | сантехник
+prenajímateľ | хозяин квартиры (арендодатель)
+kohútik | кран
+kúrenie | отопление
+zásuvka | розетка
+poistky | пробки (предохранители)
+žiarovka | лампочка
+zvonček | дверной звонок
+zámok | дверной замок
+náhradný kľúč | запасной ключ
+vymaľovať byt | покрасить квартиру (стены)
+
+[new]
+Kvapká kohútik a tečie pod umývadlom. | Капает кран, и течёт под раковиной.
+Vo vani je upchatý odtok. | В ванне засорился слив.
+Nejde kúrenie, radiátory sú studené. | Не работает отопление, батареи холодные.
+Vyhodilo poistky a nemám prúd. | Выбило пробки, и нет света.
+Nemám teplú vodu, asi sa pokazil bojler. | Нет горячей воды, наверное, сломался бойлер.
+Zavolaj domovníkovi, vo výťahu niekto uviazol. | Позвони управдому, в лифте кто-то застрял.
+Môžete sa na to prísť pozrieť? | Можете прийти посмотреть?
+Vytopili nás susedia zhora. | Нас затопили соседи сверху.
+Koľko si za to zoberiete? | Сколько возьмёте за работу?
+
+[short]
+radiátor | батарея
+bojler | бойлер (водонагреватель)
+elektrikár | электрик
+správca | управляющий (домом)
+kladivo | молоток
+vŕtačka | дрель
+rebrík | лестница, стремянка
+náradie | инструменты
+poschodie | этаж
+nájomná zmluva | договор аренды
+
+[words]
+pokazila sa práčka | сломалась стиральная машина
+pleseň v kúpeľni | плесень в ванной
+Treba vymeniť celý kohútik. | Нужно поменять весь кран.
+Nefunguje vám zvonček. | У вас не работает звонок.
+hluční susedia | шумные соседи
+Uviazla som vo výťahu! | Я застряла в лифте!
+
+[phrases]
+Kto to zaplatí, ja alebo prenajímateľ? | Кто за это заплатит, я или хозяин квартиры?
+Budem doma až po piatej, vyhovuje vám to? | Я буду дома только после пяти, вам удобно?
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Netesní okno, ťahá to. | Окно не держит, дует.
+# maliar | маляр

@@ -1,0 +1,92 @@
+number: 157
+title: Шиномонтаж и автосервис
+thumb: Chcela by som prezuť auto. | Svieti mi kontrolka motora.
+review_topic: уроке про прилагательные
+intro: Сегодня едем в шиномонтаж и в автосервис. Переобуваем машину на зимнюю резину, меняем масло, фильтры, свечи и тормозные колодки, объясняем, что не так с машиной, и спрашиваем, когда её можно забрать.
+desc: Словацкий для водителей: шиномонтаж и автосервис, переобувка на зимнюю резину, диски, балансировка, хранение шин, замена масла, свечи, тормозные колодки, техосмотр. Chcela by som prezuť auto na zimné. Treba vymeniť olej a filtre. Svieti mi kontrolka motora. Kedy si môžem prísť po auto?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про прилагательные (только словацкий)
+Dnes je škaredo, zober si dáždnik.
+Ten film bol strašne nudný.
+Pozor, je to dosť ostré!
+Je veľmi šikovná, všetko vie opraviť.
+Susedia sú hluční, celú noc nespím.
+Bola to ťažká skúška, ale spravila som ju.
+Som smädná, dám si vodu.
+Aký je tvoj nový šéf? — Celkom milý, ale prísny.
+Máte niečo ľahšie? Toto je na mňa príliš mastné.
+
+[new_words]
+# Часть 2: шиномонтаж и автосервис (в частях 3 и 4)
+pneuservis | шиномонтаж
+autoservis | автосервис, СТО
+zimné pneumatiky | зимняя резина (в разговоре «zimáky»)
+disky | диски
+výmena oleja | замена масла
+sviečky | свечи зажигания
+brzdové platničky | тормозные колодки
+STK | техосмотр
+
+[new]
+# Часть 2: в шиномонтаже и на СТО
+Chcela by som prezuť auto na zimné. | Я бы хотела переобуть машину на зимнюю резину.
+Sú pneumatiky na diskoch? | Шины на дисках?
+Treba vymeniť olej a filtre. | Нужно поменять масло и фильтры.
+Brzdové platničky sú už zodraté. | Тормозные колодки уже стёрты.
+Svieti mi kontrolka motora. | У меня горит лампочка двигателя.
+Robí to čudný zvuk, keď brzdím. | Когда торможу, слышен странный звук.
+Kedy si môžem prísť po auto? | Когда можно забрать машину?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+škaredé počasie | противная погода
+ťažká skúška | трудный экзамен
+ostré jedlo | острая еда
+šikovná žena | толковая, рукастая женщина
+ochotná predavačka | услужливая продавщица (охотно помогает)
+plytký tanier | мелкая тарелка
+drzý čašník | наглый официант
+termín | запись (на приём)
+pokladňa | касса
+účet | счёт
+zľava | скидка
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+náradie | инструменты
+kladivo | молоток
+
+[words]
+# Часть 4: ещё про машину
+prezúvanie | переобувка
+vyváženie kolies | балансировка колёс
+uskladnenie pneumatík | хранение шин
+stierače | дворники
+kvapalina do ostrekovačov | омывайка
+Koľko to bude stáť aj s prácou? | Сколько это будет стоить вместе с работой?
+
+[phrases]
+# Часть 4: разговор
+Musím sa objednať, alebo môžem prísť hneď? | Нужно записаться или можно приехать сразу?
+Chcete si nechať letné pneumatiky u nás? | Хотите оставить летнюю резину у нас (на хранение)?
+
+[old]
+# Часть 4: старые фразы (остальное старое скрипт доберёт сам до 35 %)
+Kúpili sme auto na splátky. | Мы купили машину в кредит.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# batéria | аккумулятор
+# klimatizácia | кондиционер
+# Treba doplniť chladiacu kvapalinu. | Нужно долить охлаждающую жидкость.
+# rozbité čelné sklo | разбитое лобовое стекло
+# defekt | прокол
+# rezerva | запаска
+# Auto nechce naštartovať. | Машина не заводится.
+# emisná kontrola | проверка выхлопа (вместе с техосмотром)
+# diaľničná známka | виньетка

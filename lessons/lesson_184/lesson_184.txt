@@ -1,0 +1,48 @@
+number: 184
+title: Детский день рождения: приглашение, торт и подарок вскладчину
+thumb: Ďakujeme za pozvanie! | Zložíme sa na darček?
+review_topic: уроке про сказки
+intro: Сегодня детский день рождения: если ребёнка пригласили на праздник или вас самих позвали в гости. Приглашение, общий подарок, торт со свечками и аллергия на орехи. А ещё именины: в Словакии их празднуют почти как день рождения.
+desc: Детский день рождения по-словацки: именинник (oslávenec), приглашение (pozvánka), детская игровая комната (herňa), воздушные шарики, задуть свечи (sfúknuť sviečky), скинуться на общий подарок (zložiť sa na darček), именины (meniny), поздравить (zablahoželať), батутный парк, без орехов. Ďakujeme za pozvanie, prídeme radi. Rodičia sa skladajú na spoločný darček.
+
+[review]
+Kde bolo, tam bolo, žil raz jeden kráľ.
+A žili šťastne, až kým nepomreli.
+Macocha nepustila Popolušku na bál.
+Vlk zjedol babičku aj Červenú čiapočku.
+Snehulienka býva so siedmimi trpaslíkmi.
+Víla mávla čarovným prútikom.
+Brat so sestrou našli v lese perníkovú chalúpku.
+Mami, ešte jednu rozprávku, prosím!
+Čarodejnica premenila princa na žabu.
+
+[new_words]
+oslávenec | именинник
+pozvánka | приглашение
+herňa | детская игровая комната
+balóniky | воздушные шарики
+sfúknuť | задуть
+zložiť sa | скинуться (на подарок)
+meniny | именины
+zablahoželať | поздравить
+
+[new]
+Naša malá má v sobotu oslavu v herni. | У нашей малышки в субботу праздник в игровой комнате.
+Môžem ho vyzdvihnúť o piatej? | Можно мне забрать его в пять?
+Rodičia sa skladajú na spoločný darček, po desať eur. | Родители скидываются на общий подарок, по десять евро.
+Čo by jej urobilo radosť? | Что бы её порадовало?
+Má dieťa na niečo alergiu? | У ребёнка есть на что-нибудь аллергия?
+Oslávenec sfúkne sviečky a všetci spievajú. | Именинник задувает свечи, и все поют.
+Kedy máš meniny? | Когда у тебя именины?
+
+[words]
+detská oslava | детский праздник
+narodeninová torta | торт на день рождения
+na oslave | на празднике
+spolužiačka | одноклассница
+trampolínový park | батутный парк
+bez orechov | без орехов
+
+[phrases]
+Ďakujeme za pozvanie, prídeme radi. | Спасибо за приглашение, с радостью придём.
+Darčeky rozbalí až doma, tu by sa stratili. | Подарки она распакует дома, а то здесь потеряются.

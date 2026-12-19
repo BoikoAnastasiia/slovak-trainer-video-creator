@@ -1,0 +1,125 @@
+number: 138
+title: Кафе и ресторан
+thumb: Čo si dáte? | Kávu s mliekom.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+
+[review]
+# Часть 1: повторяем урок 137 (только словацкий)
+Dvakrát červené Marlboro, prosím.
+Dajte mi, prosím, tento melón.
+Prosím si štyri lístky na električku.
+Dajte mi päť jabĺk.
+Idem k samoobslužnej pokladni.
+Syr je dnes v akcii.
+Kúpila som mlieko, maslo a vajcia.
+Prosím si tašku.
+Nie, ďakujem, mám vlastnú.
+Ešte niečo? Nie, to je všetko, ďakujem.
+
+[new_words]
+# Часть 2: новые слова (в частях 3 и 4)
+čašník | официант
+čašníčka | официантка
+jedálny lístok | меню
+denné menu | дневное меню
+účet | счёт
+polievka | суп
+hlavné jedlo | основное блюдо
+dezert | десерт
+šálka | чашка
+pohár | стакан, бокал
+čapované pivo | разливное пиво
+malinovka | малиновый лимонад
+cukor | сахар
+cibuľa | лук
+sprepitné | чаевые
+
+[new]
+# Часть 2: новые фразы
+Máte voľný stôl pre dvoch? | У вас есть свободный столик на двоих?
+Môžem dostať jedálny lístok? | Можно меню?
+Aké je dnes denné menu? | Какое сегодня дневное меню?
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Dvakrát kávu, prosím. | Два кофе, пожалуйста.
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.
+Bez cibule, prosím. | Без лука, пожалуйста.
+Ešte jedno pivo, prosím. | Ещё одно пиво, пожалуйста.
+Zaplatíme, prosím. | Мы хотим расплатиться.
+Zvlášť, prosím. | Раздельно, пожалуйста.
+Drobné si nechajte. | Сдачи не надо.
+Bolo to výborné. | Было очень вкусно.
+Čo si dáte? | Что будете? (официант)
+Dáte si niečo na pitie? | Что-нибудь выпить? (официант)
+Hneď to bude. | Сейчас будет. (официант)
+Chutilo vám? | Вам понравилось? (официант)
+Spolu alebo zvlášť? | Вместе или раздельно? (официант)
+
+[short]
+# Часть 3: короткие слова из уроков 128–137 (+ новые слова урока автоматически)
+okno | окно
+lacný | дешёвый
+svetlý | светлый
+stolička | стул
+ťažký | тяжёлый
+tmavý | тёмный
+kanvica | чайник
+uterák | полотенце
+slabý | слабый
+jedáleň | столовая
+mokrý | мокрый
+posteľ | кровать
+fitko | спортзал
+prechádzka | прогулка
+kamarátka | подруга
+trafika | киоск
+pokladňa | касса
+košík | корзина
+vozík | тележка
+zľava | скидка
+pečivo | выпечка
+mlieko | молоко
+vajcia | яйца
+zelenina | овощи
+
+[words]
+# Часть 4: слова и формы этого урока
+reštaurácia | ресторан
+kaviareň | кафе
+s mliekom | с молоком
+s cukrom | с сахаром
+so syrom | с сыром
+bez cukru | без сахара
+bez mlieka | без молока
+jedna káva | один кофе
+dve kávy | два кофе
+päť káv | пять кофе
+jedno pivo | одно пиво
+dve pivá | два пива
+päť pív | пять пив
+
+[phrases]
+# Часть 4: фразы с грамматикой внутри
+Čo si dáš? | Что будешь? (подруге)
+Ona si dá čaj. | Она возьмёт чай.
+Dáme si pivo? | Возьмём пиво?
+Dala som si pizzu. | Я взяла пиццу.
+Idem do reštaurácie. | Я иду в ресторан.
+Sme v reštaurácii. | Мы в ресторане.
+Čakám pred reštauráciou. | Я жду перед рестораном.
+Sedím v kaviarni. | Я сижу в кафе.
+Včera sme boli v reštaurácii. | Вчера мы были в ресторане.
+Zajtra pôjdeme do kaviarne. | Завтра мы пойдём в кафе.
+Čo si dáte? Dám si kávu s mliekom a malinovku. | Что будете? Я возьму кофе с молоком и лимонад.
+Spolu alebo zvlášť? Spolu, zaplatím kartou. | Вместе или раздельно? Вместе, я заплачу картой.
+Chutilo vám? Áno, bolo to výborné. | Вам понравилось? Да, было очень вкусно.
+
+[old]
+# Часть 4: старые фразы из уроков 128–137
+Teraz nemám čas. | Сейчас у меня нет времени.
+Zabudla som peňaženku. | Я забыла кошелёк.
+Idem do obchodu. | Я иду в магазин.
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.
+Po fitku som unavená. | После зала я уставшая.
+Kúpila som dve batérie a štyri lístky. | Я купила две батарейки и четыре билета.

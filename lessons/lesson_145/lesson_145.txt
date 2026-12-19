@@ -1,0 +1,138 @@
+number: 145
+title: Ktorý или aký? И снова sa и si
+thumb: Aký? Ktorý? | sa alebo si
+review_topic: уроке про осень
+intro: Сегодня тренируем, когда говорить «кто́ры», а когда «а́ки», и вспоминаем возвратные «са» и «си». Запомните: «а́ки» — это «какой, что за», когда спрашиваем, какой он по качеству. «Кто́ры» — это «который, какой из», когда выбираем из нескольких. «Са» — это «себя», а «си» — «себе». И ещё выучим полезные разговорные словечки.
+desc: Когда говорить ktorý, а когда aký. Возвратные sa и si. Полезные разговорные словечки: asi, vlastne, skoro, zatiaľ, práve, aspoň…
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# Подсказка в русском: «какой из / который / на котором» -> ktorý; «какой / что за / какой красивый!» -> aký.
+
+[review]
+# Часть 1: вспоминаем урок про осень (только словацкий)
+Aké je dnes počasie?
+Fúka silný vietor.
+Zober si dáždnik.
+Cez víkend pôjdeme na huby.
+Obdivujem farebné lístie.
+Deti zbierajú gaštany a šišky v lese.
+V parku sme videli veveričku.
+Sedím pri krbe pod dekou.
+Stúpila som do mláky.
+Večer si zapálim sviečku a prečítam si knihu.
+
+[new_words]
+# Часть 2: разговорные словечки (в частях 3 и 4)
+vlastne | вообще-то, собственно
+asi | наверное
+určite | обязательно, точно
+možno | может быть
+skoro | почти (не «скоро»)
+hneď | сразу, сейчас же
+zatiaľ | пока
+práve | как раз, только что
+dokonca | даже
+aspoň | хотя бы
+radšej | лучше (охотнее)
+nakoniec | в итоге
+inak | кстати
+zrazu | вдруг
+náhodou | случайно
+
+[new]
+# Часть 2: aký или ktorý, sa или si
+Aký je to film? | Что это за фильм?
+Ktorý film chceš pozrieť? | Какой из фильмов ты хочешь посмотреть?
+Aké máš plány na víkend? | Какие у тебя планы на выходные?
+Ktorá taška je tvoja? Tá čierna. | Какая из сумок твоя? Вон та, чёрная.
+Akú kávu piješ? Čiernu, bez cukru. | Какой кофе ты пьёшь? Чёрный, без сахара.
+Na ktorom poschodí bývaš? | На котором этаже ты живёшь?
+To je kamarátka, ktorá býva v Košiciach. | Это подруга, которая живёт в Кошице.
+Aký si mala deň? | Какой у тебя был день?
+Teším sa na víkend. | Жду не дождусь выходных.
+Pamätáš si ju? | Ты её помнишь?
+Skoro som zabudla. | Я чуть не забыла.
+Asi sa trochu oneskorím. | Наверное, я немного опоздаю.
+Radšej si dám čaj. | Лучше я возьму чай.
+
+[short]
+# Часть 3: слова прошлых уроков: осень, работа, кафе, магазин, одежда (+ новые слова урока автоматически)
+dážď | дождь
+dáždnik | зонт
+hmla | туман
+huba | гриб
+gaštan | каштан
+tekvica | тыква
+veverička | белочка
+deka | плед
+krb | камин
+sviečka | свеча
+pohovor | собеседование
+životopis | резюме
+plat | зарплата
+čašník | официант
+účet | счёт
+polievka | суп
+sprepitné | чаевые
+pokladňa | касса
+zľava | скидка
+bunda | куртка
+sveter | свитер
+čiapka | шапка
+rukavice | перчатки
+šál | шарф
+
+[words]
+# Часть 4: aký / ktorý и глаголы с sa и si
+ktorý z nich | какой из них
+ktorá z nich | какая из них
+v ktorom meste | в котором городе
+aký pekný! | какой красивый!
+aká škoda | как жаль
+báť sa | бояться
+tešiť sa | радоваться, ждать с нетерпением
+smiať sa | смеяться
+ponáhľať sa | торопиться
+hnevať sa | сердиться
+stretnúť sa | встретиться
+učiť sa | учиться
+pamätať si | помнить
+myslieť si | думать, считать
+všimnúť si | заметить
+zvyknúť si | привыкнуть
+sadnúť si | сесть
+ľahnúť si | лечь
+predstaviť si | представить себе
+umyť sa | помыться
+umyť si ruky | помыть руки
+obliecť sa | одеться
+obliecť si sveter | надеть свитер
+dať si | взять себе (заказать)
+
+[phrases]
+# Часть 4: фразы со словечками, sa/si и aký/ktorý
+Umývam si ruky. | Я мою руки.
+Práve sa obliekam, hneď som tam. | Я как раз одеваюсь, сейчас буду.
+Vlastne sa bojím psov. | Вообще-то я боюсь собак.
+Zatiaľ sa mám dobre. | Пока у меня всё хорошо.
+Myslím si, že máš pravdu. | Думаю, ты прав.
+Zrazu som si všimla, že prší. | Вдруг я заметила, что идёт дождь.
+Nakoniec som si zvykla. | В итоге я привыкла.
+Sadni si aspoň na chvíľu. | Присядь хотя бы на минутку.
+Určite sa stretneme cez víkend. | Обязательно встретимся на выходных.
+Dokonca aj on sa smial. | Даже он смеялся.
+Inak, predstav si, čo sa stalo! | Кстати, представь себе, что случилось!
+Aký pekný kabát! Kde si ho kúpila? | Какое красивое пальто! Где ты его купила? (здесь si — «ты», а не «себе»)
+Ktorý z nich je lepší? | Какой из них лучше?
+To je reštaurácia, o ktorej som ti hovorila. | Это ресторан, о котором я тебе рассказывала.
+Náhodou som stretla kamarátku, ktorá býva vedľa. | Я случайно встретила подругу, которая живёт рядом.
+
+[old]
+# Часть 4: старые фразы с sa и si
+Dám si polievku a hlavné jedlo. | Я возьму суп и основное блюдо.
+Prosím si tašku. | Пакет, пожалуйста.
+Zober si dáždnik. | Возьми зонт.
+Rada sa prechádzam po parku. | Я люблю гулять по парку.
+Môžem si to vyskúšať? | Можно примерить?
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.

@@ -1,0 +1,35 @@
+number: 7
+title: Звонят из автосервиса: тормоза, ремень и зимние шины
+thumb: Platničky sú úplne zodraté. | Prezutie stihneme.
+intro: Звонят из автосервиса. Нашли проблему с тормозами, обсуждаем цену и когда забрать машину.
+desc: Словацкий на слух: живой телефонный разговор с автосервисом (autoservis). Заменили масло и фильтры, стёрлись тормозные колодки (brzdové platničky) и диски (kotúče), цена с работой, ремень ГРМ (rozvodový remeň) и пробег, когда забрать машину, оплата картой или по счёту, переобуть на зимние шины (prezuť). Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_M: Механик
+role_K: Клиентка
+voice_M: sk-SK-LukasNeural
+voice_K: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+M: Dobrý deň, volám z autoservisu, ide o vašu Octaviu. | Добрый день, звоню из автосервиса по поводу вашей машины (Октавия).
+K: Dobrý deň, áno. Je už hotová? | Добрый день, да. Она уже готова?
+M: Olej a filtre sme vymenili. Ale keď sme ju mali na zdviháku, zistili sme, že predné brzdové platničky sú úplne zodraté. | Масло и фильтры мы поменяли. Но когда машина была на подъёмнике, мы увидели, что передние тормозные колодки совсем стёрлись.
+K: Zodraté? To je nebezpečné? | Стёрлись? Это опасно?
+M: S tým by som už ďaleko nejazdil. A kotúče sú tiež na hrane, odporúčam vymeniť aj tie. | С таким я бы далеко уже не ездил. И диски тоже на пределе, советую заменить и их.
+K: Koľko by to stálo? | Сколько это будет?
+M: Platničky aj s kotúčmi a prácou okolo dvesto štyridsať eur. | Колодки вместе с дисками и работой — около двухсот сорока евро.
+K: Dvesto štyridsať? To je dosť veľa. | Двести сорок? Это довольно много.
+M: Rozumiem. Môžeme vymeniť len platničky, to by bolo deväťdesiat. Ale o pár mesiacov budete musieť kotúče meniť aj tak. | Понимаю. Можем заменить только колодки, это будет девяносто. Но через пару месяцев диски всё равно придётся менять.
+K: Tak radšej urobte všetko naraz. | Тогда лучше сделайте всё сразу.
+M: Dobre. Ešte jedna vec: blíži sa výmena rozvodového remeňa. Máte najazdených skoro stodvadsaťtisíc. | Хорошо. И ещё одно: скоро пора менять ремень (ГРМ). У вас пробег почти сто двадцать тысяч.
+K: Musí sa to robiť hneď? | Это нужно делать сразу?
+M: Teraz nie. Ale do jari by som to nenechával. Ak sa pretrhne, môže zničiť motor. | Сейчас нет. Но до весны я бы не тянул. Если он порвётся, может сломать двигатель.
+K: Dobre, tak sa objednám na jar. A kedy si môžem prísť po auto? | Хорошо, тогда запишусь на весну. А когда я могу забрать машину?
+M: Platničky aj kotúče máme na sklade, takže zajtra poobede. Okolo tretej. | Колодки и диски есть на складе, так что завтра после обеда. Около трёх.
+K: Zajtra o tretej. A môžem platiť kartou? | Завтра в три. А можно картой?
+M: Áno, kartou alebo prevodom na faktúru. | Да, картой или переводом по счёту.
+K: A ešte, môžete mi rovno prezuť aj zimné pneumatiky? Mám ich v kufri. | И ещё, можете заодно поменять мне шины на зимние? Они у меня в багажнике.
+M: Prezutie stihneme, to je dvadsaťpäť eur. Letné kolesá vám potom dáme do kufra. | Переобуть успеем, это двадцать пять евро. Летние колёса потом положим вам в багажник.
+K: Super, ďakujem. | Отлично, спасибо.
+M: Niet za čo. Keby niečo, zavolám. Dovidenia. | Пожалуйста. Если что, позвоню. До свидания.
+K: Dovidenia. | До свидания.

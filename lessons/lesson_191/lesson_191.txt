@@ -1,0 +1,74 @@
+number: 191
+title: Повторяем приветствия и вежливые просьбы
+thumb: Môžem? Môžete mi pomôcť? | Maj sa! Dovidenia!
+review_topic: уроке про работу
+theme_review: yes
+links: 136, 139, 149, 154, 165
+old_share: 0
+intro: Это урок-повторение: как поздороваться, попрощаться и вежливо попросить. Собрали вместе то, что говорят при встрече, по телефону и в магазине. Где-то на «ты», где-то на «вы»: слушайте разницу. Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: приветствия, прощания и вежливые просьбы по-словацки, на «ты» и на «вы». Привет (ahoj), до свидания (dovidenia), пока, счастливо (maj sa), всего хорошего (majte sa pekne), извините (prepáčte), разрешите пройти (s dovolením), можно? (môžem?), можете мне помочь? (môžete mi pomôcť?), не могли бы вы…? (mohli by ste…?), я перезвоню вам позже (zavolám vám neskôr). Полезно знать: «môže» — это «он может», поэтому просим так: «môžem…?» (можно мне…?) или «môžete mi…?» (можете мне…?). Живые диалоги: «В ресторане с друзьями» https://youtu.be/I0zX8v0j-Ko и «Как прошли выходные» https://youtu.be/WjgsNAH4kio
+
+# Строка: словацкий | русский
+# Повторение по теме. Много базовых фраз из первых уроков ddPoliglot — в таблице 127+ их не было.
+
+[review]
+Mám päť rokov skúseností.
+Kedy môžete nastúpiť?
+Môžem si vymeniť zmenu s kolegom?
+Porada sa presúva na desiatu.
+Termín je do piatku, stihneš to?
+Koľko to je v čistom?
+Prečo mi strhli z výplaty?
+Vezmem si dovolenku.
+Kto ma zastúpi?
+Dnes robíme do desiatej, je veľa objednávok.
+
+[new_words]
+Ahoj. | Привет.
+Dobré ráno. | Доброе утро.
+Dobrý večer. | Добрый вечер.
+Dobrú noc. | Спокойной ночи.
+Dovidenia. | До свидания.
+Maj sa! | Пока, счастливо! (на «ты»)
+Majte sa pekne! | Всего вам хорошего! (на «вы»)
+Prepáčte. | Извините.
+S dovolením. | Разрешите пройти.
+Môžem? | Можно?
+Nech sa páči. | Вот, пожалуйста.
+
+[new]
+Ako sa máte? | Как у вас дела?
+Môžeme si tykať? | Можем перейти на «ты»?
+Môžem sa niečo opýtať? | Можно кое-что спросить?
+Môžete mi pomôcť? | Можете мне помочь?
+Mohli by ste to zopakovať? | Не могли бы вы это повторить?
+Chcela by som sa objednať. | Я бы хотела записаться.
+Dá sa tu platiť kartou? | Здесь можно платить картой?
+Zavolám vám neskôr. | Я перезвоню вам позже.
+Ozvem sa ti zajtra. | Я дам тебе знать завтра.
+
+[short]
+Dobrý deň. | Добрый день.
+Teší ma. | Приятно познакомиться.
+Ujde to. | Нормально, сойдёт.
+Ďakujem pekne. | Большое спасибо.
+Prosím? | Что, простите?
+Nevadí. | Ничего страшного.
+Môže byť. | Пойдёт, подходит.
+Pekný deň! | Хорошего дня!
+Vidíme sa zajtra. | Увидимся завтра.
+Dopočutia. | До связи. (по телефону)
+
+[words]
+Prepáč, meškám. | Извини, опаздываю.
+Môžete hovoriť pomalšie? | Можете говорить помедленнее?
+Počkaj chvíľu. | Подожди минутку.
+Pozdravuj mamu! | Передавай привет маме!
+Aj vám. | И вам.
+Zavolaj mi večer. | Позвони мне вечером.
+
+[phrases]
+Ďakujem za pomoc. — Niet za čo. | Спасибо за помощь. — Пожалуйста.
+Ahoj, ako sa máš? — Ujde to. A ty? | Привет, как дела? — Нормально. А ты?
+
+# В запасе: Je tu voľné? Môžem si prisadnúť? Ešte si zavoláme. Ako ide?

@@ -1,0 +1,113 @@
+number: 147
+title: Числа: годы, ипотека и машина в кредит
+thumb: Hypotéka na 30 rokov | v roku 1990
+review_topic: уроке про цены и скидки
+intro: Продолжаем учить числа. Сегодня говорим про годы, про ипотеку и машину в кредит. Запомните: «рок» — это год, «в ро́ку» — в году, «два ро́ки» — два года, а «пять ро́ков» — пять лет. Год называем обычным числом: в ро́ку две ты́сячи двадцать шесть.
+desc: Годы и большие числа по-словацки: v roku 1990, pred piatimi rokmi, o dva roky. Ипотека, кредит и машина в рассрочку: hypotéka, úver, úrok, splátka, akontácia, vlastné zdroje.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про цены и скидки (только словацкий)
+Koľko stojí tento kabát? {180=Stoosemdesiat} eur.
+To je drahé. Máte niečo lacnejšie?
+Je to v zľave? Áno, {30=tridsať} percent.
+Koľko je {20 %=dvadsať percent} zo {4 000=štyroch tisíc}? {800=Osemsto}.
+Stojí to {3,50=tri päťdesiat}.
+Nemám drobné, mám iba stovku.
+Koľko vám dlžím?
+Päť krát šesť je tridsať.
+Polovica zo stovky je päťdesiat.
+
+[new_words]
+# Часть 2: деньги, кредиты, время (в частях 3 и 4)
+rok | год
+hypotéka | ипотека
+úver | кредит
+úrok | процент (по кредиту)
+splátka | платёж, взнос
+na splátky | в рассрочку, в кредит
+akontácia | первый взнос (за машину)
+vlastné zdroje | собственные средства (на ипотеку)
+
+[new]
+# Часть 2: годы, ипотека, машина в кредит
+Narodila som sa v roku {1990=tisíc deväťsto deväťdesiat}. | Я родилась в {1990=тысяча девятьсот девяностом} году.
+Do Bratislavy som sa presťahovala v roku {2022=dvetisíc dvadsaťdva}. | Я переехала в Братиславу в {2022=две тысячи двадцать втором} году.
+Chceme si zobrať hypotéku. | Мы хотим взять ипотеку.
+Hypotéka na {30=tridsať} rokov. | Ипотека на 30 лет.
+Mesačná splátka je {850=osemsto päťdesiat} eur. | Ежемесячный платёж — 850 евро.
+Kúpili sme auto na splátky. | Мы купили машину в кредит.
+Akontácia je {5 000=päťtisíc} eur. | Первый взнос — {5 000=пять тысяч} евро.
+
+[short]
+# Часть 3: слова прошлых уроков, в том числе числа (+ новые слова урока автоматически)
+štyridsať | сорок
+päťdesiat | пятьдесят
+deväťdesiat | девяносто
+dvesto | двести
+päťsto | пятьсот
+tisíc | тысяча
+dvetisíc | две тысячи
+stovka | сотня (купюра)
+polovica | половина
+plat | зарплата
+zmluva | договор
+pokladňa | касса
+účet | счёт
+dovolenka | отпуск
+vek | возраст (не «век»)
+poschodie | этаж
+asi | наверное
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: годы и деньги
+dvadsať rokov | двадцать лет
+o dva roky | через два года
+pred piatimi rokmi | пять лет назад
+tento rok | в этом году
+vlani | в прошлом году
+mesačne | в месяц, ежемесячно
+
+[phrases]
+# Часть 4: деньги и годы
+Splácam hypotéku už desať rokov. | Я плачу ипотеку уже десять лет.
+Za rok som ušetrila {3 000=tritisíc} eur. | За год я накопила {3 000=три тысячи} евро.
+
+[old]
+# Часть 4: старые фразы про деньги и годы (остальное старое скрипт доберёт сам до 35 %)
+Nemám drobné, mám iba stovku. | У меня нет мелочи, есть только сотня.
+Koľko vám dlžím? | Сколько я вам должна?
+Stojí to {3,50=tri päťdesiat}. | Это стоит {3,50=три пятьдесят}.
+Aký je plat? | Какая зарплата?
+Mám päť rokov skúseností. | У меня пять лет опыта.
+Pracovala som ako čašníčka dva roky. | Я два года работала официанткой.
+
+# ---------------- Убрано при сокращении, можно взять в будущие уроки (скрипт это не читает) ----------------
+# pôžička | заём, кредит (небольшой)
+# mesačná splátka | ежемесячный платёж
+# banka | банк
+# nehnuteľnosť | недвижимость
+# úspory | сбережения
+# storočie | век, столетие (а vek — возраст)
+# mesiac | месяц
+# dátum | дата
+# Teraz je rok {2026=dvetisíc dvadsaťšesť}. | Сейчас {2026=две тысячи двадцать шестой} год.
+# Koľko máš rokov? Mám {35=tridsaťpäť}. | Сколько тебе лет? 35.
+# Úrok je {3,5 %=tri a pol percenta}. | Ставка — {3,5 %=три с половиной процента}.
+# Byt stojí {250 000=dvesto päťdesiat tisíc} eur. | Квартира стоит {250 000=двести пятьдесят тысяч} евро.
+# Zvyšok splatíme za päť rokov. | Остаток выплатим за пять лет.
+# na tridsať rokov | на тридцать лет
+# v deväťdesiatych rokoch | в девяностые
+# v minulom storočí | в прошлом веке
+# budúci rok | в следующем году
+# ročne | в год
+# požičať si | одолжить, взять в долг
+# splácať | выплачивать
+# ušetriť | накопить, сэкономить
+# Zobrala som si pôžičku na {15 000=pätnásť tisíc} eur. | Я взяла кредит на {15 000=пятнадцать тысяч} евро.
+# Potrebujeme {20 %=dvadsať percent} vlastných zdrojov. | Нам нужно 20 процентов собственных средств.

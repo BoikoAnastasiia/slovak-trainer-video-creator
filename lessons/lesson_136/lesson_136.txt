@@ -1,0 +1,132 @@
+number: 136
+title: Как дела? Что делала?
+
+# Строка: словацкий | русский
+# Повторы в части 4: new и phrases — по 5 раз, words — по 3, old — по 1
+
+[review]
+# Часть 1: повторяем прошлый урок (только словацкий, без перевода)
+Mucha sedí na stene. | Муха сидит на стене.
+To je môj byt. | Это моя квартира.
+Požičaj mi tvoje pero! | Одолжи мне свою ручку!
+Čí je ten dom? | Чей этот дом?
+Posteľ je v izbe. | Кровать в комнате.
+Polica je na stene. | Полка на стене.
+Kúpeľňa má moderný interiér. | Ванная в современном стиле.
+
+[new]
+# Часть 2: новые слова и фразы (словацкий -> русский -> словацкий медленно)
+Ako sa máš? | Как дела?
+Mám sa dobre. | У меня всё хорошо.
+Ujde to. | Нормально, сойдёт.
+A ty? | А ты?
+Nič zvláštne. | Ничего особенного.
+Čo si robila? | Что ты делала? (женщине)
+Čo si robil? | Что ты делал? (мужчине)
+cez víkend | на выходных
+Pracovala som. | Я работала.
+Bola som nakupovať. | Я ходила по магазинам.
+Varila som. | Я готовила.
+Upratovala som. | Я убиралась.
+Oddychovala som. | Я отдыхала.
+Stretla som sa s kamarátkou. | Я встретилась с подругой.
+Som unavená. | Я устала.
+Bola som vo fitku. | Я была в зале.
+Učila som sa slovenčinu. | Я учила словацкий.
+Bola som na prechádzke. | Я гуляла.
+Počúvala som hudbu. | Я слушала музыку.
+
+[short]
+# Часть 3: короткие слова из уроков 126–135 (русский -> пауза -> словацкий)
+spálňa | спальня
+chladnička | холодильник
+prečo | почему
+teraz | сейчас
+okno | окно
+lacný | дешёвый
+svetlý | светлый
+stolička | стул
+špinavý | грязный
+ťažký | тяжёлый
+tmavý | тёмный
+umývačka | посудомойка
+kanvica | чайник
+uterák | полотенце
+slabý | слабый
+práčka | стиральная машина
+mokrý | мокрый
+polica | полка
+rýchly | быстрый
+kúpeľňa | ванная
+stena | стена
+posteľ | кровать
+
+[words]
+# Часть 4: слова из фраз этого урока
+včera | вчера
+dnes | сегодня
+ráno | утром
+večer | вечером
+potom | потом
+celý deň | весь день
+doma | дома
+trochu | немного
+chlieb | хлеб
+obchod | магазин
+kaviareň | кафе
+kamarátka | подруга
+pracovať | работать
+variť | готовить
+upratovať | убираться
+oddychovať | отдыхать
+nakupovať | ходить за покупками
+stretnúť sa | встретиться
+unavená | уставшая
+kúpiť | купить
+fitko | спортзал (фитнес)
+slovenčina | словацкий язык
+prechádzka | прогулка
+hudba | музыка
+počúvať | слушать
+
+[phrases]
+# Часть 4: новые фразы-предложения
+Čo si robila cez víkend? | Что ты делала на выходных?
+Nič zvláštne, bola som doma. | Ничего особенного, была дома.
+Včera som pracovala celý deň. | Вчера я работала весь день.
+Dnes som nepracovala. | Сегодня я не работала.
+Cez víkend som upratovala byt. | На выходных я убирала квартиру.
+Bola som v obchode a kúpila som chlieb. | Я была в магазине и купила хлеб.
+Ráno som bola v lekárni. | Утром я была в аптеке.
+Večer som varila a potom som oddychovala. | Вечером я готовила, а потом отдыхала.
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.
+Dala som si kávu. | Я выпила кофе.
+Mám sa dobre, len som trochu unavená. | Всё хорошо, только немного устала.
+Bola som v kancelárii do večera. | Я была в офисе до ве́чера.
+Kúpila som novú posteľ. | Я купила новую кровать.
+Ako sa máš? Ujde to. A ty? | Как дела? Нормально. А ты?
+Ráno som bola vo fitku a potom som pracovala. | Утром я была в зале, а потом работала.
+Večer som sa učila slovenčinu. | Вечером я учила словацкий.
+Bola som na prechádzke a počúvala som hudbu. | Я гуляла и слушала музыку.
+Cez víkend som bola vo fitku, upratovala som a varila som. | На выходных я ходила в зал, убиралась и готовила.
+Idem do fitka. | Я иду в зал.
+Idem z fitka. | Я иду из зала.
+Fitko je dnes zatvorené. | Зал сегодня закрыт.
+Chodím do fitka trikrát do týždňa. | Я хожу в зал три раза в неделю.
+Pred fitkom som si dala kávu. | Перед залом я выпила кофе.
+Po fitku som unavená. | После зала я уставшая.
+
+[old]
+# Часть 4: старые фразы из уроков 126–135
+Teraz nemám čas. | Сейчас у меня нет времени.
+Prečo si tam nebol? | Почему ты там не был?
+Mobil je nabitý. | Телефон заряжен.
+Kufor je ťažký. | Чемодан тяжёлый.
+Ten uterák je mokrý. | Это полотенце мокрое.
+Okno je otvorené. | Окно открыто.
+Chladnička sa pokazila. | Холодильник сломался.
+Mapa visí na stene. | Карта висит на стене.
+Je to rýchla práčka. | Это быстрая стиральная машина.
+To je mäkká stolička. | Это мягкий стул.
+Videla som inzerát na dom. | Я видела объявление о доме.
+Spálňa bola úzka. | Спальня была узкой.

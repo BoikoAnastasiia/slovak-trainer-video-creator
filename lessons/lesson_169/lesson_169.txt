@@ -1,0 +1,86 @@
+number: 169
+title: Падежи: именительный — кто? что?
+thumb: Naši synovia sú veľkí. | Nové vankúše sú mäkké.
+review_topic: уроке про зиму
+intro: Начинаем серию уроков про падежи. Сегодня именительный: он отвечает на вопросы «кто?» и «что?». Главное — множественное число. У мужчин своё окончание, и прилагательное рядом с ними тоже меняется. У женщин и у предметов окончание другое. И будьте внимательны: у некоторых слов род не такой, как в русском. Подушка по-словацки мужского рода, а шкаф — женского.
+desc: Словацкие падежи: именительный (kto? čo?). Единственное и множественное число, мужчины и предметы, род как в русском и не как в русском. Родственники: syn – synovia, dcéra – dcéry, manžel – manželia, dieťa – deti, svokra, bratranec, vnúčatá. Дом: vankúš, skriňa, zrkadlo, nabíjačka, slúchadlá, nožnice, koberec. Naši synovia sú už veľkí. Nové vankúše sú mäkké.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про зиму (только словацкий)
+Pôjdeme v sobotu na klzisko?
+Viem korčuľovať len trochu.
+Kde si môžem požičať korčule?
+Na Vianoce ideme na lyžovačku do Tatier.
+Koľko je celodenný skipas?
+Konečne sneží, poďme sa sánkovať!
+Postavíme snehuliaka?
+Obleč sa teplo, vonku mrzne.
+V zime chodíme na termálne kúpalisko, voda má {38=tridsaťosem} stupňov.
+
+[new_words]
+# Часть 2: кто? что? — одно и много (в частях 3 и 4)
+syn – synovia | сын — сыновья
+dcéra – dcéry | дочь — дочери
+manžel – manželia | муж — мужья
+dieťa – deti | ребёнок — дети
+vankúš – vankúše | подушка — подушки
+skriňa – skrine | шкаф — шкафы
+zrkadlo – zrkadlá | зеркало — зеркала
+nabíjačka – nabíjačky | зарядка — зарядки
+
+[new]
+# Часть 2: именительный в живых фразах
+Toto je môj manžel a toto je naša nová skriňa. | Это мой муж, а это наш новый шкаф.
+Naši synovia sú už veľkí. | Наши сыновья уже большие.
+Nové vankúše sú mäkké. | Новые подушки мягкие.
+Moje dcéry sú dvojčatá. | Мои дочери — близнецы.
+V predsieni visí veľké zrkadlo. | В прихожей висит большое зеркало.
+Kde je moja nabíjačka? | Где моя зарядка?
+Rodičia sú v práci, deti sú v škole. | Родители на работе, дети в школе.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+klzisko | каток
+korčule | коньки
+požičovňa | прокат
+svah | склон (горнолыжный)
+vlek | подъёмник
+cencúle | сосульки
+šmykľavo | скользко
+dvaja kolegovia | двое коллег
+traja susedia | трое соседей
+päť križovatiek | пять перекрёстков
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+
+[words]
+# Часть 4: ещё родственники и вещи
+svokra | свекровь (тёща)
+bratranec | двоюродный брат
+vnúča – vnúčatá | внук — внуки
+slúchadlá | наушники
+nožnice | ножницы
+koberec – koberce | ковёр — ковры
+
+[phrases]
+# Часть 4: разговор
+Moji svokrovci sú milí, ale trochu zvedaví. | Родители мужа милые, но немного любопытные.
+Tieto hodinky sú nové, ale nejdú. | Эти часы новые, но не идут.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Ako sa volá tvoja sestra? — Volá sa Eva. | Как зовут твою сестру? — Её зовут Ева. (слишком просто)
+# svokor | свёкор (тесть)
+# sesternica | двоюродная сестра
+# babka a dedko | бабушка и дедушка
+# gauč | диван
+# záclony | шторы (тюль)
+# papuče | тапочки
+# batoh | рюкзак

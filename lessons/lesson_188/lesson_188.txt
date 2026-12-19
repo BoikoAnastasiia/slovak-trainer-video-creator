@@ -1,0 +1,77 @@
+number: 188
+title: Повторяем здоровье: врач, поликлиника, аптека
+thumb: Čo vás trápi? | masť, náplasť, sirup
+review_topic: уроке про мебель и вещи
+theme_review: yes
+links: 152, 154, 167
+old_share: 0
+intro: Это урок-повторение: всё про здоровье. Собрали вместе слова и фразы из прошлых уроков: простуда и грипп, запись к врачу, лекарства в аптеке. И добавили немного нового: педиатр, пластырь и мазь. Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: врач, поликлиника и аптека по-словацки. Простуда (prechladnutie), грипп (chrípka), кашель (kašeľ), насморк (nádcha), терапевт (obvodný lekár), педиатр (detský lekár), неотложка (pohotovosť), направление (výmenný lístok), пластырь (náplasť), мазь (masť), больничный (PN-ka). Čo vás trápi? Zhlboka sa nadýchnite. Живые диалоги по этой теме: «У врача» https://youtu.be/jVkz1bpTmgU и «В аптеке» https://youtu.be/4eVrCPvZQzI
+
+# Строка: словацкий | русский
+# Повторение по теме: почти всё уже учили. Новые: detský lekár, náplasť, masť + 2 фразы.
+
+[review]
+Vstaň z gauča a poď mi pomôcť!
+Posuň kreslo bližšie k lampe.
+V predsieni visí veľké zrkadlo.
+Bez záclon je izba príliš svetlá.
+Zatiahni záves.
+Kde je moja nabíjačka?
+Zapni žehličku, musím vyžehliť košeľu.
+Kam si dal ovládač?
+Treba vymeniť obliečky.
+Vďaka žalúziám je v spálni tma aj cez deň.
+Na stole je päť tanierov, ale ani jedna vidlička.
+
+[new_words]
+prechladnutie | простуда
+chrípka | грипп
+kašeľ | кашель
+nádcha | насморк
+obvodný lekár | терапевт (участковый врач)
+pohotovosť | неотложка
+výmenný lístok | направление (к врачу)
+čakáreň | зал ожидания
+detský lekár | педиатр
+náplasť | пластырь
+masť | мазь
+
+[new]
+Čo vás trápi? | Что вас беспокоит?
+Je mi zle a mám teplotu. | Мне плохо, и у меня температура.
+Odkedy to máte? Asi tri dni. | Как давно это у вас? Дня три.
+Ste objednaná? Na aké meno? | Вы записаны? На какое имя?
+Ak je to akútne, choďte na pohotovosť. | Если это срочно, идите в неотложку.
+Máte niečo na prechladnutie bez receptu? | У вас есть что-нибудь от простуды без рецепта?
+Užívajte to trikrát denne po jedle. | Принимайте три раза в день после еды.
+Zhlboka sa nadýchnite. | Сделайте глубокий вдох.
+Kedy mám prísť na kontrolu? | Когда мне прийти на контроль?
+
+[short]
+lekáreň | аптека
+lieky | лекарства
+sestrička | медсестра
+zubár | стоматолог
+očný lekár | окулист
+nemocnica | больница
+teplomer | градусник
+slabosť | слабость
+nalačno | натощак
+na recept | по рецепту
+
+[words]
+Je mi na vracanie. | Меня тошнит.
+Bolí ma brucho. | У меня болит живот.
+nemám chuť do jedla | нет аппетита
+sirup na kašeľ | сироп от кашля
+kvapky do nosa | капли в нос
+kartička poistenca | карточка страховки
+
+[phrases]
+Predpíšem vám lieky a dám vám {PN-ku=péenku}. | Я выпишу вам лекарства и больничный.
+Chcela by som sa objednať k ušnému lekárovi. | Я бы хотела записаться к лору.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# ordinačné hodiny | часы приёма
+# zubná pohotovosť | дежурный стоматолог

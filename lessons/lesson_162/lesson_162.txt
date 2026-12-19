@@ -1,0 +1,85 @@
+number: 162
+title: В такси: налево, направо, остановите здесь
+thumb: Zastavte, prosím, tu. | Tu nemôžem zastaviť.
+review_topic: уроке про историю Словакии
+intro: Сегодня мы в такси. Этот урок для водителей и для пассажиров: учимся понимать, куда повернуть, где остановиться и как объехать пробку. Реплики водителя в мужском роде.
+desc: Словацкий для такси и навигации: налево, направо, прямо, перекрёсток, светофор, круговое движение, остановка, одностороннее движение, пробка, объезд. Na najbližšej križovatke odbočte doľava. Zastavte, prosím, pri tom obchode. Tu nemôžem zastaviť. Kam to bude?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про историю Словакии (только словацкий)
+Slováci boli tisíc rokov súčasťou Uhorska.
+V Bratislave korunovali uhorských kráľov.
+Československo vzniklo v roku {1918=tisíc deväťsto osemnásť}.
+Most SNP je pomenovaný po Slovenskom národnom povstaní.
+Za komunizmu sa nesmelo cestovať na Západ.
+Sedemnásteho novembra si pripomíname Nežnú revolúciu.
+Od roku {1993=tisíc deväťsto deväťdesiattri} je Slovensko samostatný štát.
+Prečo je dnes voľno? — Je štátny sviatok.
+Euro máme od roku {2009=dvetisíc deväť}.
+
+[new_words]
+# Часть 2: дорога (в частях 3 и 4)
+doľava | налево
+doprava | направо
+rovno | прямо
+križovatka | перекрёсток
+semafor | светофор
+kruhový objazd | круговое движение
+zastávka | остановка
+jednosmerka | улица с односторонним движением
+
+[new]
+# Часть 2: что говорят пассажир и водитель
+Na najbližšej križovatke odbočte doľava. | На ближайшем перекрёстке поверните налево.
+Choďte rovno až po semafor. | Езжайте прямо до светофора.
+Zastavte, prosím, pri tom obchode. | Остановите, пожалуйста, возле того магазина.
+Na kruhovom objazde druhý výjazd. | На круговом движении второй съезд.
+Tu nemôžem zastaviť, je tu zákaz zastavenia. | Тут я не могу остановиться, здесь остановка запрещена.
+Otočím sa a zastavím na druhej strane. | Я развернусь и остановлюсь на другой стороне.
+Môžete ma vyložiť tu za rohom? | Можете высадить меня здесь за углом?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+dejiny | история
+storočie | век (столетие)
+Uhorsko | Венгерское королевство
+povstanie | восстание
+štátny sviatok | государственный праздник
+kedysi | когда-то, раньше
+pneuservis | шиномонтаж
+autoservis | автосервис, СТО
+stierače | дворники
+poschodie | этаж
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: ещё в дороге
+Kam to bude? | Куда едем?
+zápcha | пробка
+obchádzka | объезд
+pred vchodom | у входа
+Zapnite si pás. | Пристегнитесь.
+ešte kúsok | ещё чуть-чуть
+
+[phrases]
+# Часть 4: разговор
+Je tu zápcha, pôjdem inou cestou. | Тут пробка, поеду в объезд.
+Ktorý vchod? — Ten druhý, pri parkovisku. | Какой из подъездов? — Второй, возле парковки.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Vyložím vás tu? | Высадить вас здесь?
+# Môžete počkať päť minút? | Можете подождать пять минут?
+# Tu je zákaz odbočenia doľava. | Здесь запрещён поворот налево.
+# parkovisko | парковка
+# Prejdite cez most. | Переезжайте через мост.
+# Otočte sa. | Развернитесь.

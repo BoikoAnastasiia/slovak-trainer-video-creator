@@ -1,0 +1,95 @@
+number: 151
+title: Повторение: окончания — куда, где, к кому, с кем
+thumb: Idem k lekárovi. | Bola som u lekára.
+review_topic: уроке про готовку
+intro: Сегодня разгрузочный урок: новых слов совсем мало. Повторяем почту, полицию, кухню и кафе, а главное — окончания. Одно и то же слово меняется: куда мы идём, где мы, откуда возвращаемся, к кому, у кого и с кем. Слушайте конец слова: на по́шту — на по́ште, к ле́карови — у ле́кара.
+desc: Урок-повторение: окончания словацких существительных в живых фразах. Idem na poštu — som na pošte — z pošty, idem k lekárovi — bola som u lekára, s kamarátom, u susedky, o práci. Новых слов минимум, старого больше обычного.
+old_share: 0.5
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про готовку (только словацкий)
+Nakrájaj cibuľu nadrobno.
+Cibuľu opražím na panvici.
+Daj vodu do hrnca a počkaj, kým zovrie.
+Koľko múky tam treba? Asi {200=dvesto} gramov.
+Pečieme to {40=štyridsať} minút pri {180=stoosemdesiatich} stupňoch.
+Pridaj trochu soli a korenia.
+Nesmaž to príliš dlho, pripáli sa to.
+Čo dnes uvaríme?
+Voňia to výborne!
+
+[new_words]
+# Часть 2: всего четыре новых слова (в частях 3 и 4)
+lekár | врач (а lekáreň — аптека)
+šéf | начальник
+kamarát | друг
+kuchyňa | кухня
+
+[new]
+# Часть 2: одно слово — разные окончания
+Idem k lekárovi. | Я иду к врачу.
+Bola som u lekára. | Я была у врача.
+Opýtam sa šéfa. | Я спрошу начальника.
+Idem s kamarátom do kina. | Я иду с дру́гом в кино.
+Zavolám mame. | Я позвоню маме.
+Balík som nechala u susedky. | Посылку я оставила у соседки.
+Rozprávali sme sa o práci. | Мы разговаривали о работе.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+balík | посылка
+schránka | почтовый ящик
+oznámenie | извещение
+žiadosť | заявление
+potvrdenie | справка, подтверждение
+poplatok | пошлина, сбор
+hrniec | кастрюля
+panvica | сковородка
+cibuľa | лук
+múka | мука́
+lekáreň | аптека
+kamarátka | подруга
+fitko | спортзал
+pokladňa | касса
+účet | счёт
+polievka | суп
+zmluva | договор
+poschodie | этаж
+asi | наверное
+hneď | сразу, сейчас же
+
+[words]
+# Часть 4: одно слово в разных формах
+na poštu | на почту
+na pošte | на почте
+do kuchyne | на кухню
+v kuchyni | на кухне
+z práce | с работы
+bez mlieka | без молока
+
+[phrases]
+# Часть 4: собираем всё вместе
+Odkiaľ ideš? Z pošty. | Откуда идёшь? С почты.
+Po práci idem k lekárovi a potom na poštu. | После работы иду к врачу, а потом на почту.
+
+[old]
+# Часть 4: старые фразы с теми же окончаниями (остальное старое скрипт доберёт сам до 50 %)
+Stretla som sa s kamarátkou v kaviarni. | Я встретилась с подругой в кафе.
+Kávu s mliekom a bez cukru. | Кофе с молоком и без сахара.
+Po práci idem do fitka. | После работы я иду в зал.
+Ráno som bola v lekárni. | Утром я была в аптеке.
+Mobil mám vo vrecku. | Телефон у меня в кармане.
+Môžete to nechať u suseda? | Можете оставить у соседа?
+Daj vodu do hrnca a počkaj, kým zovrie. | Налей воду в кастрюлю и подожди, пока закипит.
+Balík si môžete vyzdvihnúť na pošte. | Посылку можете забрать на почте.
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Som u kamarátky. | Я у подруги.
+# Píšem šéfovi e-mail. | Я пишу начальнику письмо.
+# Bez kávy ráno nefungujem. | Без кофе я утром не работаю.
+# Býva s priateľom v Petržalke. | Она живёт с парнем в Петржалке.
+# Idem z polície domov. | Я иду из полиции домой.

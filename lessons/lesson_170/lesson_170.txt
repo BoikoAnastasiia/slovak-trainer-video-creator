@@ -1,0 +1,88 @@
+number: 170
+title: Падежи: родительный — кого? чего?
+thumb: Bez detí, bez záclon | päť vidličiek, veľa sestier
+review_topic: уроке про именительный падеж
+intro: Продолжаем серию про падежи. Сегодня родительный: он отвечает на вопросы «кого?» и «чего?». Он нужен после слов «без», «от», «у», «из», «до», «рядом» и «вокруг», после чисел от пяти и слов «много» и «мало». А ещё так говорят, чьё это: машина мужа, дом бабушки. Будьте внимательны: во множественном числе у многих женских слов окончания нет совсем. И когда по-русски мы говорим «рядом со шкафом», по-словацки там тоже родительный.
+desc: Словацкие падежи: родительный (koho? čoho?). После bez, od, u, z, do, vedľa, okolo, после чисел от пяти и veľa / málo. Принадлежность: auto môjho manžela. Множественное число без окончания: päť vidličiek, bez záclon, veľa sestier, päť párov papúč. Родственники: svokor, babka a dedko, sesternica, švagor, neter, krstný otec. Дом: gauč, paplón, vidlička, batoh, záclony, papuče, vešiak, vysávač, kôš.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про именительный падеж (только словацкий)
+Toto je môj manžel a toto je naša nová skriňa.
+Naši synovia sú už veľkí.
+Nové vankúše sú mäkké.
+Moje dcéry sú dvojčatá.
+V predsieni visí veľké zrkadlo.
+Kde je moja nabíjačka?
+Rodičia sú v práci, deti sú v škole.
+Moji svokrovci sú milí, ale trochu zvedaví.
+Tieto hodinky sú nové, ale nejdú.
+
+[new_words]
+# Часть 2: кого? чего? (в частях 3 и 4)
+od svokra | от свёкра
+u babky a dedka | у бабушки и дедушки
+bez detí | без детей
+veľa sestier | много сестёр
+z gauča | с дивана
+bez paplóna | без одеяла
+päť vidličiek | пять вилок
+do batohu | в рюкзак
+
+[new]
+# Часть 2: родительный в живых фразах
+Tento darček je od mojej sesternice. | Этот подарок от моей двоюродной сестры.
+Cez víkend sme boli u svokrovcov. | На выходных мы были у родителей мужа.
+Nemáme dosť vidličiek pre všetkých hostí. | У нас не хватает вилок на всех гостей.
+Vstaň z gauča a poď mi pomôcť! | Вставай с дивана и помоги мне!
+Bez záclon je izba príliš svetlá. | Без штор комната слишком светлая.
+Kúpili sme päť párov papúč. | Мы купили пять пар тапочек.
+Je to auto môjho manžela. | Это машина моего мужа.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+syn – synovia | сын — сыновья
+manžel – manželia | муж — мужья
+dieťa – deti | ребёнок — дети
+vankúš – vankúše | подушка — подушки
+skriňa – skrine | шкаф — шкафы
+nabíjačka – nabíjačky | зарядка — зарядки
+svokra | свекровь (тёща)
+bratranec | двоюродный брат
+slúchadlá | наушники
+nožnice | ножницы
+bez prilby | без каски
+z banky | из банка
+asi | наверное
+hneď | сразу, сейчас же
+
+[words]
+# Часть 4: ещё родительный
+od švagra | от брата мужа (жены)
+u netere | у племянницы
+bez krstného otca | без крёстного
+vedľa vešiaka | рядом с вешалкой
+z vysávača | из пылесоса
+do koša | в мусорку
+
+[phrases]
+# Часть 4: разговор
+Svokra nemá rada, keď prídeme bez detí. | Свекровь не любит, когда мы приходим без детей.
+Na stole je päť tanierov, ale ani jedna vidlička. | На столе пять тарелок, но ни одной вилки.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# bez manželky | без жены
+# od synov | от сыновей
+# veľa dcér | много дочерей
+# vedľa skrine | рядом со шкафом
+# okolo stola | вокруг стола
+# z mikrovlnky | из микроволновки
+# žehlička | утюг
+# obliečky | постельное бельё
+# synovec | племянник

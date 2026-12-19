@@ -1,0 +1,84 @@
+number: 174
+title: Падежи: творительный — с кем? с чем?
+thumb: so zákazníkmi, s batožinou | pred týždňom
+review_topic: уроке про местный падеж
+intro: Это последний урок серии про падежи. Сегодня творительный: он отвечает на вопросы «с кем?» и «с чем?». Окончания здесь короткие и похожи на русские, вы их сразу услышите в примерах. И одна важная ловушка: маленькое словацкое слово, которое значит «перед», вместе со временем значит «назад». Неделю назад, час назад — по-словацки это «перед неделей» и «перед часом».
+desc: Словацкие падежи: творительный (s kým? s čím?). Окончания: -om, -ou, -mi / -ami. So sprievodcom, s cudzincami, s dôchodcami, so zákazníkmi, s batožinou, s pečiatkou, s doplatkom, so zárukou, so záchranármi. Pred + творительный: pred týždňom (неделю назад), pred hodinou (час назад), pred výpoveďou (перед увольнением). Medzi poschodiami. Izba s výhľadom na Dunaj.
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про местный падеж (только словацкий)
+Čo si myslíš o tom realitnom maklérovi?
+Hovorili sme o majiteľovi bytu, je veľmi milý.
+V práci sa veľa hovorí o novej účtovníčke.
+O nových nájomníkoch nič nevieme.
+Po sťahovaní sme boli úplne hotoví.
+Stretneme sa na letisku pri kaviarni.
+Uviazla som vo výťahu!
+Celý deň som strávila v nákupnom centre.
+Celý deň som bola na úrade a nič som nevybavila.
+
+[new_words]
+# Часть 2: с кем? с чем? (в частях 3 и 4)
+so sprievodcom | с экскурсоводом
+s cudzincami | с иностранцами
+s dôchodcami | с пенсионерами
+so zákazníkmi | с клиентами
+s batožinou | с багажом
+s pečiatkou | с печатью
+s doplatkom | с доплатой
+s výhľadom na Dunaj | с видом на Дунай
+
+[new]
+# Часть 2: творительный в живых фразах
+Prehliadka hradu je so sprievodcom. | Экскурсия по замку — с экскурсоводом.
+V práci hovorím s cudzincami po anglicky. | На работе я говорю с иностранцами по-английски.
+Ráno sa v električke tlačím s dôchodcami. | Утром я толкаюсь в трамвае с пенсионерами.
+Musím byť milá so zákazníkmi, aj keď sú drzí. | Я должна быть милой с клиентами, даже когда они наглые.
+Čo s batožinou, ak nás neubytujú skôr? | Что делать с багажом, если нас не заселят раньше?
+Tento dokument musí byť s pečiatkou a podpisom. | Этот документ должен быть с печатью и подписью.
+Lístok do prvej triedy je s doplatkom. | Билет в первый класс — с доплатой.
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+o realitnom maklérovi | о риелторе
+o majiteľovi | о владельце
+o účtovníčke | о бухгалтерше
+o nájomníkoch | о квартирантах
+po sťahovaní | после переезда
+na letisku | в аэропорту
+vo výťahu | в лифте
+na námestí | на площади
+recepčnú | администратора (на ресепшене)
+vedúceho | заведующего, начальника
+tlmočníka | переводчика
+záručný list | гарантийный талон
+asi | наверное
+
+[words]
+# Часть 4: ещё творительный
+pred týždňom | неделю назад
+pred hodinou | час назад
+pred výpoveďou | перед увольнением
+medzi poschodiami | между этажами
+so zárukou | с гарантией
+so záchranármi | с бригадой скорой
+
+[phrases]
+# Часть 4: разговор
+Volala som s mechanikom pred hodinou, auto ešte nie je hotové. | Я говорила с механиком час назад, машина ещё не готова.
+Chceli by sme izbu s výhľadom na Dunaj. | Мы бы хотели номер с видом на Дунай.
+
+[old]
+# Часть 4: остальное старое скрипт доберёт сам до 35 %
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# pod mostom | под мостом (слишком просто)
+# nad obchodom | над магазином (было)
+# Medzi nami, ten nový šéf je dosť prísny. (было про строгого шефа)
+# s trénerom | с тренером
+# s mechanikom | с механиком
+# s reklamáciou | с жалобой (рекламацией)

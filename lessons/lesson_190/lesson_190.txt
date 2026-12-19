@@ -1,0 +1,73 @@
+number: 190
+title: Повторяем работу: собеседование, смены, офис
+thumb: pohovor, výplata, záloha | Koľko to je v čistom?
+review_topic: уроке про документы и почту
+theme_review: yes
+links: 140, 164, 180
+old_share: 0
+intro: Это урок-повторение: всё про работу. Собрали вместе слова и фразы из прошлых уроков: собеседование, смены, перерыв, совещание и отпуск. И добавили немного нового: аванс, расчётный лист и вычеты из зарплаты. Ссылки на уроки, где мы это учили, есть в описании.
+desc: Урок-повторение: работа по-словацки. Собеседование (pohovor), резюме (životopis), испытательный срок (skúšobná doba), полная занятость (plný úväzok), ночная смена (nočná zmena), перерыв (prestávka), совещание (porada), отпуск (dovolenka), расчётный лист (výplatná páska), аванс (záloha), уволиться (dať výpoveď). Koľko to je v čistom? Prečo mi strhli z výplaty? Живой диалог по этой теме: «Собеседование» https://youtu.be/grAE8FzFHUY
+
+# Строка: словацкий | русский
+# Повторение по теме: почти всё уже учили. Новые: výplatná páska, záloha, dať výpoveď + 2 фразы.
+
+[review]
+Mám termín na deviatu.
+Aké doklady potrebujem?
+Chýba vám potvrdenie o ubytovaní.
+Počkajte, kým vás vyvolajú.
+Tento dokument musí byť s pečiatkou a podpisom.
+Som pred vchodom. Zídete dole?
+Môžete to nechať u suseda?
+Vyplňte toto tlačivo, prosím.
+Chcem poslať balík na Ukrajinu.
+Prišla som si podať žiadosť o predĺženie pobytu.
+Mám tu oznámenie, prišiel mi balík.
+
+[new_words]
+pohovor | собеседование
+životopis | резюме
+skúšobná doba | испытательный срок
+plný úväzok | полная занятость
+dovolenka | отпуск
+nočná zmena | ночная смена
+prestávka | перерыв
+porada | совещание
+výplatná páska | расчётный лист
+záloha | аванс
+dať výpoveď | уволиться (подать заявление)
+
+[new]
+Povedzte mi niečo o sebe. | Расскажите о себе.
+Mám päť rokov skúseností. | У меня пять лет опыта.
+Kedy môžete nastúpiť? | Когда вы можете выйти на работу?
+Ozveme sa vám. | Мы с вами свяжемся.
+Môžem si vymeniť zmenu s kolegom? | Можно поменяться сменой с коллегой?
+Porada sa presúva na desiatu. | Совещание переносится на десять.
+Termín je do piatku, stihneš to? | Срок до пятницы, успеешь?
+Koľko to je v čistom? | Сколько это на руки?
+Prečo mi strhli z výplaty? | Почему у меня вычли из зарплаты?
+
+[short]
+zmluva | договор
+výplata | зарплата
+zamestnávateľ | работодатель
+skúsenosti | опыт
+brigáda | подработка (не «бригада»)
+šatňa | раздевалка
+heslo | пароль
+príloha | вложение (в письме)
+kopírka | ксерокс
+majster | бригадир, прораб
+
+[words]
+robiť nadčasy | работать сверхурочно
+ísť na služobnú cestu | ехать в командировку
+Vezmem si dovolenku. | Я возьму отпуск.
+Kto ma zastúpi? | Кто меня подменит?
+Som v práci. | Я на работе.
+vytlačiť zmluvu | распечатать договор
+
+[phrases]
+Dnes robíme do desiatej, je veľa objednávok. | Сегодня работаем до десяти, много заказов.
+Predtým som pracovala na Ukrajine. | Раньше я работала в Украине.

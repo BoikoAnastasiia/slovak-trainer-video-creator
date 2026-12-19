@@ -1,0 +1,84 @@
+number: 168
+title: Зима: каток, лыжи, санки и термальные бассейны
+thumb: Pôjdeme na klzisko? | Postavíme snehuliaka?
+review_topic: уроке про аптеку
+intro: Сегодня говорим о зиме: идём на каток, берём коньки напрокат, едем кататься на лыжах в Татры, катаемся на санках и лепим снеговика. А ещё зимой словаки любят ездить в термальные бассейны, где вода даже в мороз тёплая.
+desc: Зима по-словацки: каток, коньки, прокат, лыжи, санки, снеговик, склон, подъёмник, скользко, мороз, снежки, сосульки, беговые лыжи, термальный бассейн. Pôjdeme v sobotu na klzisko? Kde si môžem požičať korčule? Konečne sneží, poďme sa sánkovať! Postavíme snehuliaka?
+
+# Строка: словацкий | русский
+# Текст в скобках в русском показывается на экране, но диктор его не читает.
+# {на экране=как читать}: на экране цифры, голос читает словами в нужной форме.
+
+[review]
+# Часть 1: вспоминаем урок про аптеку (только словацкий)
+Potrebujem niečo na bolesť hrdla.
+Máte niečo na prechladnutie bez receptu?
+Je to pre dospelého alebo pre dieťa?
+Má aj teplotu?
+Užívajte to trikrát denne po jedle.
+Prášok sa rozpustí v teplej vode.
+Na tento liek potrebujete recept od lekára.
+Je to pre priateľa, je prechladnutý a bolí ho hrdlo.
+Potrebujem cmúľacie tablety a sprej na hrdlo.
+
+[new_words]
+# Часть 2: зимой (в частях 3 и 4)
+klzisko | каток
+korčule | коньки
+požičovňa | прокат
+lyžovačka | катание на лыжах
+sánky | санки
+snehuliak | снеговик
+svah | склон (горнолыжный)
+vlek | подъёмник
+
+[new]
+# Часть 2: зимние планы
+Pôjdeme v sobotu na klzisko? | Пойдём в субботу на каток?
+Viem korčuľovať len trochu. | Я умею кататься на коньках только чуть-чуть.
+Kde si môžem požičať korčule? | Где можно взять коньки напрокат?
+Na Vianoce ideme na lyžovačku do Tatier. | На Рождество едем кататься на лыжах в Татры.
+Koľko je celodenný skipas? | Почём ски-пасс на весь день?
+Konečne sneží, poďme sa sánkovať! | Наконец идёт снег, пойдём кататься на санках!
+Postavíme snehuliaka? | Слепим снеговика?
+
+[short]
+# Часть 3: слова прошлых уроков (+ новые слова урока автоматически)
+pastilky na hrdlo | пастилки для горла
+sirup na kašeľ | сироп от кашля
+bez receptu | без рецепта
+teplomer | градусник
+nalačno | натощак
+Vianoce | Рождество
+vianočné trhy | рождественская ярмарка
+varené víno | глинтвейн
+prechladnutie | простуда
+asi | наверное
+hneď | сразу, сейчас же
+zatiaľ | пока
+radšej | лучше (охотнее)
+
+[words]
+# Часть 4: ещё про зиму
+šmykľavo | скользко
+mrzne | подмораживает, мороз
+guľovačka | игра в снежки
+cencúle | сосульки
+bežky | беговые лыжи
+termálne kúpalisko | термальный бассейн
+
+[phrases]
+# Часть 4: разговор
+Obleč sa teplo, vonku mrzne. | Оденься тепло, на улице мороз.
+V zime chodíme na termálne kúpalisko, voda má {38=tridsaťosem} stupňov. | Зимой ходим в термальный бассейн, вода там {38=тридцать восемь} градусов.
+
+[old]
+# Часть 4: старые фразы (остальное старое скрипт доберёт сам до 35 %)
+Ideme na vianočné trhy na punč? | Пойдём на рождественскую ярмарку на пунш?
+
+# ---------------- Запас на будущие уроки (скрипт это не читает) ----------------
+# Mikuláš | Николай (шестого декабря)
+# čižmy do snehu | сапоги для снега
+# lyžiarska škola | лыжная школа
+# zjazdovka | трасса (горнолыжная)
+# Spadla som na ľade. | Я упала на льду.
