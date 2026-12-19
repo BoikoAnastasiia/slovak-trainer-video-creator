@@ -20,6 +20,11 @@ YouTube-тренажёр словацкого для русскоговорящ�
 - Голоса: ru-RU-SvetlanaNeural — русские переводы, sk-SK-ViktoriaNeural — словацкий,
   ru-RU-DmitryNeural — диктор.
 - Медиа (mp4, mp3, wav, png) и кэш озвучки в git не хранятся.
+- Git: https://github.com/BoikoAnastasiia/slovak-trainer-video-creator (публичный, ветка `main`).
+  После каждого собранного и залитого урока или сценки — коммит и push в `main`
+  (текст урока/сценки, описание, old_used, stress_check txt, `stress_ok.txt`, `youtube_links.csv`,
+  правки скриптов и CLAUDE.md). Перед push проверить `git status`: нет `.env`, медиа и личного
+  (личное — только в `CLAUDE.local.md`, он в .gitignore).
 - Плейлист уроков — «Тренажёр словацкого языка — уроки 136+».
 
 ## Структура урока (видео)
