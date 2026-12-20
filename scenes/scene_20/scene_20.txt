@@ -1,0 +1,37 @@
+number: 20
+title: В кондитерской: этот, тот и вон те
+thumb: Tento, alebo tamten? | V cukrárni
+intro: В кондитерской. Марек выбирает пирог, торт и пирожные, а продавщица уточняет, какие именно: эти здесь или вон те.
+desc: Словацкий на слух: «этот», «тот» и «вон тот» по-словацки. Близко: tento koláč, táto torta, toto srdce, tieto zákusky, títo páni. Далеко: tamten, tamtá torta, tamto, tamtie zákusky, tamtú hviezdu. Просто «тот»: ten, tá, to, tie, tí páni. Внимание на род: torta по-словацки женского рода — tamtá torta, хотя по-русски «тот торт». И падежи: Dajte mi tú hviezdu, z tých hore jeden medovník. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_P: Продавщица
+role_M: Марек
+voice_P: sk-SK-ViktoriaNeural
+voice_M: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+P: Dobrý deň. Moment, títo dvaja páni boli pred vami. Tak, teraz vy. Čo si dáte? | Добрый день. Минутку, эти двое мужчин были перед вами. Так, теперь вы. Что будете?
+M: Dajte mi tento koláč, ten pri vás. | Дайте мне вот этот пирог, который рядом с вами.
+P: Tento makový? | Этот, с маком?
+M: Nie, ten vedľa neho. Tvarohový. | Нет, тот, что рядом. Творожный.
+P: Aha, tento. Koľko kúskov? | А, этот. Сколько кусков?
+M: Dva. A čo je tamto hore na poličke? | Два. А что вон там наверху на полке?
+P: Tamto? To sú medovníky, pečieme ich sami. | Вон то? Это пряники, мы их сами печём.
+M: A tamtá torta v chladničke? | А вон тот торт в холодильнике?
+P: Tamtá čokoládová je už predaná, tú si niekto objednal na oslavu. Ale táto ovocná je voľná. | Вон тот шоколадный уже продан, его заказали на праздник. А вот этот фруктовый свободен.
+M: Tá je pekná. Je s jahodami? | Он красивый. С клубникой?
+P: S jahodami aj s malinami. | С клубникой и с малиной.
+M: A tie malé zákusky tam? | А вон те маленькие пирожные?
+P: Tieto tu, alebo tamtie pri pokladni? | Вот эти здесь или вон те у кассы?
+M: Tamtie, s orieškami. | Вон те, с орешками.
+P: Tamtie sú výborné, tie berú všetci. Ale ostali už len tri, tí páni pred vami si zobrali skoro všetky. | Вон те отличные, их все берут. Но осталось только три: те мужчины перед вами взяли почти все.
+M: Tak mi dajte tie tri. A z tých hore jeden medovník. | Тогда дайте мне те три. И из тех, что наверху, один пряник.
+P: Ktorý? Toto srdce, alebo tamtú hviezdu? | Какой? Вот это сердечко или вон ту звёздочку?
+M: Tú hviezdu. To je pre dcérku. | Звёздочку. Это для дочки.
+P: Dobre. Zabaliť to všetko spolu? | Хорошо. Упаковать всё вместе?
+M: Koláč zvlášť, ten zjeme hneď. | Пирог отдельно, его мы съедим сразу.
+P: Jasné. Spolu je to dvanásť eur päťdesiat. | Конечно. Всего двенадцать евро пятьдесят.
+M: Kartou, prosím. | Картой, пожалуйста.
+P: Nech sa páči. A ak chcete tamtú tortu, robíme ju aj na objednávku. | Пожалуйста. А если хотите тот торт, мы делаем его и на заказ.
+M: Dobre, ďakujem. Dovidenia. | Хорошо, спасибо. До свидания.

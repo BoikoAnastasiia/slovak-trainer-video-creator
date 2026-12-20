@@ -1,0 +1,61 @@
+number: 193
+title: Время на работе: встреча в половине десятого, совещание на час
+thumb: Koľko je hodín? | Mám stretnutie o pol desiatej.
+review_topic: уроке про очередь и интернет-заказы
+intro: Сегодня урок про время на работе: который час, когда встреча, сколько длится совещание, с какого и до какого часа, и что вы опаздываете. Обратите внимание, как говорят «час», «два часа» и «пять часов»: по-словацки это звучит по-разному.
+desc: Время по-словацки на работе. Который час: Je jedna hodina. Sú dve hodiny. Je päť hodín. Когда: o pol desiatej (в половине десятого), o štvrť na deväť (в четверть девятого), o tri štvrte na päť (без четверти пять), presne o deviatej (ровно в девять). Сколько длится: na pol hodiny, Porada trvá hodinu. С какого и до какого: od štvrť na deväť do pol jedenástej. Назад и через: pred chvíľou, pred tromi týždňami, o hodinu skôr. Mám stretnutie o pol desiatej. Vyzdvihneš ma o štvrť na šesť pri stanici?
+
+# Строка: словацкий | русский
+# 1 — je jedna hodina, 2–4 — sú … hodiny, 5+ — je … hodín.
+# od/do: целый час и pol меняются (od jednej, od pol ôsmej), štvrť na / tri štvrte na — нет.
+
+[review]
+Prišla som si vyzdvihnúť objednávku.
+Mám objednávku cez internet.
+Prepáčte, kde ste zobrali ten lístok?
+Treba si zobrať lístok?
+Kto je posledný?
+Ste v rade?
+Objednávka je na moje telefónne číslo.
+Kód mi prišiel v maile.
+Počkajte, kým vás vyvolajú.
+
+[new_words]
+o pol desiatej | в половине десятого
+o štvrť na deväť | в четверть девятого
+o tri štvrte na päť | без четверти пять
+na pol hodiny | на полчаса
+pred chvíľou | только что
+načas | вовремя
+
+[new]
+Koľko je hodín? — Je jedna hodina, ideme na obed. | Который час? — Час, идём на обед.
+Už sú dve hodiny? Musím bežať, mám stretnutie. | Уже два часа? Мне надо бежать, у меня встреча.
+Sú štyri hodiny, o hodinu končím. | Четыре часа, через час заканчиваю.
+Je päť hodín, idem domov. | Пять часов, иду домой.
+Mám stretnutie o pol desiatej, potom som voľná. | В половине десятого у меня встреча, потом я свободна.
+Vyzdvihneš ma o štvrť na šesť pri stanici? | Заберёшь меня в четверть шестого у вокзала?
+Porada trvá hodinu, od deviatej do desiatej. | Совещание длится час, с девяти до десяти.
+Obedová prestávka je od pol dvanástej do dvanástej. | Обеденный перерыв с половины двенадцатого до двенадцати.
+Školenie je od štvrť na deväť do pol jedenástej. | Обучение с четверти девятого до половины одиннадцатого.
+Na porade budem od tri štvrte na tri do štvrť na štyri. | На совещании я буду с без четверти три до четверти четвёртого.
+Prídem o desať minút neskôr, je zápcha. | Приду на десять минут позже, пробка.
+Ako dlho to bude trvať? — Asi pol hodiny. | Сколько это займёт? — Примерно полчаса.
+Volala som vám pred chvíľou, ale nebrali ste to. | Я звонила вам только что, но вы не взяли трубку.
+Kedy ti to vyhovuje? — Hocikedy po druhej. | Когда тебе удобно? — В любое время после двух.
+
+[words]
+od ôsmej do pol piatej | с восьми до половины пятого
+presne o deviatej | ровно в девять
+o hodinu skôr | на час раньше
+cez obed | в обед
+za dve hodiny | за два часа
+do konca týždňa | до конца недели
+
+[phrases]
+Stretnutie sme presunuli z utorka na stredu o {14:30=štrnásť tridsať}. | Встречу перенесли со вторника на среду на {14:30=четырнадцать тридцать}.
+Pred tromi týždňami som poslala faktúru a ešte stále nič. | Три недели назад я отправила счёт, а до сих пор ничего.
+
+# Убрано из состава (в запас):
+# okolo obeda | около обеда
+# o chvíľu | через минутку
