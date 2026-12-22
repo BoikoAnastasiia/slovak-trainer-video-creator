@@ -1,0 +1,56 @@
+number: 194
+title: Травма: скорая, травмпункт, рентген и гипс
+thumb: Haló, záchranka? | Ruka nie je zlomená.
+review_topic: уроке про время на работе
+intro: Сегодня урок на случай травмы. Как вызвать скорую и ответить на вопросы оператора, что сказать в травмпункте и что вам скажет врач: рентген, перелом или растяжение, гипс и повязка. Скорая в Словакии — сто пятьдесят пять. Фразы в этом уроке в мужском роде.
+desc: Травма по-словацки: скорая (záchranka, номер 155, общий экстренный 112), травма (úraz), травмпункт (úrazovka), перелом (zlomenina), гипс (sadra), повязка (obväz), костыли (berle), отёк (opuch). Как вызвать скорую и понять вопросы оператора: Je pri vedomí? Dýcha? Kde presne ste? Что скажет врач: Pošleme vás na röntgen. Ruka nie je zlomená, je to len vyvrtnuté. Tri týždne budete mať sadru. Травма на работе (pracovný úraz), прививка от столбняка (injekcia proti tetanu). Фразы в мужском роде.
+
+# Строка: словацкий | русский
+# Урок для пожилых и рабочих: срочное, не плановый поход к врачу (врач — 151–154, 188). Мужской род.
+
+[review]
+Koľko je hodín? — Je jedna hodina, ideme na obed.
+Už sú dve hodiny? Musím bežať, mám stretnutie.
+Sú štyri hodiny, o hodinu končím.
+Je päť hodín, idem domov.
+Mám stretnutie o pol desiatej, potom som voľná.
+Vyzdvihneš ma o štvrť na šesť pri stanici?
+Porada trvá hodinu, od deviatej do desiatej.
+Obedová prestávka je od pol dvanástej do dvanástej.
+Školenie je od štvrť na deväť do pol jedenástej.
+Na porade budem od tri štvrte na tri do štvrť na štyri.
+Prídem o desať minút neskôr, je zápcha.
+Ako dlho to bude trvať? — Asi pol hodiny.
+Volala som vám pred chvíľou, ale nebrali ste to.
+Kedy ti to vyhovuje? — Hocikedy po druhej.
+
+[new_words]
+záchranka | скорая
+úraz | травма
+úrazovka | травмпункт
+zlomenina | перелом
+sadra | гипс
+obväz | повязка
+berle | костыли
+opuch | отёк
+
+[new]
+Haló, záchranka? Kolega spadol z rebríka a nemôže sa postaviť. | Алло, скорая? Коллега упал с лестницы и не может встать.
+Je pri vedomí? Dýcha? — Áno, ale veľmi ho bolí noha. | Он в сознании? Дышит? — Да, но у него сильно болит нога.
+Pošmykol som sa na ľade a udrel som si koleno. | Я поскользнулся на льду и ударил колено.
+Pošleme vás na röntgen. | Отправим вас на рентген.
+Ruka nie je zlomená, je to len vyvrtnuté. | Рука не сломана, это просто растяжение.
+Tri týždne budete mať sadru, potom na kontrolu. | Три недели будете в гипсе, потом на контроль.
+Porezal som sa, treba to zašiť? | Я порезался, нужно зашивать?
+
+[words]
+zavolať záchranku | вызвать скорую
+pracovný úraz | травма на работе
+vyvrtnutý členok | подвёрнутая лодыжка
+dať ľad na koleno | положить лёд на колено
+preväzovať ranu | делать перевязку
+chodiť o barlách | ходить на костылях
+
+[phrases]
+Kde presne ste? Ulica a číslo domu, prosím. | Где вы точно? Улица и номер дома, пожалуйста.
+Mali ste injekciu proti tetanu? — Neviem, asi pred desiatimi rokmi. | Вам делали прививку от столбняка? — Не знаю, лет десять назад.

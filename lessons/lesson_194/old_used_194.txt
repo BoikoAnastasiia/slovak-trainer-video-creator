@@ -1,0 +1,47 @@
+živnosť | ИП (работа на себя)
+každý druhý deň | через день
+Počúvala som hudbu. | Я слушала музыку.
+Ak je to akútne, choďte na pohotovosť. | Если это срочно, идите в неотложку.
+Chutilo vám? | Вам понравилось? (официант)
+hluční susedia | шумные соседи
+masť | мазь
+Stúpila som do mláky. | Я наступила в лужу.
+Tento odtieň sa mi páči, len o trochu svetlejší. | Мне нравится этот оттенок, только чуть светлее.
+čašník | официант
+klzisko | каток
+kvapalina do ostrekovačov | омывайка
+Voňia to výborne! | Пахнет отлично!
+Nastúpim v decembri. | Я выйду на работу в декабре.
+Na námestí pri bankomate čaká sprievodca s cudzincami. | На площади у банкомата ждёт экскурсовод с иностранцами.
+cencúle | сосульки
+Kvôli hlučnému mixéru sme sa zobudili. | Из-за шумного миксера мы проснулись.
+naozaj | правда, действительно
+žaba | лягушка
+paradajky | помидоры
+vlek | подъёмник
+zamestnávateľ | работодатель
+Nemám výmenný lístok. Môžem zaplatiť sama? | У меня нет направления. Могу заплатить сама?
+pohodička | уют, спокойное время
+celý deň | весь день
+Volám sa Mária. Teší ma. Aj mňa. | Меня зовут Мария. Приятно познакомиться. Мне тоже.
+Zavolaj synovcovi, nech príde skôr. | Позвони племяннику, пусть придёт пораньше.
+šupina | чешуйка
+Len zastrihnúť končeky, prosím. | Только подровнять кончики, пожалуйста.
+počasie | погода
+Bolo to výborné. | Было очень вкусно.
+náhodou | случайно
+Umyť a vyfénovať? | Помыть и высушить феном?
+čižmy | сапоги
+korčule | коньки
+uskladnenie pneumatík | хранение шин
+Máte výmenný lístok od obvodného lekára? | У вас есть направление от терапевта?
+Vlastne sa bojím psov. | Вообще-то я боюсь собак.
+V lese je veľa húb. | В лесу много грибов.
+Bola som vo fitku a potom som varila. | Я была в зале, а потом готовила.
+detská oslava | детский праздник
+prenajímateľ | хозяин квартиры (арендодатель)
+klobúk | шляпа
+Je to na dobierku, {24,90=dvadsaťštyri deväťdesiat}. | Это наложенным платежом, {24,90=двадцать четыре девяносто}.
+gauč | диван
+Spolu alebo zvlášť? | Вместе или раздельно? (официант)
+hovoriť o vyúčtovaní | говорить о перерасчёте

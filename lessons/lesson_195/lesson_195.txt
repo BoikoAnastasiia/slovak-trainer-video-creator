@@ -1,0 +1,50 @@
+number: 195
+title: Рыбалка и прогулки: катер до Девина, удочка и разрешение
+thumb: Na čo dnes berie? | Plavba na Devín
+review_topic: уроке про травму и скорую
+intro: Сегодня урок про отдых: прогулка на корабле по Дунаю и рыбалка. Где купить билет на корабль и сколько плыть, какие документы нужны рыбаку, сколько платить за разрешение и что будет, если ловить без него.
+desc: Рыбалка и прогулки по-словацки. Катер Bratislava – Devín (компания LOD, lod.sk): билет онлайн на lod.sk или в кассе на пристани, Fajnorovo nábrežie 2. Туда около полутора часов, у замка стоянка два часа, обратно около получаса. Туда-обратно 25 €, пенсионеры 60+ 22,50 € (скидка только в кассе). Ходит с апреля по ноябрь, кроме понедельника; зимой не ходит. Рестораны на кораблях у берега никуда не плывут, билет туда не нужен. Рыбалка: нужны два документа. Рыболовный билет (rybársky lístok) — в úrade своей городской части, можно подать онлайн через slovensko.sk: неделя 3 €, месяц 5 €, год 10 €, три года 25 €. Разрешение (povolenka) — в местной организации рыболовного союза SRZ. Для примера Bratislava V, 2026: гостевое разрешение для не члена союза 40 € в день, 150 € в неделю; член союза платит в год около 105 € (взнос 40 €, марка 5 €, местное разрешение 60 €, в первый год ещё 50 € вступительный). Штраф за рыбалку без документов — от 100 до 1 000 € (закон 216/2018, § 39). Цены зависят от организации и водоёма — уточняйте на месте.
+
+# Строка: словацкий | русский
+# Факты проверены 22.12.2026: lod.sk, srzbav.sk (таблица 2026), srzrada.sk, закон 216/2018 § 39 и § 12.
+
+[review]
+Haló, záchranka? Kolega spadol z rebríka a nemôže sa postaviť.
+Je pri vedomí? Dýcha? — Áno, ale veľmi ho bolí noha.
+Pošmykol som sa na ľade a udrel som si koleno.
+Pošleme vás na röntgen.
+Ruka nie je zlomená, je to len vyvrtnuté.
+Tri týždne budete mať sadru, potom na kontrolu.
+Porezal som sa, treba to zašiť?
+
+[new_words]
+plavba | прогулка на корабле
+prístav | пристань
+udica | удочка
+návnada | наживка
+rybársky lístok | рыболовный билет
+povolenka | разрешение на рыбалку
+rybárske potreby | рыболовный магазин
+rybárska stráž | рыбнадзор
+
+[new]
+Lístok si môžete kúpiť online alebo v pokladni v prístave. | Билет можно купить онлайн или в кассе на пристани.
+Koľko trvá plavba na Devín? — Tam hodinu a pol, späť pol hodiny. | Сколько плыть до Девина? — Туда полтора часа, обратно полчаса.
+V zime loď nepremáva, len od apríla do novembra. | Зимой корабль не ходит, только с апреля по ноябрь.
+Toto je reštaurácia na lodi, nikam nepláva. | Это ресторан на корабле, он никуда не плывёт.
+Rybársky lístok vybavíte na úrade, dá sa to aj elektronicky. | Рыболовный билет оформите в администрации, можно и через интернет.
+Ročný lístok stojí {10=desať} eur, ale bez povolenky loviť nesmiete. | Годовой билет — {10=десять} евро, но без разрешения ловить нельзя.
+Na čo dnes berie? — Kapor ide na kukuricu. | На что сегодня клюёт? — Карп идёт на кукурузу.
+
+[words]
+ísť na ryby | пойти на рыбалку
+chytiť šťuku | поймать щуку
+pustiť rybu späť do vody | отпустить рыбу обратно в воду
+vyhliadková plavba | обзорная прогулка на корабле
+denná povolenka | разрешение на один день
+na nábreží | на набережной
+
+[phrases]
+Denná povolenka pre nečlena zväzu stojí {40=štyridsať} eur, pre člena {20=dvadsať}. | Разрешение на день для не члена союза — {40=сорок} евро, для члена — {20=двадцать}.
+Na deň je to drahé, preto sú rybári členmi zväzu: ročne to vyjde asi {100=sto} eur. | На один день это дорого, поэтому рыбаки вступают в союз: за год выходит около {100=ста} евро.
+Bez dokladov vám môžu dať pokutu od {100=sto} do {1 000=tisíc} eur. | Без документов могут выписать штраф от {100=ста} до {1 000=тысячи} евро.
