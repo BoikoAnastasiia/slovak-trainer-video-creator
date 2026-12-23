@@ -1,0 +1,49 @@
+number: 197
+title: Работа в магазине: в зале и на складе
+thumb: Doplň mlieko! | Kde nájdem ryžu?
+review_topic: уроке про то, как переспрашивать
+intro: Сегодня урок для тех, кто работает в магазине. Что говорит заведующая: выложить товар, проверить сроки годности, уценить, открыть вторую кассу. И что ответить покупателю в зале.
+desc: Словацкий для работников магазина. Что говорит заведующая (vedúca predajne): Doplň mlieko do chladiaceho regálu. Staršie daj dopredu, nové dozadu. Skontroluj dátumy spotreby. Preceň to na polovicu. Vybaľ paletu. Vytlač novú cenovku. Otvor druhú pokladňu. Что ответить покупателю (zákazník): Kde nájdem ryžu? — V treťom rade vľavo. Hneď vám to prinesiem zo skladu. Žiaľ, už to nemáme. Слова: doplniť tovar, vybaliť, cenovka, dátum spotreby, preceniť, mraziak.
+
+# Строка: словацкий | русский
+# Сторона покупателя (pokladňa, akcia, zľava, regál, bloček) — урок 137. Касса для работника — план урока 198.
+
+[review]
+Príďte nalačno. — Čo to znamená, nalačno? — Ráno nič nejesť.
+Vyplňte tlačivo a podpíšte sa dole. — Kde presne sa mám podpísať?
+Ako sa píše vaše priezvisko? — Môžem vám ho hláskovať?
+Treba to zaplatiť bezodkladne. — Čo to znamená? — Do dvoch dní.
+Príďte na kontrolu budúci týždeň. — Myslíte v pondelok alebo v utorok?
+Môžete mi to vysvetliť inými slovami?
+Môžete mi to napísať? Preložím si to v prekladači.
+
+[new_words]
+doplniť tovar | выложить товар
+vybaliť | распаковать
+cenovka | ценник
+dátum spotreby | срок годности
+preceniť | уценить
+zákazník | покупатель
+vedúca predajne | заведующая магазином
+mraziak | морозилка
+
+[new]
+Doplň mlieko do chladiaceho regálu, kým je málo ľudí. | Выложи молоко в холодильник, пока мало людей.
+Staršie daj dopredu, nové dozadu. | Старое ставь вперёд, новое назад.
+Skontroluj dátumy spotreby na jogurtoch. | Проверь сроки годности на йогуртах.
+Toto sa zajtra končí, preceň to na polovicu. | У этого завтра кончается срок, уцени наполовину.
+Vybaľ paletu a krabice odnes do skladu. | Распакуй поддон и отнеси коробки на склад.
+Chýba tu cenovka, vytlač novú. | Здесь нет ценника, распечатай новый.
+Otvor druhú pokladňu, je tam rad. | Открой вторую кассу, там очередь.
+
+[words]
+Kde nájdem ryžu? — V treťom rade vľavo. | Где найти рис? — В третьем ряду слева.
+Hneď vám to prinesiem zo skladu. | Сейчас принесу вам со склада.
+Žiaľ, už to nemáme. | К сожалению, этого уже нет.
+Nový tovar príde zajtra ráno. | Новый товар придёт завтра утром.
+Neviem, opýtam sa kolegyne. | Не знаю, спрошу у коллеги.
+Vystriedaj ma na pokladni, idem na prestávku. | Подмени меня на кассе, я на перерыв.
+
+[phrases]
+Ak niečo hľadáte, môžem vám pomôcť. | Если вы что-то ищете, могу помочь.
+Zajtra ideš na rannú, prídeš o šiestej a najprv vybalíš pečivo. | Завтра ты в утреннюю смену, придёшь в шесть и сначала разложишь выпечку.
