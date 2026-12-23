@@ -1,0 +1,50 @@
+number: 196
+title: Не понимаю — переспрашиваю: ещё раз, громче, по буквам
+thumb: Čo to znamená? | Ešte raz, prosím.
+review_topic: уроке про рыбалку и прогулки
+intro: Сегодня учимся переспрашивать, когда не понимаем: попросить повторить, говорить громче, объяснить другими словами, продиктовать по буквам. В большинстве фраз сначала говорят вам, а вы переспрашиваете.
+desc: Что сказать, если не понимаете по-словацки: Ešte raz, prosím. Ako ste to povedali? Čo to znamená? Môžete mi to vysvetliť inými slovami? Môžete mi to napísať? Как продиктовать фамилию по буквам (hláskovať), переспросить у врача и в úrade, уточнить день и время (Teda zajtra o deviatej? Je to tak?). Слова: ešte raz, hlasnejšie, nepočujem, vysvetliť, hláskovať, inými slovami, prekladač.
+
+# Строка: словацкий | русский
+# Не повторять: «Prepáčte, nerozumiem. Môžete hovoriť pomalšie?» (149), «Mohli by ste to zopakovať?» (191).
+
+[review]
+Lístok si môžete kúpiť online alebo v pokladni v prístave.
+Koľko trvá plavba na Devín? — Tam hodinu a pol, späť pol hodiny.
+V zime loď nepremáva, len od apríla do novembra.
+Toto je reštaurácia na lodi, nikam nepláva.
+Rybársky lístok vybavíte na úrade, dá sa to aj elektronicky.
+Ročný lístok stojí {10=desať} eur, ale bez povolenky loviť nesmiete.
+Na čo dnes berie? — Kapor ide na kukuricu.
+
+[new_words]
+ešte raz | ещё раз
+hlasnejšie | громче
+nepočujem | не слышу
+vysvetliť | объяснить
+hláskovať | диктовать по буквам
+inými slovami | другими словами
+prekladač | переводчик (в телефоне)
+Čo to znamená? | Что это значит?
+
+[new]
+Príďte nalačno. — Čo to znamená, nalačno? — Ráno nič nejesť. | Придите натощак. — Что значит «натощак»? — Утром ничего не есть.
+Vyplňte tlačivo a podpíšte sa dole. — Kde presne sa mám podpísať? | Заполните бланк и распишитесь внизу. — Где именно мне расписаться?
+Ako sa píše vaše priezvisko? — Môžem vám ho hláskovať? | Как пишется ваша фамилия? — Можно я продиктую по буквам?
+Treba to zaplatiť bezodkladne. — Čo to znamená? — Do dvoch dní. | Нужно оплатить безотлагательно. — Что это значит? — В течение двух дней.
+Príďte na kontrolu budúci týždeň. — Myslíte v pondelok alebo v utorok? | Придите на контроль на следующей неделе. — Вы имеете в виду в понедельник или во вторник?
+Môžete mi to vysvetliť inými slovami? | Можете объяснить другими словами?
+Môžete mi to napísať? Preložím si to v prekladači. | Можете мне это написать? Переведу в переводчике.
+
+[words]
+Ako ste to povedali? | Как вы сказали?
+Ešte raz od začiatku, prosím. | Ещё раз сначала, пожалуйста.
+Teda zajtra o deviatej? | Значит, завтра в девять?
+Je to tak? | Правильно?
+Už rozumiem. | Теперь понятно.
+Hovoríte po ukrajinsky alebo po anglicky? | Вы говорите по-украински или по-английски?
+
+[phrases]
+Prepáčte, hovoríte veľmi rýchlo a ja sa ešte len učím po slovensky. | Извините, вы говорите очень быстро, а я ещё только учу словацкий.
+Nerozumiem všetkému, hovorím po slovensky len trochu. | Я понимаю не всё, по-словацки говорю только немного.
+Takže mám prísť zajtra o ôsmej a priniesť pas aj nájomnú zmluvu, je to tak? | Значит, мне прийти завтра в восемь и принести паспорт и договор аренды, правильно?
