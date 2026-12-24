@@ -1,0 +1,37 @@
+number: 22
+title: Неудачное свидание
+thumb: Ako bolo na rande? | Radšej sa nepýtaj!
+intro: Ленка вчера ходила на свидание. Томаш хочет знать всё.
+desc: Подруга вернулась со свидания, и всё пошло не по плану. Парень обещал сюрприз (prekvapenie) и попросил надеть удобную обувь (pohodlné topánky)… Живые реакции, которые словаки говорят каждый день: Radšej sa nepýtaj. Až také zlé? To si robíš srandu! Neverím! Čože? Presne tak. Слова: rande — свидание, sťahovanie — переезд, maľovať sa — краситься, gauč — диван, luster — люстра. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_T: Томаш
+role_L: Ленка
+voice_T: sk-SK-LukasNeural
+voice_L: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+T: Tak čo, ako bolo na rande? Hovor! | Ну что, как прошло свидание? Рассказывай!
+L: Radšej sa nepýtaj. | Лучше не спрашивай.
+T: Až také zlé? Čo sa stalo? | Настолько плохо? Что случилось?
+L: Napísal mi: Mám pre teba prekvapenie, vezmi si pohodlné topánky. | Он мне написал: у меня для тебя сюрприз, надень удобную обувь.
+T: To znie romanticky. Prechádzka? Tanec? | Звучит романтично. Прогулка? Танцы?
+L: Aj ja som si to myslela. Hodinu som sa maľovala! | Я тоже так думала. Я целый час красилась!
+T: A kam ťa zobral? | И куда он тебя повёл?
+L: K svojmu domu. Stálo tam veľké auto plné nábytku. | К своему дому. Там стояла большая машина, полная мебели.
+T: Počkaj. Ty si mu na prvom rande pomáhala so sťahovaním? | Подожди. Ты на первом свидании помогала ему с переездом?
+L: Nosila som krabice s knihami a obrovský fikus. V šatách. Na štvrté poschodie! | Я носила коробки с книгами и огромный фикус. В платье. На пятый этаж! (по-словацки «четвёртый»)
+T: To si robíš srandu! A výťah? | Да ты шутишь! А лифт?
+L: Výťah ešte nefunguje, dom je úplne nový. | Лифт ещё не работает, дом совсем новый.
+T: Neverím! A dal ti aspoň niečo jesť? | Не верю! А он тебя хоть чем-нибудь накормил?
+L: Dal. Chlieb s paštétou. Na krabici, pri sviečke. | Накормил. Хлебом с паштетом. На коробке, при свече.
+T: Tak predsa romantika! | Значит, всё-таки романтика!
+L: Nie, len si ešte nekúpil luster. | Нет, он просто ещё не купил люстру.
+T: Prepáč, ja sa nesmejem. A čo ti povedal na konci? | Прости, я не смеюсь. А что он тебе сказал в конце?
+L: Že som silná žena. A že v sobotu privezú skriňu. | Что я сильная женщина. И что в субботу привезут шкаф.
+T: Dúfam, že si povedala nie. | Надеюсь, ты сказала «нет».
+L: No… v sobotu tam idem. | Ну… в субботу я туда иду.
+T: Čože? Prečo?! | Что? Почему?!
+L: Pomáhal nám jeho kamarát. Milý, vtipný a gauč niesol skoro sám. | Нам помогал его друг. Милый, весёлый, и диван нёс почти сам.
+T: Aha! Takže rande bolo zlé, ale sťahovanie dobré. | А-а! Значит, свидание плохое, а переезд хороший.
+L: Presne tak. Ale tentoraz už nejdem v šatách! | Именно. Но в этот раз я уже не в платье!
