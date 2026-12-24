@@ -84,10 +84,11 @@ CHAPTERS = {
     "speak": "Тренируем память",
 }
 
-# Ссылки на оба плейлиста — в КАЖДОМ описании (уроки и сценки), перед хэштегами
+# Ссылки на плейлисты и сайт Kamzík — в КАЖДОМ описании (уроки и сценки), сразу после описания темы
 PLAYLIST_LINKS = [
-    "Все уроки тренажёра по порядку (плейлист): https://www.youtube.com/playlist?list=PLTGj_Gtnsr5U",
-    "Словацкий на слух — живые диалоги (плейлист): https://www.youtube.com/playlist?list=PLYj9L9A_aaUo",
+    "🎧 Все уроки тренажёра по порядку: https://www.youtube.com/playlist?list=PLTGj_Gtnsr5U",
+    "💬 Словацкий на слух, живые диалоги: https://www.youtube.com/playlist?list=PLYj9L9A_aaUo",
+    "✍️ Kamzík, грамматика и правописание в коротких упражнениях: https://kamzik.azurewebsites.net",
 ]
 
 HASHTAGS = "#словацкийязык #учимсловацкий #slovenčina #словацкий #slovak #learnslovak #тренажерсловацкого"
@@ -987,6 +988,7 @@ def write_description(meta, sec, tl, path, project=None):
     lines = [f"Урок {num}. {title}", ""]
     if meta.get("desc"):
         lines += [meta["desc"], ""]
+    lines += PLAYLIST_LINKS + [""]
     theme = is_theme(meta)
     lines += ["Продолжение тренажёра словацкого языка в формате ddPoliglot после 135-го урока. "
               + ("Это повторение по теме: собрали слова и фразы из прошлых уроков и тренируем память: вы сами переводите "
@@ -1002,7 +1004,7 @@ def write_description(meta, sec, tl, path, project=None):
         lines += ["Слова:" if theme else "Новые слова:"] + [f"{shown(sk)} — {shown(ru)}" for sk, ru in sec["new_words"]] + [""]
     if sec.get("new"):
         lines += ["Фразы:" if theme else "Новые фразы:"] + [f"{shown(sk)} — {shown(ru)}" for sk, ru in sec["new"]] + [""]
-    lines += PLAYLIST_LINKS + ["", HASHTAGS]
+    lines += [HASHTAGS]
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 

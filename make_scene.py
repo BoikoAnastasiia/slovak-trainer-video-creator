@@ -180,6 +180,7 @@ def write_description(meta, lines, tl, path):
     out = [f"Словацкий на слух. Сценка {num}. {title}", ""]
     if meta.get("desc"):
         out += [meta["desc"], ""]
+    out += L.PLAYLIST_LINKS + [""]
     out += ["Серия «Словацкий на слух» — к тренажёру словацкого языка (уроки 136+). "
             "Здесь учимся понимать, что говорят словаки: сначала слушаем диалог целиком, "
             "потом каждую реплику с переводом, в конце — ещё раз.", ""]
@@ -188,7 +189,7 @@ def write_description(meta, lines, tl, path):
     out += ["Диалог:"]
     for r, sk, ru in lines:
         out.append(f"— {L.shown(sk)} ({L.shown(ru)})")
-    out += [""] + L.PLAYLIST_LINKS + ["", HASHTAGS]
+    out += ["", HASHTAGS]
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 
