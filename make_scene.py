@@ -243,6 +243,7 @@ def main():
                     azure_region=env.get("AZURE_SPEECH_REGION", "northeurope"))
         tts.risky_words = L.risky_words(project)
         tts.ipa = L.load_stress_ipa(project)
+        tts.narration_ok = {L.speakable(v) for v in NARRATION.values()}
         print(f"Озвучка: {tts.engine}. Озвучиваю и рисую кадры…")
         tl = build(meta, lines, tts, ScenePainter(tmp))
         print("Собираю видео…")

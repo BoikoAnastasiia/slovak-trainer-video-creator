@@ -411,6 +411,7 @@ class TTS:
         self.azure_region = azure_region
         self.stressed = {}      # русские фразы со спорными словами -> их звук (для файла проверки)
         self.risky_words = set()
+        self.narration_ok = {speakable(v) for v in NARRATION.values()}   # реплики, проверенные на слух
         self.ipa = {}           # слово -> фонетическая запись (stress_ipa.txt)
         os.makedirs(cache_dir, exist_ok=True)
 
@@ -462,7 +463,10 @@ class TTS:
 
     def get(self, text, voice, rate="+0%"):
         wav = self._get(text, voice, rate)
-        if voice.startswith("ru") and voice != NARRATOR_VOICE and self.risky_words:
+        if voice == NARRATOR_VOICE and speakable(text) not in self.narration_ok:
+            # вступление и другие нестандартные реплики диктора — всегда в проверку (урок 198: «сло́ва»)
+            self.stressed.setdefault(speakable(text).replace(ACUTE, ""), wav)
+        elif voice.startswith("ru") and voice != NARRATOR_VOICE and self.risky_words:
             said = speakable(text).replace(ACUTE, "")
             if risky_in(said, self.risky_words):
                 self.stressed.setdefault(said, wav)
