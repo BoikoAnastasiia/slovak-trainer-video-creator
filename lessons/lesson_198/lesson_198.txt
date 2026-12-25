@@ -1,0 +1,63 @@
+number: 198
+title: Этих слов нет в учебнике: dúfam, vôbec, vraj
+thumb: Dúfam. Vôbec. Vraj. | Robíš to schválne?
+review_topic: уроке про работу в магазине
+intro: Сегодня учим маленькие слова, которые в разговоре звучат постоянно: надеюсь, говорят, совсем, зря, нарочно, по ошибке. И вспомним похожие слова из прошлых уроков.
+desc: Маленькие слова, которые словаки постоянно вставляют в разговор, а в учебниках их почти нет: dúfam (надеюсь), vôbec (совсем, вовсе), vraj (говорят), predsa (ведь, всё-таки), schválne (нарочно), omylom (по ошибке), zbytočne (зря), občas (иногда), akurát (как раз). Все слова сразу в живых фразах: Dúfam, že to stihneme. Vôbec mi to nevadí. Predsa som ti to hovorila! Robíš to schválne? Zbytočne sa bojíš. Ещё вспоминаем aspoň, radšej, dokonca, nakoniec, skoro, zatiaľ, vlastne.
+
+# Строка: словацкий | русский
+# Слова-связки 1 — урок 145 (asi, možno, vlastne, aspoň, dokonca, radšej, nakoniec…).
+
+[review]
+Doplň mlieko do chladiaceho regálu, kým je málo ľudí.
+Staršie daj dopredu, nové dozadu.
+Toto sa zajtra končí, preceň to na polovicu.
+Chýba tu cenovka, vytlač novú.
+Kde nájdem ryžu? — V treťom rade vľavo.
+Žiaľ, už to nemáme.
+Vystriedaj ma na pokladni, idem na prestávku.
+
+[new_words]
+dúfam | надеюсь
+vôbec | совсем, вовсе
+predsa | ведь, всё-таки
+vraj | говорят, якобы
+schválne | нарочно
+omylom | по ошибке
+zbytočne | зря
+občas | иногда
+akurát | как раз
+
+[new]
+Dúfam, že to stihneme. | Надеюсь, мы успеем.
+Vôbec mi to nevadí. | Мне это совсем не мешает.
+Predsa som ti to hovorila! | Я же тебе говорила!
+Vraj zdražejú lístky. | Говорят, билеты подорожают.
+Robíš to schválne? | Ты это нарочно?
+Omylom som vzala tvoj dáždnik. | Я по ошибке взяла твой зонт.
+Zbytočne sa bojíš. | Ты зря боишься.
+Akurát som chcela odísť. | Я как раз хотела уходить.
+
+[short]
+# из урока 145
+aspoň | хотя бы
+radšej | лучше (охотнее)
+dokonca | даже
+nakoniec | в итоге
+skoro | почти (не «скоро»)
+zatiaľ | пока
+vlastne | вообще-то, собственно
+
+[words]
+málokedy | редко
+furt to isté | вечно одно и то же (разговорное)
+zaplatiť vopred | заплатить заранее
+poriadne sa najesť | как следует поесть
+
+[phrases]
+Občas varím, ale málokedy pečiem. | Иногда я готовлю, но редко пеку.
+Vraj sa sťahuješ. — Vôbec nie, kto ti to povedal? | Говорят, ты переезжаешь. — Вовсе нет, кто тебе сказал?
+
+# Запас:
+# vôbec nič | совсем ничего
+# hovoriť potichu | говорить тихо
