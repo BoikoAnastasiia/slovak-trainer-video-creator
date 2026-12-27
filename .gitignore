@@ -29,3 +29,8 @@ __pycache__/
 
 # Личные заметки
 CLAUDE.local.md
+
+# Вход в YouTube (ключ приложения и токен)
+.youtube/
+client_secret*.json
+*.mp4.fake

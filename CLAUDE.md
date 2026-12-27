@@ -155,8 +155,14 @@ YouTube-тренажёр словацкого для русскоговорящ�
   QXiXcUqHU4k, 6 «На почте» NQqU5SVM9J0, 9 «В аптеке» 4eVrCPvZQzI, 10 «Собеседование» grAE8FzFHUY).
 
 ## Загрузка на YouTube
-- Вручную (YouTube Data API не настраиваем), потом статус «готов» в таблице.
-- Если загружает Claude: сразу публиковать (Public), видео НЕ пережимать. Название — 1-я строка
+- Через API: `source .venv/bin/activate && python3 upload_youtube.py lessons/lesson_N` (или `scenes/scene_N`) —
+  после «Верно, заливаем». Сразу Public; ставит название, описание, обложку, плейлист, категорию, язык,
+  «не для детей», без рекламы, для уроков дописывает `youtube_links.csv`. `--check` — только проверить файлы,
+  `--private` — закрытым. Не загрузит: номер уже есть на канале, видео старее текста, собрано с `--fake`
+  (метка `*.mp4.fake`). Type и Level в API нет — ставить в Studio через Chrome. Потом статус «готов» в таблице.
+  Ключ и вход лежат в `.youtube/` (не в git) — НИКОГДА не читать и не выводить. Вход слетел — автор запускает
+  `python3 upload_youtube.py --login`. Вход настроен 27.12.2026, проба прошла.
+- Запасной путь — через Chrome: сразу публиковать (Public), видео НЕ пережимать. Название — 1-я строка
   description, описание — остальное, обложка — thumb, плейлист (уроки / сценки), «не для детей».
   В «Show more»: Paid promotion — «No», Video language — Russian, Category — Education,
   Type — Real life application, Level — Beginner. Если пропущено — Studio → Details → Show advanced settings → Save.

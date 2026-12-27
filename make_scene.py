@@ -248,6 +248,7 @@ def main():
         tl = build(meta, lines, tts, ScenePainter(tmp))
         print("Собираю видео…")
         total = L.render(tl, out, tmp)
+        L.mark_fake(out, a.fake)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     out_dir = os.path.dirname(os.path.abspath(out))

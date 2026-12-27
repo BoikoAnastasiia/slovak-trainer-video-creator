@@ -1115,6 +1115,7 @@ def main():
         tl = build(meta, sec, tts, Painter(tmp), a.seed, past, project)
         print("Собираю видео…")
         total = render(tl, out, tmp)
+        mark_fake(out, a.fake)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     # описание, обложка и проверка ударений — рядом с видео (если видео в другой папке, то там)
@@ -1132,6 +1133,14 @@ def main():
     if check:
         print(f"Проверка ударений на слух: {check}  ({len(tts.stressed)} фраз со спорными словами — "
               "послушай перед загрузкой, список фраз в .txt рядом)")
+
+
+def mark_fake(out, fake):
+    """Метка рядом с видео, собранным с --fake: upload_youtube.py такое не загрузит."""
+    if fake:
+        open(out + ".fake", "w").close()
+    elif os.path.exists(out + ".fake"):
+        os.remove(out + ".fake")
 
 
 def write_stress_check(tts, base):
