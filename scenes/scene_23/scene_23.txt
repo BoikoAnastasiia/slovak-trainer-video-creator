@@ -1,0 +1,41 @@
+number: 23
+title: Новая девушка бывшего
+thumb: Mňa to nezaujíma! | Do druhej v noci…
+intro: Ленка и Томаш пьют кофе. У её бывшего новая девушка, но Ленку это совсем не интересует.
+desc: Ленка случайно узнала, что у бывшего новая девушка. Её это, конечно, вообще не интересует (Mňa to vôbec nezaujíma)… Но фотографии она смотрела до двух ночи. Живой разговор о соцсетях: bývalý — бывший, otvorený profil — открытый профиль, sledovať — следить, быть подписанным, fotka spred siedmich rokov — фото семилетней давности, srdiečko — сердечко, dať lajk — поставить лайк, zrušiť — отменить, убрать, upozornenie — уведомление, všimnúť si — заметить, ofina — чёлка. Полезные фразы: Odkiaľ to vieš? Ukáž. Vyzerá to tak. Niečo ti prišlo. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_T: Томаш
+role_L: Ленка
+voice_T: sk-SK-LukasNeural
+voice_L: sk-SK-ViktoriaNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+L: Vieš, že Peter má novú priateľku? | Знаешь, что у Петера новая девушка?
+T: Tvoj bývalý? A odkiaľ to vieš? | Твой бывший? А ты откуда знаешь?
+L: Náhodou som to videla. Mňa to vôbec nezaujíma. | Случайно увидела. Меня это вообще не интересует.
+T: Jasné. A aká je? | Конечно. И какая она?
+L: Neviem. Volá sa Simona, má dvadsaťosem rokov a pracuje v banke. | Не знаю. Зовут Симона, ей двадцать восемь лет, работает в банке.
+T: Na to, že nevieš, toho vieš dosť. | Для человека, который не знает, ты знаешь немало.
+L: Má otvorený profil. Aj jej pes ho má. | У неё открытый профиль. И у её собаки тоже.
+T: Ty sleduješ aj jej psa?! | Ты и за её собакой следишь?!
+L: Nesledujem! Len som si pozrela pár fotiek. | Не слежу! Просто посмотрела пару фотографий.
+T: Pár? | Пару?
+L: Do druhej v noci. | До двух ночи.
+T: Ukáž. No, je pekná. | Покажи. Ну, красивая.
+L: Normálna. Boli spolu v Chorvátsku! So mnou nechcel ísť ani na Zlaté piesky. | Обычная. Они вместе были в Хорватии! А со мной он даже на Золотые пески не хотел. (озеро в Братиславе)
+T: A toto je kde? V Taliansku? | А это где? В Италии?
+L: Kam si sa to dostal? To je fotka spred siedmich rokov! Daj mi ten telefón! | Ты куда залез? Это же фото семилетней давности! Дай телефон!
+T: Ojoj. | Ой.
+L: Čo „ojoj“? | Что «ой»?
+T: Objavilo sa tam srdiečko. Červené. | Там появилось сердечко. Красное.
+L: Ty si jej dal lajk? Z môjho profilu?! | Ты поставил ей лайк? С моего профиля?!
+T: Už som ho zrušil. Možno si to nevšimne. | Я его уже убрал. Может, она не заметит.
+L: Príde jej upozornenie! Musím sa odsťahovať. | Ей придёт уведомление! Мне надо переезжать.
+T: Počkaj, niečo ti prišlo. Od Simony. | Подожди, тебе что-то пришло. От Симоны.
+L: Nie! Čo píše? Ja sa nepozerám. | Нет! Что она пишет? Я не смотрю.
+T: Nič. Dala ti srdiečko. Na fotku spred piatich rokov. | Ничего. Поставила тебе сердечко. На фото пятилетней давности.
+L: Takže aj ona pozerá moje fotky! | Значит, она тоже смотрит мои фото!
+T: Vyzerá to tak. Asi tiež do druhej v noci. | Похоже на то. Наверное, тоже до двух ночи.
+L: A ktorú? Len nie tú s ofinou! | А какую? Только не ту, с чёлкой!
+T: Tú s ofinou. | Ту, с чёлкой.
