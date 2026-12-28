@@ -1,0 +1,52 @@
+number: 199
+title: Словацкий сленг: dneska, voľakedy, v poho
+thumb: Dneska je žúr! | V poho, rátaj so mnou.
+review_topic: уроке про выражения, которых нет в учебнике
+intro: Сегодня учим разговорный словацкий: так говорят с друзьями, поют в песнях и пишут в сообщениях.
+desc: Словацкий сленг и живые выражения, которых нет в учебнике: dneska (сегодня), voľakedy (когда-то), v poho (нормально, без проблем), kámoška (подружка), muzika (музыка), kľud (спокойствие), žúr (вечеринка, тусовка), vybehnúť (выскочить ненадолго). Все сразу в живых фразах: Neboj sa, bude to v poho. V kľude, máme čas. Rátaj so mnou. Rýchlo to ubehlo. Dlho sme sa nevideli. Ako odtrhnutý z reťaze. Часть слов и выражений взята из песни SIMA feat. KALI «Toto leto». Послушайте её после урока и проверьте, сколько узнаете: https://www.youtube.com/watch?v=8NFmCZYMzHE
+
+# Строка: словацкий | русский
+# Из песни взяты только отдельные слова и идиомы, фразы свои.
+
+[review]
+Dúfam, že to stihneme.
+Vôbec mi to nevadí.
+Predsa som ti to hovorila!
+Robíš to schválne?
+Omylom som vzala tvoj dáždnik.
+Zbytočne sa bojíš.
+Akurát som chcela odísť.
+
+[new_words]
+dneska | сегодня (разговорное)
+voľakedy | когда-то (разговорное)
+v poho | нормально, без проблем
+kámoška | подружка
+muzika | музыка (разговорное)
+kľud | спокойствие (разговорное)
+žúr | вечеринка, тусовка
+vybehnúť | выскочить ненадолго
+
+[new]
+Neboj sa, bude to v poho. | Не бойся, всё будет нормально.
+V kľude, máme čas. | Спокойно, у нас есть время.
+Rátaj so mnou. | Рассчитывай на меня.
+Rýchlo to ubehlo. | Быстро время пролетело.
+Do mesta ma to neláka. | В город меня не тянет.
+Čo máš na srdci? | Что у тебя на душе?
+Vybehnem do obchodu po chlieb. | Я сгоняю в магазин за хлебом.
+
+[words]
+ako odtrhnutý z reťaze | будто с привязи сорвался
+raz tak, raz onak | то так, то эдак
+ako sa patrí | как следует
+až do rána | до самого утра
+dlho sme sa nevideli | давно не виделись
+je mi s tebou fajn | мне с тобой хорошо
+kopol ma prúd | меня ударило током
+
+[phrases]
+Voľakedy sme s kámoškou chodievali tancovať každý piatok. | Когда-то мы с подружкой каждую пятницу ходили танцевать.
+Dneska večer je žúr, ideš s nami? | Сегодня вечером тусовка, идёшь с нами?
+
+# Запас: dokonalý, vzduch, reťaz, postačiť; Konečne mám jasno, čo chcem.; Oslávime to, ako sa patrí.; bez chyby
