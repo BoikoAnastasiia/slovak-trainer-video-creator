@@ -1,0 +1,39 @@
+number: 24
+title: Где тут пакетомат?
+thumb: Kde je tu Packeta? | Za kávovarom.
+intro: Ленка ищет пакетомат. Идёт дождь, навигатор привёл на парковку, а рядом только кафе.
+desc: Ленка десять минут ходит под дождём и ищет пакетомат, а посылка лежит в кафе, за кофемашиной. Полезно знать: Z-BOX — это автомат, код вводите сами, открыт всегда. Výdajné miesto — пункт выдачи в магазине или кафе: у него свои часы работы, а пароль (heslo) вы говорите сотруднику. Если пакетомат переполнен или не работает, посылку могут перенаправить (presmerovať) в другое место. Что именно находится по адресу, смотрите на карте на сайте или в приложении. Адрес в сценке настоящий: по адресу Čulenova 9 в Братиславе ищите не пакетомат, а заведение OFFTRENDCLUB (Panorama Towers); часы работы проверьте на сайте Packeta. Сам разговор выдуман. Слова: balík — посылка, zadať heslo — ввести пароль, parkovisko — парковка, obísť — обойти, ceduľa — табличка, premočený — промокший насквозь, nabudúce — в следующий раз, kávovar — кофемашина. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_L: Ленка
+role_B: Бармен
+voice_L: sk-SK-ViktoriaNeural
+voice_B: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+L: Dobrý deň. Prosím vás, neviete, kde je tu Packeta? | Добрый день. Скажите, пожалуйста, вы не знаете, где здесь {Packeta=Пакета}?
+B: Viem. Tu. | Знаю. Здесь.
+L: Kde tu? Hľadám ten box, taký veľký, so skrinkami. | Где здесь? Я ищу пакетомат, такой большой, с ячейками.
+B: Box tu nie je. Sme výdajné miesto. Balíky mám za kávovarom. | Пакетомата здесь нет. Мы пункт выдачи. Посылки у меня за кофемашиной.
+L: Ale veď toto je kaviareň! | Но это же кафе!
+B: Aj kaviareň, aj Packeta. | И кафе, и {Packeta=Пакета}.
+L: Desať minút tu chodím v daždi! Navigácia ma priviedla na parkovisko. | Я десять минут хожу тут под дождём! Навигатор привёл меня на парковку.
+B: Viem, videl som vás z okna. Trikrát ste obišli to isté auto. | Знаю, я видел вас из окошка. Вы три раза обошли одну и ту же машину.
+L: Vy ste ma videli? A prečo ste nič nepovedali?! | Вы меня видели? А почему ничего не сказали?!
+B: Myslel som, že ho chcete kúpiť. | Я думал, вы хотите её купить.
+L: Objednala som si balík do boxu pri dome. Potom mi napísali, že box je zatvorený a balík presmerovali sem. | Я заказала посылку в пакетомат возле дома. Потом мне написали, что он закрыт и посылку перенаправили сюда.
+B: To sa stáva. A adresu vám napísali? | Такое бывает. А адрес вам написали?
+L: Áno, Čulenova deväť. Ale že je to kaviareň, to nenapísali! | Да, Чуленова, девять. Но что это кафе, не написали!
+B: To hovorí každý. Nabudúce si pozrite mapu na ich stránke. | Это все говорят. В следующий раз посмотрите карту на их сайте.
+L: Hľadala som vás už na Štedrý deň! | Я искала вас ещё в Сочельник!
+B: Na Štedrý deň sme mali otvorené len do jedenástej. | В Сочельник мы работали только до одиннадцати.
+L: Myslela som, že box je otvorený stále. | Я думала, пакетомат открыт всегда.
+B: Box áno. Ja nie. | Пакетомат да. А я нет.
+L: Dobre. Poslali mi nejaké heslo. Kam ho mám zadať? | Хорошо. Мне прислали какой-то пароль. Куда его вводить?
+B: Nikam. Povedzte ho mne. | Никуда. Скажите его мне.
+L: {K7M2=Ká, sedem, em, dva}. | {K7M2=Ка, семь, эм, два}.
+B: Moment… Tu je. Nech sa páči. | Минутку… Вот она. Пожалуйста.
+L: Ďakujem! A prečo si nedáte na dvere ceduľu? | Спасибо! А почему вы не повесите на дверь табличку?
+B: Načo? Takto prídu všetci premočení a hneď si objednajú čaj. | Зачем? Так все приходят промокшие и сразу заказывают чай.
+L: Tak dobre. Jeden zázvorový, prosím. | Ну ладно. Один имбирный, пожалуйста.
+B: Hneď to bude. Pozrite, ďalší už chodí okolo auta. | Сейчас будет. Вон ещё один уже ходит вокруг машины.
