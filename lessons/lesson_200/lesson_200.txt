@@ -1,0 +1,50 @@
+number: 200
+title: Сдаём на права в Словакии
+thumb: Kto má prednosť? | Vodič je povinný zastaviť.
+review_topic: уроке про словацкий сленг
+intro: Сегодня готовимся к экзамену по вождению. Учим выражения, которые встречаются в тестах, на уроках в автошколе и на дороге.
+desc: Словацкий для автошколы и экзамена по вождению: vodičský preukaz (водительское удостоверение), prednosť v jazde (преимущество на дороге), priechod pre chodcov (пешеходный переход), jazdný pruh (полоса движения), smerovka (поворотник), spojka (сцепление), brzda (тормоз), spiatočka (задняя передача). Как звучат правила в тестах: Vodič je povinný zastaviť. Kto má prednosť? Dajte prednosť vozidlám sprava. Tu sa nesmie predbiehať. Повороты, светофор и круговое движение — в уроке 162 «В такси». Это урок языка, а не правил: перед экзаменом сверяйтесь с действующими правилами и своей автошколой.
+
+# Строка: словацкий | русский
+
+[review]
+Neboj sa, bude to v poho.
+V kľude, máme čas.
+Rátaj so mnou.
+Rýchlo to ubehlo.
+Do mesta ma to neláka.
+Čo máš na srdci?
+Dneska večer je žúr, ideš s nami?
+
+[new_words]
+vodičský preukaz | водительское удостоверение
+prednosť v jazde | преимущество на дороге
+priechod pre chodcov | пешеходный переход
+jazdný pruh | полоса движения
+smerovka | поворотник
+spojka | сцепление
+brzda | тормоз
+spiatočka | задняя передача
+
+[new]
+Vodič je povinný zastaviť. | Водитель обязан остановиться.
+Kto má prednosť? | У кого преимущество?
+Dajte prednosť vozidlám sprava. | Уступите машинам справа.
+Zaraďte sa do ľavého pruhu. | Перестройтесь в левую полосу.
+Tu sa nesmie predbiehať. | Здесь нельзя обгонять.
+Zaparkujte medzi tie dve autá. | Припаркуйтесь между теми двумя машинами.
+Idem na skúšku druhýkrát. | Я иду на экзамен во второй раз.
+
+[words]
+hlavná cesta | главная дорога
+vedľajšia cesta | второстепенная дорога
+najvyššia povolená rýchlosť | максимальная разрешённая скорость
+zapnúť stretávacie svetlá | включить ближний свет
+dodržiavať odstup | держать дистанцию
+cúvať | сдавать назад
+
+[phrases]
+Vodič musí dať prednosť chodcovi, ktorý vstúpil na priechod. | Водитель должен уступить пешеходу, который вышел на переход.
+V obci sa smie ísť najviac päťdesiat, mimo obce deväťdesiat. | В населённом пункте можно ехать максимум пятьдесят, за его пределами девяносто.
+
+# Запас: volant, plyn, ručná brzda, chodník, zákaz vjazdu, hmlové svetlá, diaľničná známka, inštruktor, skúšobný komisár, bočný odstup

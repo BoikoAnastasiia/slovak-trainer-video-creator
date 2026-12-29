@@ -1,0 +1,39 @@
+number: 26
+title: Только направо
+thumb: Na semafore doľava. | Doprava!
+intro: Оксана сдала экзамен по вождению и везёт коллегу праздновать. Но есть одна проблема: налево она не поворачивает.
+desc: Оксана сдала на права и везёт Петера в кафе. До него пять минут, но она боится поворачивать налево, поэтому они едут только направо. Продолжение сценки 18 «Приметы». Слова: zapnúť si pás — пристегнуться, smerovka — поворотник, odbočiť — повернуть, oproti — навстречу, kruhový objazd — круговое движение, dať prednosť — уступить дорогу, značka — знак, trúbiť — сигналить, svieti zelená — горит зелёный, priechod pre chodcov — пешеходный переход, zacúvať — заехать задом, parkovisko — парковка. Сначала весь разговор, потом каждая реплика с переводом, в конце — ещё раз целиком.
+role_O: Оксана
+role_P: Петер
+voice_O: sk-SK-ViktoriaNeural
+voice_P: sk-SK-LukasNeural
+
+# Строка: РОЛЬ: словацкий | русский
+
+[scene]
+O: Zapni si pás. A drž mi palce! | Пристегнись. И держи за меня пальцы!
+P: Držím. Skúšku si spravila, tak ideme oslavovať! Kaviareň je päť minút odtiaľto. | Держу. Экзамен ты сдала, едем праздновать! Кафе в пяти минутах отсюда.
+O: Zrkadlá, smerovka… Ideme! | Зеркала, поворотник… Поехали!
+P: Na semafore doľava. | На светофоре налево.
+O: Doprava. | Направо.
+P: Nie, doľava. Kaviareň je vľavo. | Нет, налево. Кафе слева.
+O: Viem. Ale ja doľava neodbočujem. Oproti idú autá! | Знаю. Но я налево не поворачиваю. Навстречу едут машины!
+P: A ako si spravila skúšku? | А как ты сдала экзамен?
+O: Tam som odbočila doľava dvakrát. To mi stačilo. | Там я повернула налево два раза. Мне хватило.
+P: Dobre. Trikrát doprava je ako raz doľava. | Ладно. Три раза направо — это как один раз налево.
+O: Presne! Konečne mi niekto rozumie. | Точно! Наконец-то меня кто-то понимает.
+P: Pozor, kruhový objazd. Daj prednosť autám zľava. | Осторожно, круговое движение. Уступи машинам слева.
+O: Kruhový objazd milujem. Tam sa ide len doprava! | Обожаю круговое движение. Там едут только направо!
+P: Oksana, toto je už tretie kolo. | Оксана, это уже третий круг.
+O: Nestihla som prečítať značky! | Я не успела прочитать знаки!
+P: Teraz! Smerovka a von. | Сейчас! Поворотник и выезжай.
+O: Výborne. A prečo na nás ten pán vzadu trúbi? | Отлично. А почему мужчина сзади нам сигналит?
+P: Lebo stojíme a svieti zelená. | Потому что мы стоим, а горит зелёный.
+O: Už idem, už idem! Pozri, voľné miesto! | Еду, еду! Вон свободное место!
+P: To je priechod pre chodcov. Tam sa parkovať nesmie. | Это пешеходный переход. Там нельзя парковаться.
+O: A tam? Tam zacúvam. Doprava. | А там? Там заеду задом. Направо.
+P: Počkaj, toto parkovisko poznám. Veď to je naša práca! | Подожди, я знаю эту парковку. Это же наша работа!
+O: Odtiaľto sme pred hodinou vyšli… | Отсюда мы час назад выехали…
+P: Nevadí, oslávime to kávou z automatu. | Ничего, отпразднуем кофе из автомата.
+O: Bomba! A potom ťa odveziem domov. | Бомба! А потом отвезу тебя домой.
+P: Ďakujem, ale ja bývam vľavo. | Спасибо, но я живу слева.
