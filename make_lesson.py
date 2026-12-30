@@ -715,6 +715,45 @@ def schedule(items, rng):
     return out
 
 
+def schedule_mixed(new, old, rng):
+    """Порядок части 4, когда есть старое: старое идёт ровно по всей части (30.12.2026).
+    Раньше старые фразы (по одному повтору) собирались в середине, до 14 подряд.
+    Два старых подряд — только если новое уже кончилось; после длинной фразы — слово, если получается."""
+    if not old:
+        return schedule(new, rng)
+    if not new:
+        return schedule(old, rng)
+
+    def split(items):
+        items = list(items)
+        rng.shuffle(items)      # чтобы одиночные повторы не зависели от порядка в файле
+        return [_spread([it for it in items if (len(it[0].split()) > SHORT_MAX_WORDS) == is_long], rng)
+                for is_long in (False, True)]
+
+    src = {"new": split(new), "old": split(old)}
+    size = {k: len(v[0]) + len(v[1]) for k, v in src.items()}
+    total = [len(src["new"][t]) + len(src["old"][t]) for t in (0, 1)]
+    done, typed = {"new": 0, "old": 0}, [0, 0]
+    out, prev_old, prev_long = [], False, False
+    while done["new"] < size["new"] or done["old"] < size["old"]:
+        new_left, old_left = size["new"] - done["new"], size["old"] - done["old"]
+        want = "old" if (done["old"] + 0.5) / size["old"] <= (done["new"] + 0.5) / size["new"] else "new"
+        if prev_old and new_left:
+            want = "new"
+        if not (old_left if want == "old" else new_left):
+            want = "new" if want == "old" else "old"
+        p_short = typed[0] / total[0] if total[0] else 1
+        p_long = typed[1] / total[1] if total[1] else 1
+        kind = int(p_short - p_long > 0.04 if prev_long else p_long <= p_short)
+        if not src[want][kind]:
+            kind = 1 - kind
+        out.append(src[want][kind].pop(0))
+        done[want] += 1
+        typed[kind] += 1
+        prev_old, prev_long = want == "old", kind == 1
+    return out
+
+
 # ---------------- какие старые слова повторять ----------------
 # Повторяем в первую очередь «дурацкие» слова — не похожие на русские (prechádzka — прогулка),
 # и то, что давно не звучало. Похожие (mäkký — мягкий) попадаются редко.
@@ -964,15 +1003,14 @@ def build(meta, sec, tts, painter, seed, past=(), project=None):
             labels = load_labels(project) if project else {}
             n_hard = sum(1 for sk, _ in picked if labels.get(norm(sk), True))
             print(f"Старое: {len(picked)} слов и фраз, из них дурацких {n_hard}")
-    for sk, ru in old:
-        pool.append((sk, ru, reps_old))
+    old_pool = [(sk, ru, reps_old) for sk, ru in old]
     n_old = len(old) * reps_old
     if n_new + n_old:
         print(f"Часть 4: новое — {n_new} повторов, старое — {n_old} "
               f"({len(old)} слов и фраз), это {round(100 * n_old / (n_new + n_old))} % старого")
-    if pool:
+    if pool or old_pool:
         narrate("speak", "Тренируем память", "переводите и произносите вслух")
-        for sk, ru in schedule(pool, rng):
+        for sk, ru in schedule_mixed(pool, old_pool, rng):
             ru_to_sk(sk, ru)
 
     tl.show(painter.frame(title="Урок окончен", subtitle=f"Урок {num}"))

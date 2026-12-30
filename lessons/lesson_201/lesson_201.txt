@@ -1,0 +1,51 @@
+number: 201
+title: Фразы на каждый день 2: netáraj, nehnevaj sa, ako chceš
+thumb: Čo sa deje? | Nerob si starosti.
+review_topic: уроке про автошколу
+intro: Сегодня учим короткие выражения на каждый день: успокоить, удивиться, договориться и отказаться.
+desc: Живые словацкие фразы на каждый день, вторая часть. Успокоить: Nerob si starosti, všetko sa vyrieši. Договориться: Čo keby sme išli pešo? Hodí sa ti to? Daj mi vedieť. Удивиться и возмутиться: Čo sa deje? Ešte to tak! Netáraj! А ещё: nehnevaj sa, ako chceš, nezáleží na tom, mám to na jazyku, mám toho plné zuby. Первая часть — урок 165.
+
+# Строка: словацкий | русский
+# Первая часть — 165 (To je jedno, Nevadí, Kašli na to…).
+
+[review]
+Vodič je povinný zastaviť.
+Kto má prednosť?
+Dajte prednosť vozidlám sprava.
+Zaraďte sa do ľavého pruhu.
+Tu sa nesmie predbiehať.
+Zaparkujte medzi tie dve autá.
+Idem na skúšku druhýkrát.
+
+[new_words]
+Netáraj! | Не болтай ерунды!
+Nehnevaj sa. | Не обижайся.
+Ešte to tak! | Только этого не хватало!
+Ako chceš. | Как хочешь.
+Prečo nie? | Почему бы и нет?
+Čo sa deje? | Что происходит?
+Nič nové. | Ничего нового.
+Si normálny? | Ты в своём уме?
+
+[new]
+Nerob si starosti, všetko sa vyrieši. | Не переживай, всё решится.
+Daj mi vedieť, keď prídeš domov. | Дай знать, когда придёшь домой.
+To je na tebe, ja sa prispôsobím. | Решай сам, я подстроюсь.
+Čo keby sme išli pešo? | А что, если пойти пешком?
+Neoplatí sa to opravovať. | Это нет смысла чинить.
+Nechaj to tak, urobím to zajtra. | Оставь как есть, я сделаю это завтра.
+Neviem sa dočkať dovolenky. | Не могу дождаться отпуска.
+
+[words]
+Nezáleží na tom. | Это неважно.
+Skús to ešte raz. | Попробуй ещё раз.
+Hodí sa ti to? | Тебе это удобно? (о времени)
+Mám to na jazyku. | На языке вертится.
+Mám toho plné zuby. | Я сыт этим по горло.
+Nemám náladu. | Я не в настроении.
+
+[phrases]
+Neviem si spomenúť, kam som dala kľúče. | Не могу вспомнить, куда положила ключи.
+Kde si toľko? — Zdržala som sa v práci, už idem. | Где ты так долго? — Задержалась на работе, уже иду.
+
+# Запас: Mám to v paži. | Мне пофиг.; Hotovo. | Готово.
