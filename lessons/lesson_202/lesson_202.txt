@@ -1,0 +1,49 @@
+number: 202
+title: Работаю на кассе: что говорить покупателям
+thumb: Platba neprešla. | Nemáte to drobnejšie?
+review_topic: уроке про фразы на каждый день
+intro: Сегодня урок для тех, кто работает на кассе. Карта покупателя, талоны на питание, залог за бутылки и возврат. И что сказать, если оплата не прошла.
+desc: Словацкий для кассира: что говорить покупателям. Оплата: Platba neprešla, skúste to ešte raz. Vložte kartu a zadajte PIN. Nemáte to drobnejšie? Vydám vám z dvadsiatky. Товар: Ovocie treba najprv odvážiť. Čiarový kód sa nedá načítať. Возраст: Môžem vidieť váš občiansky? Возврат и бутылки: Na vrátenie potrebujem bloček a kartu. Fľaše vráťte do automatu pri vchode. Слова: vernostná karta, stravné lístky, záloha za fľaše, uzávierka. Работа в зале и на складе — урок 197.
+
+# Строка: словацкий | русский
+# Зал и склад — 197, сторона покупателя — 137. záloha = аванс (190), здесь залог.
+
+[review]
+Netáraj!
+Čo sa deje?
+Nerob si starosti, všetko sa vyrieši.
+Daj mi vedieť, keď prídeš domov.
+Čo keby sme išli pešo?
+Neoplatí sa to opravovať.
+Mám toho plné zuby.
+
+[new_words]
+vernostná karta | карта покупателя
+stravné lístky | талоны на питание
+záloha za fľaše | залог за бутылки
+čiarový kód | штрихкод
+odvážiť ovocie | взвесить фрукты
+rozmeniť päťdesiatku | разменять пятьдесят евро
+stornovať nákup | отменить покупку
+uzávierka | закрытие кассы (в конце смены)
+
+[new]
+Máte našu vernostnú kartu? | У вас есть наша карта покупателя?
+Platba neprešla, skúste to ešte raz. | Оплата не прошла, попробуйте ещё раз.
+Ovocie treba najprv odvážiť. | Фрукты сначала нужно взвесить.
+Nemáte to drobnejšie? | А помельче нет?
+Môžem vidieť váš občiansky? | Можно посмотреть ваше удостоверение?
+Alkohol predávame len od osemnástich rokov. | Алкоголь продаём только с восемнадцати лет.
+Čiarový kód sa nedá načítať, zavolám kolegyňu. | Штрихкод не считывается, позову коллегу.
+
+[words]
+Platíte stravnými lístkami? | Вы платите талонами?
+Vložte kartu a zadajte PIN. | Вставьте карту и введите пин-код.
+Vydám vám z dvadsiatky. | Дам вам сдачу с двадцатки.
+Fľaše vráťte do automatu pri vchode. | Бутылки сдайте в автомат у входа.
+Táto pokladňa sa zatvára. | Эта касса закрывается.
+Prejdite, prosím, k vedľajšej pokladni. | Пройдите, пожалуйста, к соседней кассе.
+
+[phrases]
+Na vrátenie potrebujem bloček a kartu, ktorou ste platili. | Для возврата мне нужен чек и карта, которой вы платили.
+V kase mi chýba päť eur, musím to prepočítať. | У меня в кассе не хватает пяти евро, надо пересчитать.
